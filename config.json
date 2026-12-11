@@ -1,0 +1,26 @@
+{
+  "bookmakers": [],
+  "leagues": [
+    {"name": "Premier League", "odds_slug": "england-premier-league", "match": "^england-premier-league\\b", "espn": "eng.1"},
+    {"name": "LaLiga", "odds_slug": "spain-laliga", "match": "^spain-la-?liga\\b", "espn": "esp.1"},
+    {"name": "Serie A", "odds_slug": "italy-serie-a", "match": "^italy-serie-a\\b", "espn": "ita.1"},
+    {"name": "Bundesliga", "odds_slug": "germany-bundesliga", "match": "^germany-bundesliga\\b", "espn": "ger.1"},
+    {"name": "Ligue 1", "odds_slug": "france-ligue-1", "match": "^france-ligue-1\\b", "espn": "fra.1"},
+    {"name": "Ekstraklasa", "odds_slug": "poland-ekstraklasa", "match": "ekstraklasa", "espn": null}
+  ],
+  "days_ahead": 2,
+  "max_events": 60,
+  "max_new_summaries": 350,
+  "min_games": 6,
+  "min_minutes": 30,
+  "min_starts_l5": 3,
+  "min_ev": 0.05,
+  "min_odds": 1.3,
+  "max_odds": 6.0,
+  "pick_min_ev": 0.08,
+  "pick_min_cov5": 3,
+  "pick_window_hours": 30,
+  "max_new_picks": 10,
+  "max_picks_per_match": 2,
+  "tax": 0.12
+}

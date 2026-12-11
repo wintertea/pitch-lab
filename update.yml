@@ -1,0 +1,53 @@
+name: Aktualizacja danych
+
+on:
+  schedule:
+    - cron: "10 6 * * *"    # 7:10 czasu polskiego (zimą; latem 8:10)
+    - cron: "10 12 * * *"   # 13:10
+    - cron: "10 17 * * *"   # 18:10
+  workflow_dispatch:         # przycisk "Run workflow" w zakładce Actions
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pitch-lab
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Pobierz kursy i statystyki
+        env:
+          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+        run: python scripts/update.py
+
+      - name: Zapisz dane w repozytorium
+        run: |
+          git config user.name "pitch-lab-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Dane $(date -u +'%Y-%m-%d %H:%M') UTC" || echo "Brak zmian"
+          git push
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+      - id: deploy
+        uses: actions/deploy-pages@v4
