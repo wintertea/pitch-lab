@@ -80,6 +80,12 @@ tr.row:hover td{background:rgba(255,255,255,.025)}
 .dot.h{background:rgba(196,242,90,.22);color:var(--lime)}.dot.m{background:rgba(255,107,107,.16);color:#ff9d9d}.dot.x{background:var(--bg2);color:var(--dim)}
 .ev{font:700 12.5px var(--mono)}
 .ev.pos{color:var(--lime)}.ev.neg{color:var(--dim)}
+.mk{font:700 12.5px var(--mono);color:var(--blue)}
+.my{width:62px;background:var(--bg2);border:1px solid var(--line2);border-radius:6px;padding:3px 6px;font:500 12.5px var(--mono);text-align:right}
+.my:focus{outline:none;border-color:var(--lime)}
+.myev{display:inline-block;min-width:52px;margin-left:6px;text-align:right}
+input.num-f{background:var(--card);border:1px solid var(--line2);border-radius:8px;padding:7px 10px;width:110px}
+.gs{font:700 11px var(--mono);color:var(--mut);text-transform:uppercase;letter-spacing:.6px;margin:2px 0 6px}
 .logrow td{background:var(--bg2);padding:10px 12px}
 .gl{display:flex;gap:6px;flex-wrap:wrap}
 .g{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px 8px;min-width:74px;font-size:11.5px;color:var(--mut)}
@@ -144,18 +150,30 @@ const store = {
 let D = null, P = null;
 const S = {
   view: "matches", side: store.get("side", "o"), league: "", stat: "", q: "",
-  books: null, open: new Set(), openRows: new Set(), limit: 60
+  books: null, open: new Set(), openRows: new Set(), limit: 60,
+  my: store.get("my", {}), maxMin: store.get("maxMin", "")
 };
 
 // ------------------------------------------------------------------ obliczenia (te same co w Pythonie)
-function playerVals(pid, stat) {
+function playerGames(pid, stat) {
   const p = D.players[pid]; if (!p) return [];
   const i = D.stat_order.indexOf(stat); if (i < 0) return [];
   const minM = D.settings.min_minutes ?? 30;
-  return p.g.filter(g => (g[3] || 0) >= minM).map(g => +g[4][i] || 0);
+  return p.g.filter(g => (g[3] || 0) >= minM).map(g => ({d: g[0], v: +g[4][i] || 0}));
 }
+function seasonStart() {
+  if (D.settings.season_start) return D.settings.season_start;
+  const g = new Date(D.generated), y = g.getUTCMonth() >= 6 ? g.getUTCFullYear() : g.getUTCFullYear() - 1;
+  return y + "-07-01";
+}
+function prevSeasonStart() { const s = seasonStart(); return (+s.slice(0, 4) - 1) + s.slice(4); }
+const seasonLabel = start => { const y = +start.slice(0, 4); return y + "/" + String(y + 1).slice(2); };
 const hit = (v, l, s) => s === "o" ? v > l : v < l;
 function cov(vals, l, s, n) { const v = vals.slice(0, n); return [v.filter(x => hit(x, l, s)).length, v.length]; }
+function covGames(gs, l, s) { return [gs.filter(g => hit(g.v, l, s)).length, gs.length]; }
+const TAX = () => D.settings.tax ?? 0.12;
+const parseOdd = x => { const v = parseFloat(String(x ?? "").replace(",", ".")); return v > 1 ? v : null; };
+const plEv = (p, k) => p != null && k ? p * (1 - TAX()) * k - 1 : null;
 function activeOffers(of) {
   const out = {};
   for (const [b, a] of Object.entries(of)) if (!S.books || S.books.includes(b)) out[b] = a;
@@ -171,7 +189,10 @@ function marketP(of, s) {
 function estP(vals, l, s, pm) {
   if (vals.length < 3) return null;
   const [h5, n5] = cov(vals, l, s, 5), [h10, n10] = cov(vals, l, s, 10);
-  const ph = 0.4 * (h5 + 1) / (n5 + 2) + 0.6 * (h10 + 1) / (n10 + 2);
+  const sm = (h, n) => pm != null ? (h + 2 * pm) / (n + 2) : (h + 1) / (n + 2);
+  const p5 = sm(h5, n5), p10 = sm(h10, n10);
+  let ph = 0.4 * p5 + 0.6 * p10;
+  if (vals.length > n10) { const [ha, na] = cov(vals, l, s, vals.length); ph = 0.3 * p5 + 0.4 * p10 + 0.3 * sm(ha, na); }
   if (pm == null) return ph;
   const w = n10 / (n10 + (D.settings.hist_k ?? 12));
   return w * ph + (1 - w) * pm;
@@ -183,17 +204,23 @@ function analyse(m, pr, s) {
   const best = prices.length ? prices.reduce((x, y) => y[1] > x[1] ? y : x) : null;
   const avg = prices.length ? prices.reduce((x, y) => x + y[1], 0) / prices.length : null;
   const hasStats = pr.pid && D.stats[pr.st]?.has_data;
-  const vals = hasStats ? playerVals(pr.pid, pr.st) : [];
+  const gms = hasStats ? playerGames(pr.pid, pr.st) : [];
+  const vals = gms.map(g => g.v);
   const pm = marketP(of, s);
   const p = hasStats ? estP(vals, pr.l, s, pm) : null;
   const pl = pr.pid ? D.players[pr.pid] : null;
   const games = pl ? pl.g : [];
+  const ss = seasonStart(), ps = prevSeasonStart();
+  const key = m.id + "|" + (pr.pid || pr.n) + "|" + pr.st + "|" + pr.l + "|" + s;
   return {
-    m, pr, s, of, best, avg, vals, pm, p,
+    m, pr, s, of, best, avg, vals, pm, p, key,
     ev: p != null && best ? p * best[1] - 1 : null,
     edge: best && avg && prices.length > 1 ? best[1] / avg - 1 : null,
+    plMin: p != null ? 1 / ((1 - TAX()) * p) : null,
     c5: hasStats ? cov(vals, pr.l, s, 5) : null,
     c10: hasStats ? cov(vals, pr.l, s, 10) : null,
+    cS: hasStats ? covGames(gms.filter(g => g.d >= ss), pr.l, s) : null,
+    cP: hasStats ? covGames(gms.filter(g => g.d >= ps && g.d < ss), pr.l, s) : null,
     starts5: games.slice(0, 5).reduce((x, g) => x + g[2], 0),
     name: pl ? pl.n : pr.n, team: pl ? pl.team : "", pos: pl ? pl.pos : "",
     nb: prices.length
@@ -226,6 +253,12 @@ function dotsCell(a) {
     Array(5 - v.length).fill('<span class="dot x">·</span>').join("") + "</span>";
 }
 function evCell(ev) { return ev == null ? '<span class="ev neg">—</span>' : `<span class="ev ${ev > 0 ? "pos" : "neg"}">${pct(ev)}</span>`; }
+function myEvHTML(p, raw) { const k = parseOdd(raw); return k ? evCell(plEv(p, k)) : '<span class="ev neg">—</span>'; }
+function myCell(a) {
+  if (a.p == null) return '<span class="ev neg">—</span>';
+  const raw = S.my[a.key] ?? "";
+  return `<input class="my" inputmode="decimal" placeholder="kurs" data-k="${esc(a.key)}" data-p="${a.p}" value="${esc(raw)}"><span class="myev">${myEvHTML(a.p, raw)}</span>`;
+}
 function oddsCells(a, books) {
   const idx = a.s === "o" ? 0 : 1;
   return books.map(b => {
@@ -246,11 +279,15 @@ function gameLog(a) {
   const i = D.stat_order.indexOf(a.pr.st);
   if (i < 0) return '<span class="note">Dla tego rynku nie mamy jeszcze statystyk (brak darmowego źródła).</span>';
   const minM = D.settings.min_minutes ?? 30;
-  return '<div class="gl">' + pl.g.slice(0, 10).map(g => {
+  const box = g => {
     const v = +g[4][i] || 0, counted = (g[3] || 0) >= minM;
     const cls = counted ? (hit(v, a.pr.l, a.s) ? "h" : "m") : "";
     return `<div class="g ${cls}" title="${counted ? "" : "Poniżej " + minM + " min – nie liczy się do pokrycia"}"><b>${v}</b>${esc(g[0].slice(5).split("-").reverse().join("."))} · ${esc(g[1])}<br>${g[2] ? "S" : "R"} · ${g[3]}'</div>`;
-  }).join("") + "</div>";
+  };
+  const ss = seasonStart(), ps = prevSeasonStart();
+  const groups = [[seasonLabel(ss), pl.g.filter(g => g[0] >= ss)], [seasonLabel(ps), pl.g.filter(g => g[0] >= ps && g[0] < ss)],
+    ["Starsze", pl.g.filter(g => g[0] < ps)]].filter(x => x[1].length);
+  return groups.map(([lab, gs]) => `<div class="gs">${esc(lab)} · ${gs.length} meczów</div><div class="gl" style="margin-bottom:10px">${gs.map(box).join("")}</div>`).join("");
 }
 
 // ------------------------------------------------------------------ widoki
@@ -263,6 +300,7 @@ function filtersHTML(opts) {
     ${opts.league ? `<label>Liga<select id="fLeague"><option value="">Wszystkie</option>${leagues.map(l => `<option ${S.league === l ? "selected" : ""}>${esc(l)}</option>`).join("")}</select></label>` : ""}
     <label>Rynek<select id="fStat"><option value="">Wszystkie</option>${stats.map(k => `<option value="${k}" ${S.stat === k ? "selected" : ""}>${esc(statName(k))}</option>`).join("")}</select></label>
     <label>Zawodnik<input type="search" id="fQ" placeholder="Szukaj…" value="${esc(S.q)}"></label>
+    <label title="Pokaż linie, które z podatkiem ${Math.round(TAX() * 100)}% opłacają się już przy kursie nie wyższym niż wpisany">Opłaca się od ≤<input type="text" inputmode="decimal" class="num-f" id="fMax" placeholder="np. 2,00" value="${esc(S.maxMin)}"></label>
     <label>Moi bukmacherzy<div class="chips" id="fBooks">${books.map(b => `<span class="chip ${!S.books || S.books.includes(b) ? "on" : ""}" data-b="${esc(b)}">${esc(b)}</span>`).join("")}</div></label>
   </div>`;
 }
@@ -270,6 +308,7 @@ function bindFilters() {
   $("#side")?.addEventListener("click", e => { const s = e.target.dataset.s; if (s) { S.side = s; store.set("side", s); render(); } });
   $("#fLeague")?.addEventListener("change", e => { S.league = e.target.value; render(); });
   $("#fStat")?.addEventListener("change", e => { S.stat = e.target.value; render(); });
+  $("#fMax")?.addEventListener("change", e => { S.maxMin = e.target.value.trim(); store.set("maxMin", S.maxMin); render(); });
   const q = $("#fQ");
   q?.addEventListener("input", e => { S.q = e.target.value; clearTimeout(q._t); q._t = setTimeout(() => { render(); const n = $("#fQ"); n.focus(); n.setSelectionRange(n.value.length, n.value.length); }, 250); });
   $("#fBooks")?.addEventListener("click", e => {
@@ -285,6 +324,8 @@ function passes(a) {
   if (S.stat && a.pr.st !== S.stat) return false;
   if (S.league && a.m.league !== S.league) return false;
   if (S.q && !(a.name || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").includes(S.q.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, ""))) return false;
+  const mx = parseOdd(S.maxMin);
+  if (mx && (a.plMin == null || a.plMin > mx)) return false;
   return !!a.best;
 }
 
@@ -292,7 +333,7 @@ function viewMatches() {
   const byDay = new Map();
   const ms = D.matches.filter(m => !S.league || m.league === S.league).slice().sort((a, b) => a.date.localeCompare(b.date));
   for (const m of ms) { const d = new Date(m.date); const k = d.toDateString(); if (!byDay.has(k)) byDay.set(k, [d, []]); byDay.get(k)[1].push(m); }
-  let h = `<h1>Mecze</h1><p class="sub">Kliknij mecz, żeby zobaczyć kursy na statystyki zawodników u wszystkich bukmacherów. Najlepszy kurs jest podświetlony, a pokrycie pokazuje, ile razy zawodnik przebił linię w ostatnich meczach (licząc występy od ${D.settings.min_minutes ?? 30} min).</p>`;
+  let h = `<h1>Mecze</h1><p class="sub">Kliknij mecz, żeby zobaczyć kursy na statystyki zawodników u wszystkich bukmacherów. Najlepszy kurs jest podświetlony, a pokrycie pokazuje, ile razy zawodnik przebił linię w ostatnich meczach, w tym i w poprzednim sezonie (licząc występy od ${D.settings.min_minutes ?? 30} min). „Opł. od (PL)” to najniższy kurs u polskiego bukmachera, przy którym zakład wychodzi na zero z podatkiem ${Math.round(TAX() * 100)}%. Wpisz kurs ze swojego bukmachera, a strona policzy EV.</p>`;
   h += filtersHTML({league: true});
   if (!ms.length) return h + '<div class="empty">Brak meczów w najbliższych dniach. Propsy zwykle pojawiają się 1–2 dni przed meczem.</div>';
   for (const [d, list] of byDay.values()) {
@@ -312,11 +353,12 @@ function viewMatches() {
 function propTable(rows, books, withMatch) {
   if (!rows.length) return '<div class="empty">Nic nie pasuje do filtrów.</div>';
   const bookCols = withMatch ? '<th class="n">Najlepszy kurs</th>' : books.map(b => `<th class="n">${esc(b)}</th>`).join("");
-  const ncol = (withMatch ? 11 : 10) + (withMatch ? 1 : books.length);
+  const ncol = (withMatch ? 15 : 14) + (withMatch ? 1 : books.length);
+  const taxTxt = Math.round(TAX() * 100) + "%";
   let prev = null;
-  let h = `<div class="tw"><table><thead><tr>${withMatch ? "<th>Mecz</th>" : ""}<th>Zawodnik</th><th>Rynek</th><th>Linia</th>${bookCols}<th class="n">Śr.</th><th class="n">Przewaga</th><th class="n">L5</th><th class="n">L10</th><th>Ostatnie 5</th><th class="n">p</th><th class="n">EV</th></tr></thead><tbody>`;
+  let h = `<div class="tw"><table><thead><tr>${withMatch ? "<th>Mecz</th>" : ""}<th>Zawodnik</th><th>Rynek</th><th>Linia</th>${bookCols}<th class="n">Śr.</th><th class="n">Przewaga</th><th class="n">L5</th><th class="n">L10</th><th class="n" title="Pokrycie w bieżącym sezonie">${seasonLabel(seasonStart())}</th><th class="n" title="Pokrycie w poprzednim sezonie">${seasonLabel(prevSeasonStart())}</th><th>Ostatnie 5</th><th class="n">p</th><th class="n">EV</th><th class="n" title="Najniższy kurs u polskiego bukmachera, przy którym zakład wychodzi na zero z podatkiem ${taxTxt} (1 / (0,88 × p))">Opł. od (PL)</th><th class="n" title="Wpisz kurs ze swojego bukmachera – EV liczone z podatkiem ${taxTxt}">Twój kurs → EV</th></tr></thead><tbody>`;
   for (const a of rows) {
-    const key = a.m.id + "|" + (a.pr.pid || a.pr.n) + "|" + a.pr.st + "|" + a.pr.l + "|" + a.s;
+    const key = a.key;
     const who = a.pr.pid || a.pr.n, same = !withMatch && who === prev;
     prev = who;
     const plCell = same ? '<td class="pl"></td>' : `<td class="pl">${esc(a.name)}<small>${esc([a.pos, a.team].filter(Boolean).join(" · "))}${a.pr.pid ? ` · ${a.starts5}/5 w składzie` : ""}</small></td>`;
@@ -327,8 +369,9 @@ function propTable(rows, books, withMatch) {
       <td>${esc(statName(a.pr.st))}</td><td class="num">${lineTxt(a.s, a.pr.l)}</td>
       ${withMatch ? bestCell : oddsCells(a, books)}
       <td class="n num">${fmt(a.avg)}</td><td class="n">${a.edge != null && a.edge > 0.005 ? `<span class="ev pos">${pct(a.edge, 1)}</span>` : '<span class="ev neg">—</span>'}</td>
-      <td class="n">${covCell(a.c5)}</td><td class="n">${covCell(a.c10)}</td><td>${dotsCell(a)}</td>
-      <td class="n num">${a.p != null ? (a.p * 100).toFixed(0) + "%" : "—"}</td><td class="n">${evCell(a.ev)}</td></tr>`;
+      <td class="n">${covCell(a.c5)}</td><td class="n">${covCell(a.c10)}</td><td class="n">${covCell(a.cS)}</td><td class="n">${covCell(a.cP)}</td><td>${dotsCell(a)}</td>
+      <td class="n num">${a.p != null ? (a.p * 100).toFixed(0) + "%" : "—"}</td><td class="n">${evCell(a.ev)}</td>
+      <td class="n">${a.plMin != null ? `<span class="mk">${fmt(a.plMin)}</span>` : '<span class="ev neg">—</span>'}</td><td class="n">${myCell(a)}</td></tr>`;
     if (S.openRows.has(key)) h += `<tr class="logrow"><td colspan="${ncol}">${withMatch ? allOffers(a) : ""}${gameLog(a)}</td></tr>`;
   }
   return h + "</tbody></table></div>";
@@ -416,7 +459,15 @@ function render() {
   bindFilters();
   $("#more")?.addEventListener("click", () => { S.limit += 60; render(); });
 }
+document.addEventListener("input", e => {
+  const inp = e.target.closest("input.my"); if (!inp) return;
+  const k = inp.dataset.k, v = inp.value.trim();
+  if (v) S.my[k] = v; else delete S.my[k];
+  inp.nextElementSibling.innerHTML = myEvHTML(+inp.dataset.p, v);
+  clearTimeout(inp._t); inp._t = setTimeout(() => store.set("my", S.my), 300);
+});
 document.addEventListener("click", e => {
+  if (e.target.closest("input, select, label")) return;
   const mh = e.target.closest(".mh");
   if (mh) { const id = mh.dataset.m; S.open.has(id) ? S.open.delete(id) : S.open.add(id); render(); return; }
   const tr = e.target.closest("tr.row");
@@ -441,6 +492,9 @@ $("#nav").addEventListener("click", e => {
   const saved = store.get("books", null);
   S.books = Array.isArray(saved) ? saved.filter(b => D.bookmakers.includes(b)) : null;
   if (S.books && !S.books.length) S.books = null;
+  const ids = new Set(D.matches.map(m => m.id));
+  for (const k of Object.keys(S.my)) if (!ids.has(k.split("|")[0])) delete S.my[k];
+  store.set("my", S.my);
   $("#demo").hidden = !D.demo;
   const g = new Date(D.generated);
   $("#upd").textContent = "aktualizacja " + g.toLocaleDateString("pl-PL", {day: "2-digit", month: "2-digit"}) + ", " + dtf.format(g);
