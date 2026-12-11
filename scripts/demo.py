@@ -46,6 +46,10 @@ def poisson(rng, lam):
         k += 1
 
 
+def season_of(d):
+    return d.year if d.month >= 7 else d.year - 1
+
+
 def p_over(lam, line):
     k = int(math.floor(line))
     return 1 - sum(math.exp(-lam) * lam ** i / math.factorial(i) for i in range(k + 1))
@@ -74,12 +78,14 @@ class World:
                 self.teams[str(tid)] = {"id": str(tid), "name": espn_name, "odds": odds_name, "abbr": espn_name[:3].upper(),
                                         "lg": lg, "slug": slug, "lname": lname, "roster": roster}
                 ids.append(str(tid))
-            # przeszle mecze: 12 kolejek
-            for r in range(12, 0, -1):
+            # przeszle mecze: 30 kolejek poprzedniego sezonu + 12 biezacego
+            prev_end = datetime(season_of(now), 5, 25, 15, tzinfo=timezone.utc)
+            dates = [prev_end - timedelta(days=7 * r) for r in range(29, -1, -1)]
+            dates += [now - timedelta(days=7 * r - rng.randint(0, 2), hours=rng.randint(0, 6)) for r in range(12, 0, -1)]
+            for d in dates:
                 rng.shuffle(ids)
                 for i in range(0, len(ids) - 1, 2):
                     eid += 1
-                    d = now - timedelta(days=7 * r - rng.randint(0, 2), hours=rng.randint(0, 6))
                     self.events[str(eid)] = self.make_game(str(eid), lg, ids[i], ids[i + 1], d, True)
             # nadchodzace
             rng.shuffle(ids)
@@ -146,8 +152,10 @@ class World:
             return {"events": evs}, {}
         if path.endswith("/schedule"):
             tid = parts[-2]
+            season = int((params or {}).get("season") or season_of(self.now))
             evs = [self.espn_event_json(e) for e in self.events.values()
-                   if e["lg"] == lg and tid in (e["home"], e["away"]) and e["completed"]]
+                   if e["lg"] == lg and tid in (e["home"], e["away"]) and e["completed"]
+                   and season_of(datetime.strptime(e["date"], "%Y-%m-%dT%H:%MZ")) == season]
             return {"events": evs}, {}
         if path.endswith("/summary"):
             ev = self.events[str(params["event"])]
