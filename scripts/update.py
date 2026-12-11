@@ -139,43 +139,83 @@ def espn_upcoming(espn, league, now, days_ahead, diag):
     return list(events.values())
 
 
-def team_logs(espn, league, team_id, budget, cache, diag, last_n=10):
-    """Ostatnie mecze ligowe druzyny -> (logi zawodnikow, kandydaci do dopasowania nazwisk)."""
-    ck = f"{league}:{team_id}"
+def season_year(d):
+    """Sezon ligowy w Europie zaczyna sie latem: grudzien 2026 -> sezon 2026 (2026/27)."""
+    return d.year if d.month >= 7 else d.year - 1
+
+
+def is_completed(e):
+    return bool((((e.get("competitions") or [{}])[0].get("status") or {}).get("type") or {}).get("completed"))
+
+
+def team_events(espn, league, team_id, seasons, cache, diag):
+    """Ukonczone mecze ligowe druzyny z biezacego (i poprzedniego) sezonu, od najnowszego."""
+    ck = f"ev:{league}:{team_id}"
     if ck in cache:
         return cache[ck]
-    try:
-        sched = espn.schedule(league, team_id)
-    except HttpError as ex:
-        diag["errors"].append(f"ESPN schedule {league}/{team_id}: {ex}")
-        cache[ck] = ({}, [])
-        return cache[ck]
-    done = [e for e in sched
-            if (((e.get("competitions") or [{}])[0].get("status") or {}).get("type") or {}).get("completed")]
-    done.sort(key=lambda e: e.get("date") or "", reverse=True)
-    logs, cands = {}, {}
-    for e in done[:last_n]:
-        eid = str(e["id"])
-        cached = os.path.exists(os.path.join(espn.cache_dir, f"{eid}.json"))
-        if not cached and budget["left"] <= 0:
-            diag["espn"]["skipped_budget"] += 1
-            continue
+    evs = {}
+    for i, season in enumerate(seasons):
         try:
-            s = espn.summary(league, eid)
+            # biezacy sezon bez parametru (domyslny w ESPN), poprzedni z ?season=
+            sched = espn.schedule(league, team_id, season=None if i == 0 else season)
         except HttpError as ex:
-            diag["errors"].append(f"ESPN mecz {eid}: {ex}")
+            (diag["errors"] if i == 0 else diag["warnings"]).append(
+                f"ESPN terminarz {league}/{team_id} (sezon {season}): {ex}")
             continue
-        if not cached:
-            budget["left"] -= 1
+        for e in sched:
+            if is_completed(e) and e.get("id") is not None:
+                evs.setdefault(str(e["id"]), e)
+    done = sorted(evs.values(), key=lambda e: e.get("date") or "", reverse=True)
+    cache[ck] = done
+    return done
+
+
+def prefetch_history(espn, team_ev, depth_steps, budget, diag):
+    """Pobiera brakujace mecze do cache: najpierw ostatnie mecze wszystkich druzyn, potem starsze,
+    zeby przy wyczerpanym limicie kazdy mial chociaz L5/L10."""
+    for step, depth in enumerate(depth_steps):
+        last = step == len(depth_steps) - 1
+        for (league, _tid), evs in team_ev.items():
+            for e in evs[:depth]:
+                eid = str(e["id"])
+                if os.path.exists(os.path.join(espn.cache_dir, f"{eid}.json")):
+                    continue
+                if budget["left"] <= 0:
+                    if last:
+                        diag["espn"]["skipped_budget"] += 1
+                    continue
+                try:
+                    espn.summary(league, eid)
+                except HttpError as ex:
+                    diag["errors"].append(f"ESPN mecz {eid}: {ex}")
+                budget["left"] -= 1
+
+
+def team_logs(espn, league, team_id, evs, season_start, cache, last_n):
+    """Mecze druzyny z cache -> (logi zawodnikow, kandydaci do dopasowania nazwisk).
+
+    Kandydaci to zawodnicy z biezacego sezonu (albo z 10 ostatnich meczow, gdy sezon dopiero
+    ruszyl), zeby nie mylic obecnej kadry z pilkarzami, ktorzy juz odeszli."""
+    ck = f"logs:{league}:{team_id}"
+    if ck in cache:
+        return cache[ck]
+    logs, cands = {}, {}
+    for i, e in enumerate(evs[:last_n]):
+        s = espn.summary(league, str(e["id"]), allow_fetch=False)
+        if not s:
+            continue
+        d = (s.get("date") or e.get("date") or "")[:10]
         opp = next((t for t in s["teams"] if t["id"] != str(team_id)), {})
+        recent = d >= season_start or i < 10
         for p in s["players"]:
             if p["team"] != str(team_id):
                 continue
-            cands.setdefault(p["id"], {"id": p["id"], "name": p["name"], "short": p["short"], "pos": p["pos"]})
+            if recent:
+                cands.setdefault(p["id"], {"id": p["id"], "name": p["name"], "short": p["short"], "pos": p["pos"]})
             if not (p["starter"] or p["subIn"]):
                 continue
             logs.setdefault(p["id"], []).append({
-                "d": (s.get("date") or "")[:10],
+                "d": d,
                 "opp": opp.get("abbr") or (opp.get("name") or "")[:3].upper(),
                 "s": 1 if p["starter"] else 0,
                 "m": p["mins"],
@@ -363,16 +403,43 @@ def run(cfg, key, now=None, odds_fetch=http_json, espn_fetch=http_json, out_dir=
         props_by_event = collect_props(full, books, diag, debug)
         diag["odds_api"].update({"calls": odds.calls, "remaining": odds.remaining, "events": len(events)})
 
-        # ESPN: dopasowanie meczow i logi zawodnikow
-        budget = {"left": cfg.get("max_new_summaries", 350)}
+        # ESPN: dopasowanie meczow
+        budget = {"left": cfg.get("max_new_summaries", 600)}
         tcache = {}
         espn_by_league = {}
         leagues_with_events = {e["_league"]["odds_slug"] for e in events if props_by_event.get(str(e["id"]))}
         for lg in leagues:
             if lg.get("espn") and lg["odds_slug"] in leagues_with_events:
                 espn_by_league[lg["odds_slug"]] = espn_upcoming(espn, lg["espn"], now, days, diag)
+        events = sorted(events, key=lambda x: x.get("date") or "")
+        espn_pair, teams_needed = {}, []
+        for e in events:
+            lg = e["_league"]
+            eid = str(e["id"])
+            if not lg.get("espn"):
+                continue
+            ee = match_events([e], espn_by_league.get(lg["odds_slug"], [])).get(eid)
+            if ee:
+                espn_pair[eid] = ee
+                if props_by_event.get(eid):
+                    for side in ("home", "away"):
+                        k = (lg["espn"], ee[side]["id"])
+                        if k not in teams_needed:
+                            teams_needed.append(k)
 
-        for e in sorted(events, key=lambda x: x.get("date") or ""):
+        # ESPN: historia druzyn (biezacy + poprzedni sezon), najpierw najnowsze mecze
+        cur_season = season_year(now)
+        season_start = f"{cur_season}-07-01"
+        seasons = [cur_season, cur_season - 1] if cfg.get("history_prev_season", True) else [cur_season]
+        hist_n = cfg.get("history_games", 40)
+        team_ev = {k: team_events(espn, k[0], k[1], seasons, tcache, diag) for k in teams_needed}
+        prefetch_history(espn, team_ev, [5, 10, hist_n], budget, diag)
+        diag["espn"]["history_games"] = hist_n
+        diag["espn"]["teams"] = len(team_ev)
+        diag["espn"]["prev_season_games"] = len({str(x["id"]) for evs in team_ev.values() for x in evs
+                                                 if (x.get("date") or "")[:10] < season_start})
+
+        for e in events:
             lg = e["_league"]
             eid = str(e["id"])
             props = props_by_event.get(eid, {})
@@ -381,8 +448,7 @@ def run(cfg, key, now=None, odds_fetch=http_json, espn_fetch=http_json, out_dir=
                  "props": []}
             team_ids = {}
             if lg.get("espn"):
-                pair = match_events([e], espn_by_league.get(lg["odds_slug"], []))
-                ee = pair.get(eid)
+                ee = espn_pair.get(eid)
                 if ee:
                     m["espn_id"] = ee["id"]
                     team_ids = {"home": ee["home"]["id"], "away": ee["away"]["id"]}
@@ -391,7 +457,8 @@ def run(cfg, key, now=None, odds_fetch=http_json, espn_fetch=http_json, out_dir=
             cand_by_side, logs_by_side = {}, {}
             if team_ids and props:
                 for side, tid in team_ids.items():
-                    lg_logs, cands = team_logs(espn, lg["espn"], tid, budget, tcache, diag)
+                    lg_logs, cands = team_logs(espn, lg["espn"], tid, team_ev.get((lg["espn"], tid), []),
+                                               season_start, tcache, hist_n)
                     logs_by_side[side] = lg_logs
                     cand_by_side[side] = cands
                 m["stats"] = True
@@ -462,7 +529,9 @@ def run(cfg, key, now=None, odds_fetch=http_json, espn_fetch=http_json, out_dir=
         "stats": {k: {"name": v[0], "has_data": bool(v[1])} for k, v in STATS.items()},
         "stat_order": ESPN_STAT_ORDER,
         "settings": {k: cfg.get(k) for k in ("min_games", "min_starts_l5", "min_ev", "min_odds", "max_odds", "tax",
-                                             "min_minutes")} | {"hist_k": HIST_K, "min_cov5": cfg.get("pick_min_cov5", 3)},
+                                             "min_minutes")} | {"hist_k": HIST_K, "min_cov5": cfg.get("pick_min_cov5", 3),
+                                                                "season_start": f"{season_year(now)}-07-01",
+                                                                "history_games": cfg.get("history_games", 40)},
         "matches": [compact_match(m) for m in matches],
         "players": players,
         "diag": diag,
