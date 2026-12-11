@@ -196,8 +196,9 @@ class ESPN:
         data = self._get(f"{self.BASE}/{league}/scoreboard", {"dates": yyyymmdd})
         return data.get("events") or []
 
-    def schedule(self, league, team_id):
-        data = self._get(f"{self.BASE}/{league}/teams/{team_id}/schedule")
+    def schedule(self, league, team_id, season=None):
+        params = {"season": season} if season else None
+        data = self._get(f"{self.BASE}/{league}/teams/{team_id}/schedule", params)
         return data.get("events") or []
 
     def summary(self, league, event_id, allow_fetch=True):
