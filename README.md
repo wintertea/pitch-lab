@@ -23,15 +23,16 @@ Uwaga: zapytanie o bukmachera spoza wyboru zajmuje wolny slot w planie, jeśli j
 ## Skąd dane
 
 - **Kursy**: odds-api.io (Twój klucz).
-- **Statystyki zawodników**: darmowe, nieoficjalne API ESPN – Premier League, LaLiga, Serie A, Bundesliga, Ligue 1. Liczone są tylko mecze ligowe i tylko występy od 30 minut.
+- **Statystyki zawodników**: darmowe, nieoficjalne API ESPN – Premier League, LaLiga, Serie A, Bundesliga, Ligue 1. Liczone są tylko mecze ligowe i tylko występy od 30 minut. Historia sięga bieżącego i poprzedniego sezonu (do 40 meczów na zawodnika, `history_games` w `config.json`). Pobrane mecze zostają w `cache/espn`, a każda aktualizacja dociąga najwyżej `max_new_summaries` nowych – najpierw najnowsze, więc pełna historia uzupełnia się w ciągu kilku aktualizacji.
 - **Ekstraklasa**: na razie tylko porównanie kursów (ESPN jej nie ma). Statystyki dla Ekstraklasy oraz odbiorów i podań wymagałyby płatnego źródła (np. API-Football Pro).
 
 ## Jak liczone są liczby
 
-- **L5 / L10**: w ilu z ostatnich 5 / 10 występów zawodnik przebił linię.
+- **L5 / L10**: w ilu z ostatnich 5 / 10 występów zawodnik przebił linię. Kolumny z sezonami (np. 2026/27, 2025/26) to pokrycie w całym bieżącym i poprzednim sezonie.
 - **Przewaga**: o ile najlepszy kurs jest wyższy od średniej u bukmacherów.
-- **p**: historia zawodnika (wygładzona, z większą wagą dla ostatnich 5 meczów) zmieszana z ceną rynkową bez marży. Przy 10 meczach historia waży ok. 45%.
+- **p**: historia zawodnika (ostatnie 5, ostatnie 10 i cała zapisana historia, każda wygładzona w stronę ceny rynkowej) zmieszana z ceną rynkową bez marży. Przy 10 meczach historia waży ok. 45%.
 - **EV** = p × najlepszy kurs − 1, bez podatku.
+- **Opł. od (PL)** = 1 / (0,88 × p): najniższy kurs u polskiego bukmachera, przy którym zakład z podatkiem 12% wychodzi na zero. W kolumnie „Twój kurs” możesz wpisać kurs ze swojego bukmachera – strona policzy EV z podatkiem (p × 0,88 × kurs − 1). Wpisane kursy zapamiętuje tylko Twoja przeglądarka. Filtr „Opłaca się od ≤” pokazuje linie, które opłacają się już przy podanym kursie.
 - **Archiwum**: najlepsze typy z TOP Value zapisują się przed meczem po najlepszym kursie (1 j.) i rozliczają się po meczu. Wygrana z podatkiem 12%: 0,88 × kurs − 1. Zawodnik, który nie zagrał = zwrot.
 
 Progi (minimalne EV, kursy, liczba meczów itd.) zmienisz w `config.json`.
