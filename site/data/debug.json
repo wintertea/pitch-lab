@@ -1,0 +1,108 @@
+{
+ "generated": "2026-12-11T17:54:22Z",
+ "samples": {
+  "Superbet | Player To Score or Assist": [
+   {
+    "label": "Alex Iwobi",
+    "hdp": 0.5,
+    "over": "2.90"
+   },
+   {
+    "label": "Antonee Robinson",
+    "hdp": 0.5,
+    "over": "5.10"
+   },
+   {
+    "label": "Cesar Palacios",
+    "hdp": 0.5,
+    "over": "2.75"
+   }
+  ],
+  "Superbet | Player to be Booked": [
+   {
+    "label": "Alex Iwobi",
+    "hdp": 0.5,
+    "over": "4.30"
+   },
+   {
+    "label": "Antonee Robinson",
+    "hdp": 0.5,
+    "over": "3.75"
+   },
+   {
+    "label": "Bernd Leno",
+    "hdp": 0.5,
+    "over": "7.70"
+   }
+  ]
+ },
+ "diag": {
+  "generated": "2026-12-11T17:54:22Z",
+  "errors": [],
+  "warnings": [],
+  "leagues": [
+   {
+    "name": "Premier League",
+    "slug": "england-premier-league",
+    "found": true,
+    "events_in_api": 140
+   },
+   {
+    "name": "LaLiga",
+    "slug": "spain-laliga",
+    "found": true,
+    "events_in_api": 118
+   },
+   {
+    "name": "Serie A",
+    "slug": "italy-serie-a",
+    "found": true,
+    "events_in_api": 130
+   },
+   {
+    "name": "Bundesliga",
+    "slug": "germany-bundesliga",
+    "found": true,
+    "events_in_api": 117
+   },
+   {
+    "name": "Ligue 1",
+    "slug": "france-ligue-1",
+    "found": true,
+    "events_in_api": 90
+   },
+   {
+    "name": "Ekstraklasa",
+    "slug": "poland-ekstraklasa",
+    "found": true,
+    "events_in_api": 64
+   }
+  ],
+  "bookmakers": {
+   "Superbet": {
+    "events": 46,
+    "events_with_props": 0,
+    "entries": 0,
+    "unparsed": 0,
+    "markets": {
+     "Player To Score or Assist": 1409,
+     "Player to be Booked": 1512
+    }
+   }
+  },
+  "unmatched_events": [],
+  "unmatched_players": [],
+  "espn": {
+   "calls": 0,
+   "cached": 0,
+   "skipped_budget": 0
+  },
+  "odds_api": {
+   "bookmakers_source": "wybór na koncie odds-api.io",
+   "calls": 13,
+   "remaining": "88",
+   "events": 46
+  },
+  "picks_added": 0
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "picks": [],
+ "summary": {
+  "total": 0,
+  "open": 0,
+  "settled": 0,
+  "won": 0,
+  "void": 0,
+  "hit": null,
+  "profit": 0,
+  "roi": null,
+  "avg_odds": null,
+  "by_stat": {}
+ },
+ "tax": 0.12,
+ "updated": "2026-12-11T17:54:22Z"
+}
