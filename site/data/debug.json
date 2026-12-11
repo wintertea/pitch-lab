@@ -1,6 +1,244 @@
 {
- "generated": "2026-12-11T17:54:22Z",
+ "generated": "2026-12-11T18:02:32Z",
  "samples": {
+  "Stoiximan | Player Shots on Target HT": [
+   {
+    "label": "Alex Iwobi",
+    "hdp": 0.5,
+    "over": "3.200"
+   },
+   {
+    "label": "Alex Iwobi",
+    "hdp": 1.5,
+    "over": "13.000"
+   },
+   {
+    "label": "Alex Iwobi",
+    "hdp": 2.5,
+    "over": "23.000"
+   }
+  ],
+  "Stoiximan | Player To Score or Assist": [
+   {
+    "label": "Alex Iwobi",
+    "hdp": 0.5,
+    "over": "2.850"
+   },
+   {
+    "label": "Antonee Robinson",
+    "hdp": 0.5,
+    "over": "5.200"
+   },
+   {
+    "label": "Cesar Palacios",
+    "hdp": 0.5,
+    "over": "2.850"
+   }
+  ],
+  "Stoiximan | Player Tackles": [
+   {
+    "label": "Alex Iwobi",
+    "hdp": 0.5,
+    "over": "1.240"
+   },
+   {
+    "label": "Alex Iwobi",
+    "hdp": 1.5,
+    "over": "2.070"
+   },
+   {
+    "label": "Alex Iwobi",
+    "hdp": 2.5,
+    "over": "4.400"
+   }
+  ],
+  "Stoiximan | Player to be Booked": [
+   {
+    "label": "Alex Iwobi",
+    "hdp": 0.5,
+    "over": "6.700"
+   },
+   {
+    "label": "Antonee Robinson",
+    "hdp": 0.5,
+    "over": "4.600"
+   },
+   {
+    "label": "Bernd Leno",
+    "hdp": 0.5,
+    "over": "10.500"
+   }
+  ],
+  "Stoiximan | Player To Be Fouled": [
+   {
+    "label": "Alex Iwobi",
+    "hdp": 0.5,
+    "over": "1.550"
+   },
+   {
+    "label": "Alex Iwobi",
+    "hdp": 1.5,
+    "over": "3.500"
+   },
+   {
+    "label": "Alex Iwobi",
+    "hdp": 2.5,
+    "over": "9.000"
+   }
+  ],
+  "Stoiximan | Player to be Sent Off": [
+   {
+    "label": "Alex Iwobi",
+    "hdp": 0.5,
+    "over": "50.000"
+   },
+   {
+    "label": "Antonee Robinson",
+    "hdp": 0.5,
+    "over": "35.000"
+   },
+   {
+    "label": "Bernd Leno",
+    "hdp": 0.5,
+    "over": "70.000"
+   }
+  ],
+  "Stoiximan | Player Shots on Target": [
+   {
+    "label": "Alex Iwobi",
+    "hdp": 0.5,
+    "over": "1.910"
+   },
+   {
+    "label": "Alex Iwobi",
+    "hdp": 1.5,
+    "over": "5.500"
+   },
+   {
+    "label": "Alex Iwobi",
+    "hdp": 2.5,
+    "over": "14.500"
+   }
+  ],
+  "Stoiximan | Player Passes": [
+   {
+    "label": "Alex Iwobi",
+    "hdp": 48.5,
+    "over": "1.670"
+   },
+   {
+    "label": "Alex Iwobi",
+    "hdp": 52.5,
+    "over": "1.850"
+   },
+   {
+    "label": "Alex Iwobi",
+    "hdp": 56.5,
+    "over": "2.070"
+   }
+  ],
+  "Stoiximan | Player To Assist": [
+   {
+    "label": "Alex Iwobi",
+    "hdp": 0.5,
+    "over": "4.850"
+   },
+   {
+    "label": "Alex Iwobi",
+    "hdp": 1.5,
+    "over": "19.500"
+   },
+   {
+    "label": "Antonee Robinson",
+    "hdp": 0.5,
+    "over": "5.900"
+   }
+  ],
+  "Stoiximan | Goalkeeper Saves": [
+   {
+    "label": "Bernd Leno",
+    "hdp": 1.5,
+    "over": "1.250"
+   },
+   {
+    "label": "Bernd Leno",
+    "hdp": 2.5,
+    "over": "1.800"
+   },
+   {
+    "label": "Bernd Leno",
+    "hdp": 3.5,
+    "over": "3.000"
+   }
+  ],
+  "Stoiximan | Player Shots": [
+   {
+    "label": "Alex Iwobi",
+    "hdp": 0.5,
+    "over": "1.120"
+   },
+   {
+    "label": "Alex Iwobi",
+    "hdp": 1.5,
+    "over": "1.650"
+   },
+   {
+    "label": "Alex Iwobi",
+    "hdp": 2.5,
+    "over": "2.920"
+   }
+  ],
+  "Stoiximan | Player Fouls": [
+   {
+    "label": "Alex Iwobi",
+    "hdp": 0.5,
+    "over": "1.670"
+   },
+   {
+    "label": "Alex Iwobi",
+    "hdp": 1.5,
+    "over": "4.100"
+   },
+   {
+    "label": "Alex Iwobi",
+    "hdp": 2.5,
+    "over": "10.750"
+   }
+  ],
+  "Stoiximan | Player Offsides": [
+   {
+    "label": "Alex Iwobi",
+    "hdp": 0.5,
+    "over": "3.700"
+   },
+   {
+    "label": "Alex Iwobi",
+    "hdp": 1.5,
+    "over": "15.500"
+   },
+   {
+    "label": "Alex Iwobi",
+    "hdp": 2.5,
+    "over": "24.000"
+   }
+  ],
+  "Stoiximan | Player Shots HT": [
+   {
+    "label": "Alex Iwobi",
+    "hdp": 0.5,
+    "over": "1.600"
+   },
+   {
+    "label": "Alex Iwobi",
+    "hdp": 1.5,
+    "over": "3.800"
+   },
+   {
+    "label": "Alex Iwobi",
+    "hdp": 2.5,
+    "over": "10.000"
+   }
+  ],
   "Superbet | Player To Score or Assist": [
    {
     "label": "Alex Iwobi",
@@ -27,17 +265,17 @@
    {
     "label": "Antonee Robinson",
     "hdp": 0.5,
-    "over": "3.75"
+    "over": "3.85"
    },
    {
     "label": "Bernd Leno",
     "hdp": 0.5,
-    "over": "7.70"
+    "over": "7.90"
    }
   ]
  },
  "diag": {
-  "generated": "2026-12-11T17:54:22Z",
+  "generated": "2026-12-11T18:02:32Z",
   "errors": [],
   "warnings": [],
   "leagues": [
@@ -79,30 +317,223 @@
    }
   ],
   "bookmakers": {
+   "Stoiximan": {
+    "events": 46,
+    "events_with_props": 39,
+    "entries": 49158,
+    "unparsed": 0,
+    "markets": {
+     "Player Shots on Target HT": 3953,
+     "Player To Score or Assist": 1177,
+     "Player Tackles": 7020,
+     "Player to be Booked": 1542,
+     "Player To Be Fouled": 7780,
+     "Player to be Sent Off": 1545,
+     "Player Shots on Target": 5172,
+     "Player Passes": 10563,
+     "Player To Assist": 2454,
+     "Goalkeeper Saves": 385,
+     "Player Shots": 7831,
+     "Player Fouls": 7912,
+     "Player Offsides": 2495,
+     "Player Shots HT": 5753
+    }
+   },
    "Superbet": {
     "events": 46,
     "events_with_props": 0,
     "entries": 0,
     "unparsed": 0,
     "markets": {
-     "Player To Score or Assist": 1409,
-     "Player to be Booked": 1512
+     "Player To Score or Assist": 1407,
+     "Player to be Booked": 1511
     }
    }
   },
   "unmatched_events": [],
-  "unmatched_players": [],
+  "unmatched_players": [
+   "Abdul Fatawu Issahaku (Ipswich Town - Newcastle United)",
+   "Aboubacar Sangare (Elche CF - Sevilla FC)",
+   "Adama Mohamed Camara (Paris Saint-Germain - Paris FC)",
+   "Adrian Dela (Levante UD - Deportivo Alaves)",
+   "Agustin Albarracin Basil (Cagliari Calcio - Venezia FC)",
+   "Akor Jerome Adams (Cagliari Calcio - Venezia FC)",
+   "Alberto Risco Alcantara (Real Sociedad San Sebastian - Getafe CF)",
+   "Alejandro Cichero (Udinese Calcio - Frosinone Calcio)",
+   "Alejandro Jimenez (Parma Calcio - ACF Fiorentina)",
+   "Alex Grimaldo (Atletico Madrid - Valencia CF)",
+   "Alexander Freeman (Villarreal CF - Rayo Vallecano)",
+   "Alexsandro De Souza (FC Lorient - Lille OSC)",
+   "Amadou Diakite (Stade Brest 29 - ESTAC Troyes)",
+   "Amar Fatah (US Lecce - Sassuolo Calcio)",
+   "Angelino Tasende (RC Deportivo de A Coruna - Athletic Bilbao)",
+   "Antoni Milambo (Fulham FC - Brentford FC)",
+   "Antony Matheus dos Santos (Real Betis Seville - Racing Santander)",
+   "Ayoube Amaimouni Echghouyab (Borussia Monchengladbach - Eintracht Frankfurt)",
+   "Ben Broggio (Coventry City - Aston Villa)",
+   "Ben Lhassine Kone (Udinese Calcio - Frosinone Calcio)",
+   "Bradley Burrowes (Coventry City - Aston Villa)",
+   "Bradley Slade (Fulham FC - Brentford FC)",
+   "Brian Farinas Perez (Malaga CF - FC Barcelona)",
+   "Cajetan Benjamin Lenz (TSG Hoffenheim - Bayern Munich)",
+   "Carlos Benavidez (Levante UD - Deportivo Alaves)",
+   "Carlos Jonas Alcaraz (Brighton & Hove Albion - Everton FC)",
+   "Charlie Dinsdale (Sunderland AFC - Nottingham Forest)",
+   "Chibuzo Nwoko (Fulham FC - Brentford FC)",
+   "Christopher Rigg (Sunderland AFC - Nottingham Forest)",
+   "Cristian Mazzara (Como 1907 - Bologna FC)",
+   "Daniel Martinez Moreno (Atletico Madrid - Valencia CF)",
+   "David Mokwa Ntusu (SC Paderborn 07 - SV 07 Elversberg)",
+   "David Pejicic (Udinese Calcio - Frosinone Calcio)",
+   "David Romero (Parma Calcio - ACF Fiorentina)",
+   "David Santos (TSG Hoffenheim - Bayern Munich)",
+   "Dylan Charlton (Ipswich Town - Newcastle United)",
+   "Ebrahima Drammeh Jaiteh (Real Sociedad San Sebastian - Getafe CF)",
+   "Edoardo Morucci (Lazio Rome - AS Roma)",
+   "Ellis Reco Simms (Coventry City - Aston Villa)",
+   "Elysee Logbo (Le Havre AC - Le Mans FC)",
+   "Emersonn Correia da Silva (Ipswich Town - Newcastle United)",
+   "Eneko Jauregi Escobar (Malaga CF - FC Barcelona)",
+   "Enzo Faty (AJ Auxerre - Toulouse FC)",
+   "Enzo Tchato Mbiayi (Udinese Calcio - Frosinone Calcio)",
+   "Ephron Jardell Mason-Clark (Coventry City - Aston Villa)",
+   "Eros Maddy (AJ Auxerre - Toulouse FC)",
+   "Ettore Broggian (Como 1907 - Bologna FC)",
+   "Evanilson Barbosa (Arsenal FC - AFC Bournemouth)",
+   "Facundo Gonzalez Molino (Real Betis Seville - Racing Santander)",
+   "Federico Cassa (Como 1907 - Bologna FC)",
+   "Filippo Calixte Mane (Borussia Dortmund - FC Augsburg)",
+   "Filippo Grosso (Udinese Calcio - Frosinone Calcio)",
+   "Finn Barkowsky (Hamburger SV - Schalke 04)",
+   "Finn Geragusyan (Sunderland AFC - Nottingham Forest)",
+   "Flavio Nazinho (Stade Rennais FC - AS Monaco)",
+   "Florentino Luis (Ipswich Town - Newcastle United)",
+   "Francesco Gelli (Udinese Calcio - Frosinone Calcio)",
+   "Francesco Pio Esposito (Inter Milano - Torino FC)",
+   "Freddie Lane (Liverpool FC - Leeds United)",
+   "Gaetan Bakhouche Piernas (AJ Auxerre - Toulouse FC)",
+   "Geovany Tcherno Quenda (Manchester City - Chelsea FC)",
+   "Gerard Peque Fernandez (Elche CF - Sevilla FC)",
+   "Gorka Carrera Zarranz (Real Sociedad San Sebastian - Getafe CF)",
+   "Gustavo Nunes Gomes (Fulham FC - Brentford FC)",
+   "Guy-Noel Zohouri (Le Havre AC - Le Mans FC)",
+   "Harrison Reed (Fulham FC - Brentford FC)",
+   "Hugo Martin Pelaz (Real Betis Seville - Racing Santander)",
+   "Ibrahim Sulemana (US Lecce - Sassuolo Calcio)",
+   "Ibrahima Traore (Stade Brest 29 - ESTAC Troyes)",
+   "Inigo Sainz Maza Serna (Real Betis Seville - Racing Santander)",
+   "Isac Alexi Sivert Lidberg (Borussia Monchengladbach - Eintracht Frankfurt)",
+   "Isak Bergmann Johanneson (1. FC Cologne - RB Leipzig)",
+   "Ismaelo Ganiou (OGC Nice - Racing Club De Lens)",
+   "Ivan Azon Monzon (Real Sociedad San Sebastian - Getafe CF)",
+   "Ivan Balliu Campeny (Villarreal CF - Rayo Vallecano)",
+   "Jack Taylor (Ipswich Town - Newcastle United)",
+   "Jaden Philogene-Bidace (Ipswich Town - Newcastle United)",
+   "Jake Bidwell (Coventry City - Aston Villa)",
+   "Jayden Oosterwolde (Lazio Rome - AS Roma)",
+   "Jessic Ngankam (Borussia Monchengladbach - Eintracht Frankfurt)",
+   "Joane Kouakou Gadou (Borussia Dortmund - FC Augsburg)",
+   "Jonah Kusi-Asare (Fulham FC - Brentford FC)",
+   "Jonathan Christian David (Atletico Madrid - Valencia CF)",
+   "Jonathan Friemel (1. FC Cologne - RB Leipzig)",
+   "Jonny Castro Otto (Levante UD - Deportivo Alaves)",
+   "Jorge Castellanos (Real Betis Seville - Racing Santander)",
+   "Jorge Salinas Viadero (Real Betis Seville - Racing Santander)",
+   "Jose Antonio Morante (Real Betis Seville - Racing Santander)",
+   "Jose Manuel Copete (Atletico Madrid - Valencia CF)",
+   "Jose Manuel Hernando Riol (Real Betis Seville - Racing Santander)",
+   "Joselu Perez (Real Sociedad San Sebastian - Getafe CF)",
+   "Joshua Abe (Liverpool FC - Leeds United)",
+   "Joshua Sonni-Lambie (Liverpool FC - Leeds United)",
+   "Josue Casimir (AJ Auxerre - Toulouse FC)",
+   "Juan Martin Rodriguez (Cagliari Calcio - Venezia FC)",
+   "Juan Riquelme Angulo Caicedo (Sunderland AFC - Nottingham Forest)",
+   "Julius Frederik Schmahl (SC Paderborn 07 - SV 07 Elversberg)",
+   "Kaiki Bruno da Silva (Como 1907 - Bologna FC)",
+   "Kan Guy Arsene Kouassi (FC Lorient - Lille OSC)",
+   "Karl Etta Eyong (Levante UD - Deportivo Alaves)",
+   "Kaua Prates De Almeida (Borussia Dortmund - FC Augsburg)",
+   "Kaye Furo (Fulham FC - Brentford FC)",
+   "Kevin Joel Lomonaco (Elche CF - Sevilla FC)",
+   "Kevin Omoruyi (Cagliari Calcio - Venezia FC)",
+   "Kevin Santos Lopes (Fulham FC - Brentford FC)",
+   "Kike Perez (Cagliari Calcio - Venezia FC)",
+   "Kike Salas (Elche CF - Sevilla FC)",
+   "Konare Umaru (Elche CF - Sevilla FC)",
+   "Lamine Fanne (Cagliari Calcio - Venezia FC)",
+   "Look Saa Nicholas Kengkhetkid Mickelson (SC Paderborn 07 - SV 07 Elversberg)",
+   "Lorenzo Bonsignori (Como 1907 - Bologna FC)",
+   "Louis Pepe Lemke (Hamburger SV - Schalke 04)",
+   "Loum Tchaouna (Coventry City - Aston Villa)",
+   "Luka John Lynch (Coventry City - Aston Villa)",
+   "Mads Brocker (Hamburger SV - Schalke 04)",
+   "Mamadou Usman Simbakoli (Angers SCO - Strasbourg Alsace)",
+   "Marc Aguado Pallares (Elche CF - Sevilla FC)",
+   "Marlon Mustapha (Como 1907 - Bologna FC)",
+   "Matia Barzic Gutierrez (Elche CF - Sevilla FC)",
+   "Maxi Oyedele (Angers SCO - Strasbourg Alsace)",
+   "Mezian Mesloub (OGC Nice - Racing Club De Lens)",
+   "Mohamed Fares (Lazio Rome - AS Roma)",
+   "Mouhamed Lamine N'Diaye (Le Havre AC - Le Mans FC)",
+   "Muhammed Bah (Lazio Rome - AS Roma)",
+   "Muhammed Colley (Udinese Calcio - Frosinone Calcio)",
+   "Natan Bernanrdo de Souza (Real Betis Seville - Racing Santander)",
+   "Nelson Alexander Deossa (Real Betis Seville - Racing Santander)",
+   "Nicolas Gonzalez Iglesias (Ipswich Town - Newcastle United)",
+   "Nicolas-Gerrit Kuhn (Borussia Monchengladbach - Eintracht Frankfurt)",
+   "Nyamekye Awortwie-Grant (SC Paderborn 07 - SV 07 Elversberg)",
+   "Orri Steinn Oskarsson (Real Sociedad San Sebastian - Getafe CF)",
+   "Oscar Lopez (Real Sociedad San Sebastian - Getafe CF)",
+   "Otavio da Silva (Paris Saint-Germain - Paris FC)",
+   "Oumar Konate (Stade Rennais FC - AS Monaco)",
+   "Paco Esteban (US Lecce - Sassuolo Calcio)",
+   "Patrick Zabi (Paris Saint-Germain - Paris FC)",
+   "Paul Michael Junior Okon-Engstler (1. FC Cologne - RB Leipzig)",
+   "Pedro Diaz Fanjul (Villarreal CF - Rayo Vallecano)",
+   "Pedro Felipe de Jesus Gomes (Real Betis Seville - Racing Santander)",
+   "Pedro Fernandez Sarmiento (Paris Saint-Germain - Paris FC)",
+   "Pharrel Nnamdi Collins (Borussia Monchengladbach - Eintracht Frankfurt)",
+   "Rafael Nunez (Elche CF - Sevilla FC)",
+   "Rayan Vitor (Arsenal FC - AFC Bournemouth)",
+   "Riccardo Sottil (Parma Calcio - ACF Fiorentina)",
+   "Rodrigo Duarte Ribeiro (Borussia Dortmund - FC Augsburg)",
+   "Romano Floriani Mussolini (Lazio Rome - AS Roma)",
+   "Romulo Cardoso da Cruz (1. FC Cologne - RB Leipzig)",
+   "Rudy Nzingoula Matondo (Paris Saint-Germain - Paris FC)",
+   "Saad El Haddad (Cagliari Calcio - Venezia FC)",
+   "Samir Sophian Chergui (Paris Saint-Germain - Paris FC)",
+   "Samuele Pisati (Como 1907 - Bologna FC)",
+   "Sebastian Klaas (SC Paderborn 07 - SV 07 Elversberg)",
+   "Sebastian Soraas Sebulonsen (1. FC Cologne - RB Leipzig)",
+   "Stanis Idumbo Muzambo (Stade Rennais FC - AS Monaco)",
+   "Tai Abed (Levante UD - Deportivo Alaves)",
+   "Theo Eyoum (Le Havre AC - Le Mans FC)",
+   "Tiago Morais (FC Lorient - Lille OSC)",
+   "Tidiane Devernois (AJ Auxerre - Toulouse FC)",
+   "Titouan Caro (Le Havre AC - Le Mans FC)",
+   "Trevan Sanusi (Ipswich Town - Newcastle United)",
+   "Tudor Mendel-Idowu (Ipswich Town - Newcastle United)",
+   "Vakoun Bayo (Udinese Calcio - Frosinone Calcio)",
+   "Victor Garcia Raja (Levante UD - Deportivo Alaves)",
+   "Will Wright (Liverpool FC - Leeds United)",
+   "Yankhoba Ndao (Udinese Calcio - Frosinone Calcio)",
+   "Yeli Traore (FC Lorient - Lille OSC)",
+   "Yeray Alvarez (RC Deportivo de A Coruna - Athletic Bilbao)",
+   "Youssef Enriquez (Levante UD - Deportivo Alaves)",
+   "Ze Pedro Figueiredo (Cagliari Calcio - Venezia FC)",
+   "Þorir Helgason (Cagliari Calcio - Venezia FC)"
+  ],
   "espn": {
-   "calls": 0,
-   "cached": 0,
-   "skipped_budget": 0
+   "calls": 453,
+   "cached": 261,
+   "skipped_budget": 169
   },
   "odds_api": {
    "bookmakers_source": "wybór na koncie odds-api.io",
    "calls": 13,
-   "remaining": "88",
+   "remaining": "76",
    "events": 46
   },
-  "picks_added": 0
+  "picks_added": 10
  }
 }

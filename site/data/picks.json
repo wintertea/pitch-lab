@@ -1,8 +1,289 @@
 {
- "picks": [],
+ "picks": [
+  {
+   "key": "72036360|271137|sot|1.5|o",
+   "created": "2026-12-11T18:02:32Z",
+   "kickoff": "2026-12-12T16:15:00Z",
+   "league": "Ligue 1",
+   "match": "Paris Saint-Germain - Paris FC",
+   "match_id": "72036360",
+   "espn_event": "401876370",
+   "espn_league": "fra.1",
+   "player": "Lassine Sinayoko",
+   "pid": "271137",
+   "stat": "sot",
+   "line": 1.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 5.2,
+   "p": 0.3643,
+   "ev": 0.8944,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    6,
+    9
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72513364|146804|sot|1.5|o",
+   "created": "2026-12-11T18:02:32Z",
+   "kickoff": "2026-12-12T14:30:00Z",
+   "league": "Bundesliga",
+   "match": "Borussia Dortmund - FC Augsburg",
+   "match_id": "72513364",
+   "espn_event": "401884709",
+   "espn_league": "ger.1",
+   "player": "Michael Gregoritsch",
+   "pid": "146804",
+   "stat": "sot",
+   "line": 1.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 4.6,
+   "p": 0.3809,
+   "ev": 0.7521,
+   "cov5": [
+    4,
+    5
+   ],
+   "cov10": [
+    5,
+    7
+   ],
+   "status": "open"
+  },
+  {
+   "key": "71945470|250707|sot|0.5|o",
+   "created": "2026-12-11T18:02:32Z",
+   "kickoff": "2026-12-12T19:45:00Z",
+   "league": "Serie A",
+   "match": "Como 1907 - Bologna FC",
+   "match_id": "71945470",
+   "espn_event": "401874821",
+   "espn_league": "ita.1",
+   "player": "Nicoló Casale",
+   "pid": "250707",
+   "stat": "sot",
+   "line": 0.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 5.6,
+   "p": 0.3102,
+   "ev": 0.7371,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    4,
+    9
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72036360|332549|sot|0.5|o",
+   "created": "2026-12-11T18:02:32Z",
+   "kickoff": "2026-12-12T16:15:00Z",
+   "league": "Ligue 1",
+   "match": "Paris Saint-Germain - Paris FC",
+   "match_id": "72036360",
+   "espn_event": "401876370",
+   "espn_league": "fra.1",
+   "player": "Diego Coppola",
+   "pid": "332549",
+   "stat": "sot",
+   "line": 0.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 5.7,
+   "p": 0.2842,
+   "ev": 0.6199,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    3,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72513380|310692|shots|3.5|o",
+   "created": "2026-12-11T18:02:32Z",
+   "kickoff": "2026-12-12T14:30:00Z",
+   "league": "Bundesliga",
+   "match": "SC Paderborn 07 - SV 07 Elversberg",
+   "match_id": "72513380",
+   "espn_event": "401884701",
+   "espn_league": "ger.1",
+   "player": "Lukas Petkov",
+   "pid": "310692",
+   "stat": "shots",
+   "line": 3.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 5.4,
+   "p": 0.2892,
+   "ev": 0.5617,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    3,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72513372|341707|fouls|2.5|o",
+   "created": "2026-12-11T18:02:32Z",
+   "kickoff": "2026-12-12T17:30:00Z",
+   "league": "Bundesliga",
+   "match": "Borussia Monchengladbach - Eintracht Frankfurt",
+   "match_id": "72513372",
+   "espn_event": "401884705",
+   "espn_league": "ger.1",
+   "player": "Zento Uno",
+   "pid": "341707",
+   "stat": "fouls",
+   "line": 2.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 4.6,
+   "p": 0.3353,
+   "ev": 0.5424,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    4,
+    7
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72478778|297362|saves|3.5|o",
+   "created": "2026-12-11T18:02:32Z",
+   "kickoff": "2026-12-12T17:30:00Z",
+   "league": "LaLiga",
+   "match": "Malaga CF - FC Barcelona",
+   "match_id": "72478778",
+   "espn_event": "401882770",
+   "espn_league": "esp.1",
+   "player": "Joan García",
+   "pid": "297362",
+   "stat": "saves",
+   "line": 3.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 5.1,
+   "p": 0.2962,
+   "ev": 0.5106,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    3,
+    9
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221488|303444|offsides|0.5|o",
+   "created": "2026-12-11T18:02:32Z",
+   "kickoff": "2026-12-12T15:00:00Z",
+   "league": "Premier League",
+   "match": "Ipswich Town - Newcastle United",
+   "match_id": "72221488",
+   "espn_event": "401878744",
+   "espn_league": "eng.1",
+   "player": "Malick Thiaw",
+   "pid": "303444",
+   "stat": "offsides",
+   "line": 0.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 5.0,
+   "p": 0.2996,
+   "ev": 0.498,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    3,
+    8
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72513372|337306|shots|2.5|o",
+   "created": "2026-12-11T18:02:32Z",
+   "kickoff": "2026-12-12T17:30:00Z",
+   "league": "Bundesliga",
+   "match": "Borussia Monchengladbach - Eintracht Frankfurt",
+   "match_id": "72513372",
+   "espn_event": "401884705",
+   "espn_league": "ger.1",
+   "player": "Farès Chaïbi",
+   "pid": "337306",
+   "stat": "shots",
+   "line": 2.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 2.8,
+   "p": 0.5336,
+   "ev": 0.4941,
+   "cov5": [
+    5,
+    5
+   ],
+   "cov10": [
+    7,
+    7
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72513364|333837|shots|3.5|o",
+   "created": "2026-12-11T18:02:32Z",
+   "kickoff": "2026-12-12T14:30:00Z",
+   "league": "Bundesliga",
+   "match": "Borussia Dortmund - FC Augsburg",
+   "match_id": "72513364",
+   "espn_event": "401884709",
+   "espn_league": "ger.1",
+   "player": "Anton Kade",
+   "pid": "333837",
+   "stat": "shots",
+   "line": 3.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 4.1,
+   "p": 0.351,
+   "ev": 0.4391,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    4,
+    7
+   ],
+   "status": "open"
+  }
+ ],
  "summary": {
-  "total": 0,
-  "open": 0,
+  "total": 10,
+  "open": 10,
   "settled": 0,
   "won": 0,
   "void": 0,
@@ -13,5 +294,5 @@
   "by_stat": {}
  },
  "tax": 0.12,
- "updated": "2026-12-11T17:54:22Z"
+ "updated": "2026-12-11T18:02:32Z"
 }
