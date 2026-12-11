@@ -279,11 +279,291 @@
     7
    ],
    "status": "open"
+  },
+  {
+   "key": "72513372|304793|shots|2.5|o",
+   "created": "2026-12-11T18:43:17Z",
+   "kickoff": "2026-12-12T17:30:00Z",
+   "league": "Bundesliga",
+   "match": "Borussia Monchengladbach - Eintracht Frankfurt",
+   "match_id": "72513372",
+   "espn_event": "401884705",
+   "espn_league": "ger.1",
+   "player": "Jens Castrop",
+   "pid": "304793",
+   "stat": "shots",
+   "line": 2.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 4.65,
+   "p": 0.3509,
+   "ev": 0.6317,
+   "cov5": [
+    4,
+    5
+   ],
+   "cov10": [
+    5,
+    8
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72478768|390389|shots|3.5|o",
+   "created": "2026-12-11T18:43:17Z",
+   "kickoff": "2026-12-12T20:00:00Z",
+   "league": "LaLiga",
+   "match": "Real Betis Seville - Racing Santander",
+   "match_id": "72478768",
+   "espn_event": "401882775",
+   "espn_league": "esp.1",
+   "player": "Yassir Zabiri",
+   "pid": "390389",
+   "stat": "shots",
+   "line": 3.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 4.5,
+   "p": 0.3536,
+   "ev": 0.5912,
+   "cov5": [
+    4,
+    5
+   ],
+   "cov10": [
+    5,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72036360|271137|shots|2.5|o",
+   "created": "2026-12-11T18:43:17Z",
+   "kickoff": "2026-12-12T16:15:00Z",
+   "league": "Ligue 1",
+   "match": "Paris Saint-Germain - Paris FC",
+   "match_id": "72036360",
+   "espn_event": "401876370",
+   "espn_league": "fra.1",
+   "player": "Lassine Sinayoko",
+   "pid": "271137",
+   "stat": "shots",
+   "line": 2.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 3.75,
+   "p": 0.38,
+   "ev": 0.425,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    6,
+    9
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72036360|221527|sot|0.5|o",
+   "created": "2026-12-11T18:43:17Z",
+   "kickoff": "2026-12-12T16:15:00Z",
+   "league": "Ligue 1",
+   "match": "Paris Saint-Germain - Paris FC",
+   "match_id": "72036360",
+   "espn_event": "401876370",
+   "espn_league": "fra.1",
+   "player": "Pierre Lees-Melou",
+   "pid": "221527",
+   "stat": "sot",
+   "line": 0.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 4.45,
+   "p": 0.314,
+   "ev": 0.3973,
+   "cov5": [
+    4,
+    5
+   ],
+   "cov10": [
+    4,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72513366|341441|sot|1.5|o",
+   "created": "2026-12-11T18:43:17Z",
+   "kickoff": "2026-12-12T14:30:00Z",
+   "league": "Bundesliga",
+   "match": "VfB Stuttgart - Union Berlin",
+   "match_id": "72513366",
+   "espn_event": "401884708",
+   "espn_league": "ger.1",
+   "player": "Andrej Ilic",
+   "pid": "341441",
+   "stat": "sot",
+   "line": 1.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 3.55,
+   "p": 0.3772,
+   "ev": 0.3391,
+   "cov5": [
+    4,
+    5
+   ],
+   "cov10": [
+    6,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221484|307657|fouls|1.5|o",
+   "created": "2026-12-11T18:43:17Z",
+   "kickoff": "2026-12-12T15:00:00Z",
+   "league": "Premier League",
+   "match": "Fulham FC - Brentford FC",
+   "match_id": "72221484",
+   "espn_event": "401879206",
+   "espn_league": "eng.1",
+   "player": "Jaidon Anthony",
+   "pid": "307657",
+   "stat": "fouls",
+   "line": 1.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 3.85,
+   "p": 0.3476,
+   "ev": 0.3383,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    5,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72513364|333400|shots|2.5|o",
+   "created": "2026-12-11T18:43:17Z",
+   "kickoff": "2026-12-12T14:30:00Z",
+   "league": "Bundesliga",
+   "match": "Borussia Dortmund - FC Augsburg",
+   "match_id": "72513364",
+   "espn_event": "401884709",
+   "espn_league": "ger.1",
+   "player": "Arijon Ibrahimovic",
+   "pid": "333400",
+   "stat": "shots",
+   "line": 2.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 2.87,
+   "p": 0.4613,
+   "ev": 0.3239,
+   "cov5": [
+    4,
+    5
+   ],
+   "cov10": [
+    6,
+    8
+   ],
+   "status": "open"
+  },
+  {
+   "key": "71945480|259838|saves|4.5|o",
+   "created": "2026-12-11T18:43:17Z",
+   "kickoff": "2026-12-12T17:00:00Z",
+   "league": "Serie A",
+   "match": "US Lecce - Sassuolo Calcio",
+   "match_id": "71945480",
+   "espn_event": "401874982",
+   "espn_league": "ita.1",
+   "player": "Arijanet Muric",
+   "pid": "259838",
+   "stat": "saves",
+   "line": 4.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 3.15,
+   "p": 0.4128,
+   "ev": 0.3003,
+   "cov5": [
+    4,
+    5
+   ],
+   "cov10": [
+    5,
+    9
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221488|274633|sot|0.5|o",
+   "created": "2026-12-11T18:43:17Z",
+   "kickoff": "2026-12-12T15:00:00Z",
+   "league": "Premier League",
+   "match": "Ipswich Town - Newcastle United",
+   "match_id": "72221488",
+   "espn_event": "401878744",
+   "espn_league": "eng.1",
+   "player": "Sven Botman",
+   "pid": "274633",
+   "stat": "sot",
+   "line": 0.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 3.95,
+   "p": 0.3287,
+   "ev": 0.2984,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    4,
+    8
+   ],
+   "status": "open"
+  },
+  {
+   "key": "71945470|250707|shots|0.5|o",
+   "created": "2026-12-11T18:43:17Z",
+   "kickoff": "2026-12-12T19:45:00Z",
+   "league": "Serie A",
+   "match": "Como 1907 - Bologna FC",
+   "match_id": "71945470",
+   "espn_event": "401874821",
+   "espn_league": "ita.1",
+   "player": "Nicoló Casale",
+   "pid": "250707",
+   "stat": "shots",
+   "line": 0.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 2.5,
+   "p": 0.5121,
+   "ev": 0.2803,
+   "cov5": [
+    5,
+    5
+   ],
+   "cov10": [
+    6,
+    9
+   ],
+   "status": "open"
   }
  ],
  "summary": {
-  "total": 10,
-  "open": 10,
+  "total": 20,
+  "open": 20,
   "settled": 0,
   "won": 0,
   "void": 0,
@@ -294,5 +574,5 @@
   "by_stat": {}
  },
  "tax": 0.12,
- "updated": "2026-12-11T18:02:32Z"
+ "updated": "2026-12-11T18:43:17Z"
 }

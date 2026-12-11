@@ -1,38 +1,21 @@
 {
- "generated": "2026-12-11T18:02:32Z",
+ "generated": "2026-12-11T18:43:17Z",
  "samples": {
-  "Stoiximan | Player Shots on Target HT": [
+  "Stoiximan | Player Passes": [
    {
     "label": "Alex Iwobi",
-    "hdp": 0.5,
-    "over": "3.200"
+    "hdp": 48.5,
+    "over": "1.670"
    },
    {
     "label": "Alex Iwobi",
-    "hdp": 1.5,
-    "over": "13.000"
+    "hdp": 52.5,
+    "over": "1.850"
    },
    {
     "label": "Alex Iwobi",
-    "hdp": 2.5,
-    "over": "23.000"
-   }
-  ],
-  "Stoiximan | Player To Score or Assist": [
-   {
-    "label": "Alex Iwobi",
-    "hdp": 0.5,
-    "over": "2.850"
-   },
-   {
-    "label": "Antonee Robinson",
-    "hdp": 0.5,
-    "over": "5.200"
-   },
-   {
-    "label": "Cesar Palacios",
-    "hdp": 0.5,
-    "over": "2.850"
+    "hdp": 56.5,
+    "over": "2.070"
    }
   ],
   "Stoiximan | Player Tackles": [
@@ -52,140 +35,21 @@
     "over": "4.400"
    }
   ],
-  "Stoiximan | Player to be Booked": [
+  "Stoiximan | Player Offsides": [
    {
     "label": "Alex Iwobi",
     "hdp": 0.5,
-    "over": "6.700"
-   },
-   {
-    "label": "Antonee Robinson",
-    "hdp": 0.5,
-    "over": "4.600"
-   },
-   {
-    "label": "Bernd Leno",
-    "hdp": 0.5,
-    "over": "10.500"
-   }
-  ],
-  "Stoiximan | Player To Be Fouled": [
-   {
-    "label": "Alex Iwobi",
-    "hdp": 0.5,
-    "over": "1.550"
+    "over": "3.700"
    },
    {
     "label": "Alex Iwobi",
     "hdp": 1.5,
-    "over": "3.500"
+    "over": "15.500"
    },
    {
     "label": "Alex Iwobi",
     "hdp": 2.5,
-    "over": "9.000"
-   }
-  ],
-  "Stoiximan | Player to be Sent Off": [
-   {
-    "label": "Alex Iwobi",
-    "hdp": 0.5,
-    "over": "50.000"
-   },
-   {
-    "label": "Antonee Robinson",
-    "hdp": 0.5,
-    "over": "35.000"
-   },
-   {
-    "label": "Bernd Leno",
-    "hdp": 0.5,
-    "over": "70.000"
-   }
-  ],
-  "Stoiximan | Player Shots on Target": [
-   {
-    "label": "Alex Iwobi",
-    "hdp": 0.5,
-    "over": "1.910"
-   },
-   {
-    "label": "Alex Iwobi",
-    "hdp": 1.5,
-    "over": "5.500"
-   },
-   {
-    "label": "Alex Iwobi",
-    "hdp": 2.5,
-    "over": "14.500"
-   }
-  ],
-  "Stoiximan | Player Passes": [
-   {
-    "label": "Alex Iwobi",
-    "hdp": 48.5,
-    "over": "1.670"
-   },
-   {
-    "label": "Alex Iwobi",
-    "hdp": 52.5,
-    "over": "1.850"
-   },
-   {
-    "label": "Alex Iwobi",
-    "hdp": 56.5,
-    "over": "2.070"
-   }
-  ],
-  "Stoiximan | Player To Assist": [
-   {
-    "label": "Alex Iwobi",
-    "hdp": 0.5,
-    "over": "4.850"
-   },
-   {
-    "label": "Alex Iwobi",
-    "hdp": 1.5,
-    "over": "19.500"
-   },
-   {
-    "label": "Antonee Robinson",
-    "hdp": 0.5,
-    "over": "5.900"
-   }
-  ],
-  "Stoiximan | Goalkeeper Saves": [
-   {
-    "label": "Bernd Leno",
-    "hdp": 1.5,
-    "over": "1.250"
-   },
-   {
-    "label": "Bernd Leno",
-    "hdp": 2.5,
-    "over": "1.800"
-   },
-   {
-    "label": "Bernd Leno",
-    "hdp": 3.5,
-    "over": "3.000"
-   }
-  ],
-  "Stoiximan | Player Shots": [
-   {
-    "label": "Alex Iwobi",
-    "hdp": 0.5,
-    "over": "1.120"
-   },
-   {
-    "label": "Alex Iwobi",
-    "hdp": 1.5,
-    "over": "1.650"
-   },
-   {
-    "label": "Alex Iwobi",
-    "hdp": 2.5,
-    "over": "2.920"
+    "over": "24.000"
    }
   ],
   "Stoiximan | Player Fouls": [
@@ -205,23 +69,6 @@
     "over": "10.750"
    }
   ],
-  "Stoiximan | Player Offsides": [
-   {
-    "label": "Alex Iwobi",
-    "hdp": 0.5,
-    "over": "3.700"
-   },
-   {
-    "label": "Alex Iwobi",
-    "hdp": 1.5,
-    "over": "15.500"
-   },
-   {
-    "label": "Alex Iwobi",
-    "hdp": 2.5,
-    "over": "24.000"
-   }
-  ],
   "Stoiximan | Player Shots HT": [
    {
     "label": "Alex Iwobi",
@@ -239,6 +86,159 @@
     "over": "10.000"
    }
   ],
+  "Stoiximan | Player to be Booked": [
+   {
+    "label": "Alex Iwobi",
+    "hdp": 0.5,
+    "over": "6.700"
+   },
+   {
+    "label": "Antonee Robinson",
+    "hdp": 0.5,
+    "over": "4.600"
+   },
+   {
+    "label": "Bernd Leno",
+    "hdp": 0.5,
+    "over": "10.500"
+   }
+  ],
+  "Stoiximan | Player to be Sent Off": [
+   {
+    "label": "Alex Iwobi",
+    "hdp": 0.5,
+    "over": "50.000"
+   },
+   {
+    "label": "Antonee Robinson",
+    "hdp": 0.5,
+    "over": "35.000"
+   },
+   {
+    "label": "Bernd Leno",
+    "hdp": 0.5,
+    "over": "70.000"
+   }
+  ],
+  "Stoiximan | Goalkeeper Saves": [
+   {
+    "label": "Bernd Leno",
+    "hdp": 1.5,
+    "over": "1.250"
+   },
+   {
+    "label": "Bernd Leno",
+    "hdp": 2.5,
+    "over": "1.800"
+   },
+   {
+    "label": "Bernd Leno",
+    "hdp": 3.5,
+    "over": "3.000"
+   }
+  ],
+  "Stoiximan | Player Shots on Target HT": [
+   {
+    "label": "Alex Iwobi",
+    "hdp": 0.5,
+    "over": "3.200"
+   },
+   {
+    "label": "Alex Iwobi",
+    "hdp": 1.5,
+    "over": "13.000"
+   },
+   {
+    "label": "Alex Iwobi",
+    "hdp": 2.5,
+    "over": "23.000"
+   }
+  ],
+  "Stoiximan | Player Shots": [
+   {
+    "label": "Alex Iwobi",
+    "hdp": 0.5,
+    "over": "1.120"
+   },
+   {
+    "label": "Alex Iwobi",
+    "hdp": 1.5,
+    "over": "1.650"
+   },
+   {
+    "label": "Alex Iwobi",
+    "hdp": 2.5,
+    "over": "2.920"
+   }
+  ],
+  "Stoiximan | Player To Be Fouled": [
+   {
+    "label": "Alex Iwobi",
+    "hdp": 0.5,
+    "over": "1.550"
+   },
+   {
+    "label": "Alex Iwobi",
+    "hdp": 1.5,
+    "over": "3.500"
+   },
+   {
+    "label": "Alex Iwobi",
+    "hdp": 2.5,
+    "over": "9.000"
+   }
+  ],
+  "Stoiximan | Player Shots on Target": [
+   {
+    "label": "Alex Iwobi",
+    "hdp": 0.5,
+    "over": "1.910"
+   },
+   {
+    "label": "Alex Iwobi",
+    "hdp": 1.5,
+    "over": "5.500"
+   },
+   {
+    "label": "Alex Iwobi",
+    "hdp": 2.5,
+    "over": "14.500"
+   }
+  ],
+  "Stoiximan | Player To Score or Assist": [
+   {
+    "label": "Alex Iwobi",
+    "hdp": 0.5,
+    "over": "2.850"
+   },
+   {
+    "label": "Antonee Robinson",
+    "hdp": 0.5,
+    "over": "5.200"
+   },
+   {
+    "label": "Cesar Palacios",
+    "hdp": 0.5,
+    "over": "2.820"
+   }
+  ],
+  "Stoiximan | Player To Assist": [
+   {
+    "label": "Alex Iwobi",
+    "hdp": 0.5,
+    "over": "4.850"
+   },
+   {
+    "label": "Alex Iwobi",
+    "hdp": 1.5,
+    "over": "19.500"
+   },
+   {
+    "label": "Antonee Robinson",
+    "hdp": 0.5,
+    "over": "5.900"
+   }
+  ],
   "Superbet | Player To Score or Assist": [
    {
     "label": "Alex Iwobi",
@@ -253,14 +253,14 @@
    {
     "label": "Cesar Palacios",
     "hdp": 0.5,
-    "over": "2.75"
+    "over": "2.82"
    }
   ],
   "Superbet | Player to be Booked": [
    {
     "label": "Alex Iwobi",
     "hdp": 0.5,
-    "over": "4.30"
+    "over": "4.40"
    },
    {
     "label": "Antonee Robinson",
@@ -275,7 +275,7 @@
   ]
  },
  "diag": {
-  "generated": "2026-12-11T18:02:32Z",
+  "generated": "2026-12-11T18:43:17Z",
   "errors": [],
   "warnings": [],
   "leagues": [
@@ -318,35 +318,35 @@
   ],
   "bookmakers": {
    "Stoiximan": {
-    "events": 46,
-    "events_with_props": 39,
-    "entries": 49158,
+    "events": 47,
+    "events_with_props": 40,
+    "entries": 50224,
     "unparsed": 0,
     "markets": {
-     "Player Shots on Target HT": 3953,
-     "Player To Score or Assist": 1177,
-     "Player Tackles": 7020,
-     "Player to be Booked": 1542,
-     "Player To Be Fouled": 7780,
-     "Player to be Sent Off": 1545,
-     "Player Shots on Target": 5172,
-     "Player Passes": 10563,
-     "Player To Assist": 2454,
-     "Goalkeeper Saves": 385,
-     "Player Shots": 7831,
-     "Player Fouls": 7912,
-     "Player Offsides": 2495,
-     "Player Shots HT": 5753
+     "Player Passes": 10801,
+     "Player Tackles": 7172,
+     "Player Offsides": 2540,
+     "Player Fouls": 8071,
+     "Player Shots HT": 5889,
+     "Player to be Booked": 1576,
+     "Player to be Sent Off": 1579,
+     "Goalkeeper Saves": 395,
+     "Player Shots on Target HT": 4049,
+     "Player Shots": 8010,
+     "Player To Be Fouled": 7944,
+     "Player Shots on Target": 5291,
+     "Player To Score or Assist": 1206,
+     "Player To Assist": 2456
     }
    },
    "Superbet": {
-    "events": 46,
+    "events": 47,
     "events_with_props": 0,
     "entries": 0,
     "unparsed": 0,
     "markets": {
-     "Player To Score or Assist": 1407,
-     "Player to be Booked": 1511
+     "Player To Score or Assist": 1402,
+     "Player to be Booked": 1509
     }
    }
   },
@@ -384,9 +384,9 @@
    "Cristian Mazzara (Como 1907 - Bologna FC)",
    "Daniel Martinez Moreno (Atletico Madrid - Valencia CF)",
    "David Mokwa Ntusu (SC Paderborn 07 - SV 07 Elversberg)",
-   "David Pejicic (Udinese Calcio - Frosinone Calcio)",
    "David Romero (Parma Calcio - ACF Fiorentina)",
    "David Santos (TSG Hoffenheim - Bayern Munich)",
+   "Dawid Kownacki (Werder Bremen - Bayer Leverkusen)",
    "Dylan Charlton (Ipswich Town - Newcastle United)",
    "Ebrahima Drammeh Jaiteh (Real Sociedad San Sebastian - Getafe CF)",
    "Edoardo Morucci (Lazio Rome - AS Roma)",
@@ -395,6 +395,7 @@
    "Emersonn Correia da Silva (Ipswich Town - Newcastle United)",
    "Eneko Jauregi Escobar (Malaga CF - FC Barcelona)",
    "Enzo Faty (AJ Auxerre - Toulouse FC)",
+   "Enzo Fernandez (Manchester City - Chelsea FC)",
    "Enzo Tchato Mbiayi (Udinese Calcio - Frosinone Calcio)",
    "Ephron Jardell Mason-Clark (Coventry City - Aston Villa)",
    "Eros Maddy (AJ Auxerre - Toulouse FC)",
@@ -404,7 +405,6 @@
    "Federico Cassa (Como 1907 - Bologna FC)",
    "Filippo Calixte Mane (Borussia Dortmund - FC Augsburg)",
    "Filippo Grosso (Udinese Calcio - Frosinone Calcio)",
-   "Finn Barkowsky (Hamburger SV - Schalke 04)",
    "Finn Geragusyan (Sunderland AFC - Nottingham Forest)",
    "Flavio Nazinho (Stade Rennais FC - AS Monaco)",
    "Florentino Luis (Ipswich Town - Newcastle United)",
@@ -417,7 +417,6 @@
    "Gorka Carrera Zarranz (Real Sociedad San Sebastian - Getafe CF)",
    "Gustavo Nunes Gomes (Fulham FC - Brentford FC)",
    "Guy-Noel Zohouri (Le Havre AC - Le Mans FC)",
-   "Harrison Reed (Fulham FC - Brentford FC)",
    "Hugo Martin Pelaz (Real Betis Seville - Racing Santander)",
    "Ibrahim Sulemana (US Lecce - Sassuolo Calcio)",
    "Ibrahima Traore (Stade Brest 29 - ESTAC Troyes)",
@@ -427,6 +426,7 @@
    "Ismaelo Ganiou (OGC Nice - Racing Club De Lens)",
    "Ivan Azon Monzon (Real Sociedad San Sebastian - Getafe CF)",
    "Ivan Balliu Campeny (Villarreal CF - Rayo Vallecano)",
+   "Ivan Chuki (Werder Bremen - Bayer Leverkusen)",
    "Jack Taylor (Ipswich Town - Newcastle United)",
    "Jaden Philogene-Bidace (Ipswich Town - Newcastle United)",
    "Jake Bidwell (Coventry City - Aston Villa)",
@@ -435,17 +435,13 @@
    "Joane Kouakou Gadou (Borussia Dortmund - FC Augsburg)",
    "Jonah Kusi-Asare (Fulham FC - Brentford FC)",
    "Jonathan Christian David (Atletico Madrid - Valencia CF)",
-   "Jonathan Friemel (1. FC Cologne - RB Leipzig)",
    "Jonny Castro Otto (Levante UD - Deportivo Alaves)",
-   "Jorge Castellanos (Real Betis Seville - Racing Santander)",
    "Jorge Salinas Viadero (Real Betis Seville - Racing Santander)",
    "Jose Antonio Morante (Real Betis Seville - Racing Santander)",
    "Jose Manuel Copete (Atletico Madrid - Valencia CF)",
    "Jose Manuel Hernando Riol (Real Betis Seville - Racing Santander)",
-   "Joselu Perez (Real Sociedad San Sebastian - Getafe CF)",
    "Joshua Abe (Liverpool FC - Leeds United)",
    "Joshua Sonni-Lambie (Liverpool FC - Leeds United)",
-   "Josue Casimir (AJ Auxerre - Toulouse FC)",
    "Juan Martin Rodriguez (Cagliari Calcio - Venezia FC)",
    "Juan Riquelme Angulo Caicedo (Sunderland AFC - Nottingham Forest)",
    "Julius Frederik Schmahl (SC Paderborn 07 - SV 07 Elversberg)",
@@ -464,9 +460,7 @@
    "Look Saa Nicholas Kengkhetkid Mickelson (SC Paderborn 07 - SV 07 Elversberg)",
    "Lorenzo Bonsignori (Como 1907 - Bologna FC)",
    "Louis Pepe Lemke (Hamburger SV - Schalke 04)",
-   "Loum Tchaouna (Coventry City - Aston Villa)",
    "Luka John Lynch (Coventry City - Aston Villa)",
-   "Mads Brocker (Hamburger SV - Schalke 04)",
    "Mamadou Usman Simbakoli (Angers SCO - Strasbourg Alsace)",
    "Marc Aguado Pallares (Elche CF - Sevilla FC)",
    "Marlon Mustapha (Como 1907 - Bologna FC)",
@@ -478,12 +472,12 @@
    "Muhammed Bah (Lazio Rome - AS Roma)",
    "Muhammed Colley (Udinese Calcio - Frosinone Calcio)",
    "Natan Bernanrdo de Souza (Real Betis Seville - Racing Santander)",
+   "Ndjicoura Bomba (Werder Bremen - Bayer Leverkusen)",
    "Nelson Alexander Deossa (Real Betis Seville - Racing Santander)",
    "Nicolas Gonzalez Iglesias (Ipswich Town - Newcastle United)",
    "Nicolas-Gerrit Kuhn (Borussia Monchengladbach - Eintracht Frankfurt)",
    "Nyamekye Awortwie-Grant (SC Paderborn 07 - SV 07 Elversberg)",
    "Orri Steinn Oskarsson (Real Sociedad San Sebastian - Getafe CF)",
-   "Oscar Lopez (Real Sociedad San Sebastian - Getafe CF)",
    "Otavio da Silva (Paris Saint-Germain - Paris FC)",
    "Oumar Konate (Stade Rennais FC - AS Monaco)",
    "Paco Esteban (US Lecce - Sassuolo Calcio)",
@@ -509,7 +503,6 @@
    "Tai Abed (Levante UD - Deportivo Alaves)",
    "Theo Eyoum (Le Havre AC - Le Mans FC)",
    "Tiago Morais (FC Lorient - Lille OSC)",
-   "Tidiane Devernois (AJ Auxerre - Toulouse FC)",
    "Titouan Caro (Le Havre AC - Le Mans FC)",
    "Trevan Sanusi (Ipswich Town - Newcastle United)",
    "Tudor Mendel-Idowu (Ipswich Town - Newcastle United)",
@@ -524,15 +517,18 @@
    "Þorir Helgason (Cagliari Calcio - Venezia FC)"
   ],
   "espn": {
-   "calls": 453,
-   "cached": 261,
-   "skipped_budget": 169
+   "calls": 785,
+   "cached": 1624,
+   "skipped_budget": 1259,
+   "history_games": 40,
+   "teams": 80,
+   "prev_season_games": 1605
   },
   "odds_api": {
    "bookmakers_source": "wybór na koncie odds-api.io",
    "calls": 13,
-   "remaining": "76",
-   "events": 46
+   "remaining": "64",
+   "events": 47
   },
   "picks_added": 10
  }
