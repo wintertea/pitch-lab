@@ -299,13 +299,24 @@ def market_p(offers, side):
 
 def estimate_p(values, line, side, p_mkt=None):
     """Szacunek prawdopodobienstwa: historia zawodnika (wygladzony odsetek trafien z ostatnich
-    5 i 10 wystepow) zmieszana z cena rynkowa bez marzy. Przy 10 meczach historia ma ok. 45% wagi.
+    5 i 10 wystepow, a gdy jest dluzsza historia - takze ze wszystkich zapisanych meczow)
+    zmieszana z cena rynkowa bez marzy. Przy 10 meczach historia ma ok. 45% wagi.
     To NIE jest model - tylko uczciwy punkt odniesienia do sortowania."""
     if len(values) < 3:
         return None
+
+    def smooth(h, n):
+        # wygladzenie w strone ceny rynkowej (a nie 50%), zeby 0/10 przy linii 4.5 nie dawalo 8%
+        return (h + 2 * p_mkt) / (n + 2) if p_mkt is not None else (h + 1) / (n + 2)
+
     h5, n5 = coverage(values, line, side, 5)
     h10, n10 = coverage(values, line, side, 10)
-    p_hist = 0.4 * (h5 + 1) / (n5 + 2) + 0.6 * (h10 + 1) / (n10 + 2)
+    p5, p10 = smooth(h5, n5), smooth(h10, n10)
+    if len(values) > n10:
+        ha, na = coverage(values, line, side, len(values))
+        p_hist = 0.3 * p5 + 0.4 * p10 + 0.3 * smooth(ha, na)
+    else:
+        p_hist = 0.4 * p5 + 0.6 * p10
     if p_mkt is None:
         return round(p_hist, 4)
     w = n10 / (n10 + HIST_K)
