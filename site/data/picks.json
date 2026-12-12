@@ -26,7 +26,9 @@
     6,
     9
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 0.0,
+   "settled": "2026-12-12T21:58:21Z"
   },
   {
    "key": "72513364|146804|sot|1.5|o",
@@ -54,7 +56,9 @@
     5,
     7
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 1.0,
+   "settled": "2026-12-12T21:58:21Z"
   },
   {
    "key": "71945470|250707|sot|0.5|o",
@@ -110,7 +114,9 @@
     3,
     10
    ],
-   "status": "open"
+   "status": "won",
+   "result": 1.0,
+   "settled": "2026-12-12T21:58:21Z"
   },
   {
    "key": "72513380|310692|shots|3.5|o",
@@ -138,7 +144,9 @@
     3,
     10
    ],
-   "status": "open"
+   "status": "won",
+   "result": 5.0,
+   "settled": "2026-12-12T21:58:21Z"
   },
   {
    "key": "72513372|341707|fouls|2.5|o",
@@ -166,7 +174,9 @@
     4,
     7
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 2.0,
+   "settled": "2026-12-12T21:58:21Z"
   },
   {
    "key": "72478778|297362|saves|3.5|o",
@@ -194,7 +204,9 @@
     3,
     9
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 2.0,
+   "settled": "2026-12-12T21:58:21Z"
   },
   {
    "key": "72221488|303444|offsides|0.5|o",
@@ -222,7 +234,9 @@
     3,
     8
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 0.0,
+   "settled": "2026-12-12T21:58:21Z"
   },
   {
    "key": "72513372|337306|shots|2.5|o",
@@ -250,7 +264,9 @@
     7,
     7
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 2.0,
+   "settled": "2026-12-12T21:58:21Z"
   },
   {
    "key": "72513364|333837|shots|3.5|o",
@@ -278,7 +294,9 @@
     4,
     7
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 3.0,
+   "settled": "2026-12-12T21:58:21Z"
   },
   {
    "key": "72513372|304793|shots|2.5|o",
@@ -306,7 +324,9 @@
     5,
     8
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 1.0,
+   "settled": "2026-12-12T21:58:21Z"
   },
   {
    "key": "72478768|390389|shots|3.5|o",
@@ -362,7 +382,9 @@
     6,
     9
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 2.0,
+   "settled": "2026-12-12T21:58:21Z"
   },
   {
    "key": "72036360|221527|sot|0.5|o",
@@ -390,7 +412,9 @@
     4,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 0.0,
+   "settled": "2026-12-12T21:58:21Z"
   },
   {
    "key": "72513366|341441|sot|1.5|o",
@@ -418,7 +442,9 @@
     6,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 0.0,
+   "settled": "2026-12-12T21:58:21Z"
   },
   {
    "key": "72221484|307657|fouls|1.5|o",
@@ -446,7 +472,9 @@
     5,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 1.0,
+   "settled": "2026-12-12T21:58:21Z"
   },
   {
    "key": "72513364|333400|shots|2.5|o",
@@ -474,7 +502,8 @@
     6,
     8
    ],
-   "status": "open"
+   "status": "void",
+   "note": "nie zagrał"
   },
   {
    "key": "71945480|259838|saves|4.5|o",
@@ -502,7 +531,9 @@
     5,
     9
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 3.0,
+   "settled": "2026-12-12T21:58:21Z"
   },
   {
    "key": "72221488|274633|sot|0.5|o",
@@ -530,7 +561,9 @@
     4,
     8
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 0.0,
+   "settled": "2026-12-12T21:58:21Z"
   },
   {
    "key": "71945470|250707|shots|0.5|o",
@@ -559,20 +592,326 @@
     9
    ],
    "status": "open"
+  },
+  {
+   "key": "72513378|170257|shots|4.5|o",
+   "created": "2026-12-12T21:58:21Z",
+   "kickoff": "2026-12-13T18:30:00Z",
+   "league": "Bundesliga",
+   "match": "Werder Bremen - Bayer Leverkusen",
+   "match_id": "72513378",
+   "espn_event": "401884702",
+   "espn_league": "ger.1",
+   "player": "Niclas Füllkrug",
+   "pid": "170257",
+   "stat": "shots",
+   "line": 4.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 5.6,
+   "p": 0.3331,
+   "ev": 0.8654,
+   "cov5": [
+    4,
+    5
+   ],
+   "cov10": [
+    6,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72036356|245243|shots|1.5|o",
+   "created": "2026-12-12T21:58:21Z",
+   "kickoff": "2026-12-13T19:45:00Z",
+   "league": "Ligue 1",
+   "match": "Olympique Lyon - Olympique Marseille",
+   "match_id": "72036356",
+   "espn_event": "401876368",
+   "espn_league": "fra.1",
+   "player": "Nayef Aguerd",
+   "pid": "245243",
+   "stat": "shots",
+   "line": 1.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 6.0,
+   "p": 0.2601,
+   "ev": 0.5606,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    4,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72513370|206114|saves|4.5|o",
+   "created": "2026-12-12T21:58:21Z",
+   "kickoff": "2026-12-13T14:30:00Z",
+   "league": "Bundesliga",
+   "match": "FSV Mainz - SC Freiburg",
+   "match_id": "72513370",
+   "espn_event": "401884706",
+   "espn_league": "ger.1",
+   "player": "Robin Zentner",
+   "pid": "206114",
+   "stat": "saves",
+   "line": 4.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 5.6,
+   "p": 0.2736,
+   "ev": 0.5322,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    4,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221476|243364|sot|1.5|o",
+   "created": "2026-12-12T21:58:21Z",
+   "kickoff": "2026-12-13T14:00:00Z",
+   "league": "Premier League",
+   "match": "Arsenal FC - AFC Bournemouth",
+   "match_id": "72221476",
+   "espn_event": "401878746",
+   "espn_league": "eng.1",
+   "player": "Marcus Tavernier",
+   "pid": "243364",
+   "stat": "sot",
+   "line": 1.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 5.5,
+   "p": 0.274,
+   "ev": 0.507,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    5,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72036354|199381|saves|4.5|o",
+   "created": "2026-12-12T21:58:21Z",
+   "kickoff": "2026-12-13T14:00:00Z",
+   "league": "Ligue 1",
+   "match": "FC Lorient - Lille OSC",
+   "match_id": "72036354",
+   "espn_event": "401876372",
+   "espn_league": "fra.1",
+   "player": "Yvon Mvogo",
+   "pid": "199381",
+   "stat": "saves",
+   "line": 4.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 5.2,
+   "p": 0.2783,
+   "ev": 0.4472,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    5,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "71945478|265140|saves|5.5|o",
+   "created": "2026-12-12T21:58:21Z",
+   "kickoff": "2026-12-13T11:30:00Z",
+   "league": "Serie A",
+   "match": "Lazio Rome - AS Roma",
+   "match_id": "71945478",
+   "espn_event": "401875007",
+   "espn_league": "ita.1",
+   "player": "Christos Mandas",
+   "pid": "265140",
+   "stat": "saves",
+   "line": 5.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 5.4,
+   "p": 0.2625,
+   "ev": 0.4175,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    4,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72036362|323850|sot|2.5|o",
+   "created": "2026-12-12T21:58:21Z",
+   "kickoff": "2026-12-13T16:15:00Z",
+   "league": "Ligue 1",
+   "match": "Stade Rennais FC - AS Monaco",
+   "match_id": "72036362",
+   "espn_event": "401876369",
+   "espn_league": "fra.1",
+   "player": "Esteban Lepaul",
+   "pid": "323850",
+   "stat": "sot",
+   "line": 2.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 4.7,
+   "p": 0.2996,
+   "ev": 0.4081,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    6,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72513378|170257|shots|3.5|o",
+   "created": "2026-12-12T21:58:21Z",
+   "kickoff": "2026-12-13T18:30:00Z",
+   "league": "Bundesliga",
+   "match": "Werder Bremen - Bayer Leverkusen",
+   "match_id": "72513378",
+   "espn_event": "401884702",
+   "espn_league": "ger.1",
+   "player": "Niclas Füllkrug",
+   "pid": "170257",
+   "stat": "shots",
+   "line": 3.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 3.05,
+   "p": 0.4465,
+   "ev": 0.3618,
+   "cov5": [
+    4,
+    5
+   ],
+   "cov10": [
+    7,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221476|314790|fouled|2.5|o",
+   "created": "2026-12-12T21:58:21Z",
+   "kickoff": "2026-12-13T14:00:00Z",
+   "league": "Premier League",
+   "match": "Arsenal FC - AFC Bournemouth",
+   "match_id": "72221476",
+   "espn_event": "401878746",
+   "espn_league": "eng.1",
+   "player": "Alex Scott",
+   "pid": "314790",
+   "stat": "fouled",
+   "line": 2.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 3.3,
+   "p": 0.4085,
+   "ev": 0.348,
+   "cov5": [
+    4,
+    5
+   ],
+   "cov10": [
+    7,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "71945484|366510|saves|5.5|o",
+   "created": "2026-12-12T21:58:21Z",
+   "kickoff": "2026-12-13T17:00:00Z",
+   "league": "Serie A",
+   "match": "Parma Calcio - ACF Fiorentina",
+   "match_id": "71945484",
+   "espn_event": "401874761",
+   "espn_league": "ita.1",
+   "player": "Giovanni Daffara",
+   "pid": "366510",
+   "stat": "saves",
+   "line": 5.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 4.85,
+   "p": 0.2776,
+   "ev": 0.3464,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    3,
+    6
+   ],
+   "status": "open"
   }
  ],
  "summary": {
-  "total": 20,
-  "open": 20,
-  "settled": 0,
-  "won": 0,
-  "void": 0,
-  "hit": null,
-  "profit": 0,
-  "roi": null,
-  "avg_odds": null,
-  "by_stat": {}
+  "total": 30,
+  "open": 13,
+  "settled": 16,
+  "won": 2,
+  "void": 1,
+  "hit": 0.125,
+  "profit": -6.23,
+  "roi": -0.3895,
+  "avg_odds": 4.366,
+  "by_stat": {
+   "sot": {
+    "n": 6,
+    "won": 1,
+    "profit": -0.98
+   },
+   "shots": {
+    "n": 5,
+    "won": 1,
+    "profit": -0.25
+   },
+   "fouls": {
+    "n": 2,
+    "won": 0,
+    "profit": -2.0
+   },
+   "saves": {
+    "n": 2,
+    "won": 0,
+    "profit": -2.0
+   },
+   "offsides": {
+    "n": 1,
+    "won": 0,
+    "profit": -1.0
+   }
+  }
  },
  "tax": 0.12,
- "updated": "2026-12-11T18:43:17Z"
+ "updated": "2026-12-12T21:58:21Z"
 }
