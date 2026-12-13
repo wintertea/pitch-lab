@@ -86,7 +86,9 @@
     4,
     9
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 0.0,
+   "settled": "2026-12-13T04:18:07Z"
   },
   {
    "key": "72036360|332549|sot|0.5|o",
@@ -354,7 +356,9 @@
     5,
     10
    ],
-   "status": "open"
+   "status": "won",
+   "result": 5.0,
+   "settled": "2026-12-13T04:18:07Z"
   },
   {
    "key": "72036360|271137|shots|2.5|o",
@@ -591,7 +595,9 @@
     6,
     9
    ],
-   "status": "open"
+   "status": "won",
+   "result": 1.0,
+   "settled": "2026-12-13T04:18:07Z"
   },
   {
    "key": "72513378|170257|shots|4.5|o",
@@ -872,28 +878,308 @@
     6
    ],
    "status": "open"
+  },
+  {
+   "key": "71945478|259481|shots|4.5|o",
+   "created": "2026-12-13T04:18:07Z",
+   "kickoff": "2026-12-13T11:30:00Z",
+   "league": "Serie A",
+   "match": "Lazio Rome - AS Roma",
+   "match_id": "71945478",
+   "espn_event": "401875007",
+   "espn_league": "ita.1",
+   "player": "Donyell Malen",
+   "pid": "259481",
+   "stat": "shots",
+   "line": 4.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 5.2,
+   "p": 0.2572,
+   "ev": 0.3374,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    3,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72513378|212330|shots|3.5|o",
+   "created": "2026-12-13T04:18:07Z",
+   "kickoff": "2026-12-13T18:30:00Z",
+   "league": "Bundesliga",
+   "match": "Werder Bremen - Bayer Leverkusen",
+   "match_id": "72513378",
+   "espn_event": "401884702",
+   "espn_league": "ger.1",
+   "player": "Patrik Schick",
+   "pid": "212330",
+   "stat": "shots",
+   "line": 3.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 2.57,
+   "p": 0.5133,
+   "ev": 0.3192,
+   "cov5": [
+    5,
+    5
+   ],
+   "cov10": [
+    8,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72478770|300926|saves|4.5|o",
+   "created": "2026-12-13T04:18:07Z",
+   "kickoff": "2026-12-13T15:15:00Z",
+   "league": "LaLiga",
+   "match": "RC Deportivo de A Coruna - Athletic Bilbao",
+   "match_id": "72478770",
+   "espn_event": "401882774",
+   "espn_league": "esp.1",
+   "player": "Leo Román",
+   "pid": "300926",
+   "stat": "saves",
+   "line": 4.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 4.55,
+   "p": 0.2887,
+   "ev": 0.3136,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    4,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72513370|144620|sot|0.5|o",
+   "created": "2026-12-13T04:18:07Z",
+   "kickoff": "2026-12-13T14:30:00Z",
+   "league": "Bundesliga",
+   "match": "FSV Mainz - SC Freiburg",
+   "match_id": "72513370",
+   "espn_event": "401884706",
+   "espn_league": "ger.1",
+   "player": "Stefan Bell",
+   "pid": "144620",
+   "stat": "sot",
+   "line": 0.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 3.65,
+   "p": 0.3594,
+   "ev": 0.3118,
+   "cov5": [
+    4,
+    5
+   ],
+   "cov10": [
+    4,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72513378|212330|shots|4.5|o",
+   "created": "2026-12-13T04:18:07Z",
+   "kickoff": "2026-12-13T18:30:00Z",
+   "league": "Bundesliga",
+   "match": "Werder Bremen - Bayer Leverkusen",
+   "match_id": "72513378",
+   "espn_event": "401884702",
+   "espn_league": "ger.1",
+   "player": "Patrik Schick",
+   "pid": "212330",
+   "stat": "shots",
+   "line": 4.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 4.55,
+   "p": 0.2831,
+   "ev": 0.2881,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    4,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72478782|217319|saves|2.5|o",
+   "created": "2026-12-13T04:18:07Z",
+   "kickoff": "2026-12-13T17:30:00Z",
+   "league": "LaLiga",
+   "match": "Real Sociedad San Sebastian - Getafe CF",
+   "match_id": "72478782",
+   "espn_event": "401882768",
+   "espn_league": "esp.1",
+   "player": "Álex Remiro",
+   "pid": "217319",
+   "stat": "saves",
+   "line": 2.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 2.4,
+   "p": 0.5356,
+   "ev": 0.2854,
+   "cov5": [
+    5,
+    5
+   ],
+   "cov10": [
+    8,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221482|124091|shots|4.5|o",
+   "created": "2026-12-13T04:18:07Z",
+   "kickoff": "2026-12-13T19:00:00Z",
+   "league": "Premier League",
+   "match": "Crystal Palace - Manchester United",
+   "match_id": "72221482",
+   "espn_event": "401879207",
+   "espn_league": "eng.1",
+   "player": "Bruno Fernandes",
+   "pid": "124091",
+   "stat": "shots",
+   "line": 4.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 5.1,
+   "p": 0.2502,
+   "ev": 0.276,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    3,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "71945484|361749|offsides|1.5|o",
+   "created": "2026-12-13T04:18:07Z",
+   "kickoff": "2026-12-13T17:00:00Z",
+   "league": "Serie A",
+   "match": "Parma Calcio - ACF Fiorentina",
+   "match_id": "71945484",
+   "espn_event": "401874761",
+   "espn_league": "ita.1",
+   "player": "Nesta Elphege",
+   "pid": "361749",
+   "stat": "offsides",
+   "line": 1.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 4.55,
+   "p": 0.2781,
+   "ev": 0.2654,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    3,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72513370|238906|sot|0.5|o",
+   "created": "2026-12-13T04:18:07Z",
+   "kickoff": "2026-12-13T14:30:00Z",
+   "league": "Bundesliga",
+   "match": "FSV Mainz - SC Freiburg",
+   "match_id": "72513370",
+   "espn_event": "401884706",
+   "espn_league": "ger.1",
+   "player": "Stefan Posch",
+   "pid": "238906",
+   "stat": "sot",
+   "line": 0.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 4.4,
+   "p": 0.2858,
+   "ev": 0.2575,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    4,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221478|283586|sot|0.5|o",
+   "created": "2026-12-13T04:18:07Z",
+   "kickoff": "2026-12-13T14:00:00Z",
+   "league": "Premier League",
+   "match": "Brighton & Hove Albion - Everton FC",
+   "match_id": "72221478",
+   "espn_event": "401878745",
+   "espn_league": "eng.1",
+   "player": "Jake O'Brien",
+   "pid": "283586",
+   "stat": "sot",
+   "line": 0.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 4.0,
+   "p": 0.3139,
+   "ev": 0.2556,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    5,
+    10
+   ],
+   "status": "open"
   }
  ],
  "summary": {
-  "total": 30,
-  "open": 13,
-  "settled": 16,
-  "won": 2,
+  "total": 40,
+  "open": 20,
+  "settled": 19,
+  "won": 4,
   "void": 1,
-  "hit": 0.125,
-  "profit": -6.23,
-  "roi": -0.3895,
-  "avg_odds": 4.366,
+  "hit": 0.2105,
+  "profit": -3.07,
+  "roi": -0.1617,
+  "avg_odds": 4.339,
   "by_stat": {
    "sot": {
-    "n": 6,
+    "n": 7,
     "won": 1,
-    "profit": -0.98
+    "profit": -1.98
    },
    "shots": {
-    "n": 5,
-    "won": 1,
-    "profit": -0.25
+    "n": 7,
+    "won": 3,
+    "profit": 3.91
    },
    "fouls": {
     "n": 2,
@@ -913,5 +1199,5 @@
   }
  },
  "tax": 0.12,
- "updated": "2026-12-12T21:58:21Z"
+ "updated": "2026-12-13T04:18:07Z"
 }
