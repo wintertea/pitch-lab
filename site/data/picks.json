@@ -1158,11 +1158,291 @@
     10
    ],
    "status": "open"
+  },
+  {
+   "key": "72221478|252389|shots|2.5|o",
+   "created": "2026-12-13T06:51:33Z",
+   "kickoff": "2026-12-13T14:00:00Z",
+   "league": "Premier League",
+   "match": "Brighton & Hove Albion - Everton FC",
+   "match_id": "72221478",
+   "espn_event": "401878745",
+   "espn_league": "eng.1",
+   "player": "Kiernan Dewsbury-Hall",
+   "pid": "252389",
+   "stat": "shots",
+   "line": 2.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 3.7,
+   "p": 0.3382,
+   "ev": 0.2513,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    5,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72478766|149622|saves|2.5|o",
+   "created": "2026-12-13T06:51:33Z",
+   "kickoff": "2026-12-13T13:00:00Z",
+   "league": "LaLiga",
+   "match": "Atletico Madrid - Valencia CF",
+   "match_id": "72478766",
+   "espn_event": "401882776",
+   "espn_league": "esp.1",
+   "player": "Jan Oblak",
+   "pid": "149622",
+   "stat": "saves",
+   "line": 2.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 3.45,
+   "p": 0.3613,
+   "ev": 0.2465,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    5,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72513368|222793|sot|0.5|o",
+   "created": "2026-12-13T06:51:33Z",
+   "kickoff": "2026-12-13T16:30:00Z",
+   "league": "Bundesliga",
+   "match": "TSG Hoffenheim - Bayern Munich",
+   "match_id": "72513368",
+   "espn_event": "401884707",
+   "espn_league": "ger.1",
+   "player": "Dayot Upamecano",
+   "pid": "222793",
+   "stat": "sot",
+   "line": 0.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 3.25,
+   "p": 0.3812,
+   "ev": 0.2389,
+   "cov5": [
+    4,
+    5
+   ],
+   "cov10": [
+    6,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "71945472|367168|shots|0.5|o",
+   "created": "2026-12-13T06:51:33Z",
+   "kickoff": "2026-12-13T14:00:00Z",
+   "league": "Serie A",
+   "match": "Inter Milano - Torino FC",
+   "match_id": "71945472",
+   "espn_event": "401874766",
+   "espn_league": "ita.1",
+   "player": "Pietro Comuzzo",
+   "pid": "367168",
+   "stat": "shots",
+   "line": 0.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 2.9,
+   "p": 0.426,
+   "ev": 0.2354,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    6,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72513368|222793|fouls|1.5|o",
+   "created": "2026-12-13T06:51:33Z",
+   "kickoff": "2026-12-13T16:30:00Z",
+   "league": "Bundesliga",
+   "match": "TSG Hoffenheim - Bayern Munich",
+   "match_id": "72513368",
+   "espn_event": "401884707",
+   "espn_league": "ger.1",
+   "player": "Dayot Upamecano",
+   "pid": "222793",
+   "stat": "fouls",
+   "line": 1.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 2.57,
+   "p": 0.4774,
+   "ev": 0.2269,
+   "cov5": [
+    5,
+    5
+   ],
+   "cov10": [
+    7,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "71945472|206378|shots|1.5|o",
+   "created": "2026-12-13T06:51:33Z",
+   "kickoff": "2026-12-13T14:00:00Z",
+   "league": "Serie A",
+   "match": "Inter Milano - Torino FC",
+   "match_id": "71945472",
+   "espn_event": "401874766",
+   "espn_league": "ita.1",
+   "player": "Nikola Vlasic",
+   "pid": "206378",
+   "stat": "shots",
+   "line": 1.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 3.6,
+   "p": 0.3369,
+   "ev": 0.2128,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    4,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "71945478|259481|shots|3.5|o",
+   "created": "2026-12-13T06:51:33Z",
+   "kickoff": "2026-12-13T11:30:00Z",
+   "league": "Serie A",
+   "match": "Lazio Rome - AS Roma",
+   "match_id": "71945478",
+   "espn_event": "401875007",
+   "espn_league": "ita.1",
+   "player": "Donyell Malen",
+   "pid": "259481",
+   "stat": "shots",
+   "line": 3.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 2.87,
+   "p": 0.4225,
+   "ev": 0.2126,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    6,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72478780|356000|fouled|1.5|o",
+   "created": "2026-12-13T06:51:33Z",
+   "kickoff": "2026-12-13T20:00:00Z",
+   "league": "LaLiga",
+   "match": "Real Madrid - CA Osasuna",
+   "match_id": "72478780",
+   "espn_event": "401882769",
+   "espn_league": "esp.1",
+   "player": "Dean Huijsen",
+   "pid": "356000",
+   "stat": "fouled",
+   "line": 1.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 4.4,
+   "p": 0.2743,
+   "ev": 0.2069,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    4,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72513370|134103|shots|1.5|o",
+   "created": "2026-12-13T06:51:33Z",
+   "kickoff": "2026-12-13T14:30:00Z",
+   "league": "Bundesliga",
+   "match": "FSV Mainz - SC Freiburg",
+   "match_id": "72513370",
+   "espn_event": "401884706",
+   "espn_league": "ger.1",
+   "player": "Lee Jae-Sung",
+   "pid": "134103",
+   "stat": "shots",
+   "line": 1.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 3.4,
+   "p": 0.354,
+   "ev": 0.2036,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    5,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72478780|169438|sot|0.5|o",
+   "created": "2026-12-13T06:51:33Z",
+   "kickoff": "2026-12-13T20:00:00Z",
+   "league": "LaLiga",
+   "match": "Real Madrid - CA Osasuna",
+   "match_id": "72478780",
+   "espn_event": "401882769",
+   "espn_league": "esp.1",
+   "player": "Antonio Rüdiger",
+   "pid": "169438",
+   "stat": "sot",
+   "line": 0.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 3.7,
+   "p": 0.3251,
+   "ev": 0.2029,
+   "cov5": [
+    4,
+    5
+   ],
+   "cov10": [
+    4,
+    10
+   ],
+   "status": "open"
   }
  ],
  "summary": {
-  "total": 40,
-  "open": 20,
+  "total": 50,
+  "open": 30,
   "settled": 19,
   "won": 4,
   "void": 1,
@@ -1199,5 +1479,5 @@
   }
  },
  "tax": 0.12,
- "updated": "2026-12-13T04:18:07Z"
+ "updated": "2026-12-13T06:51:33Z"
 }

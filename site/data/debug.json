@@ -1,21 +1,21 @@
 {
- "generated": "2026-12-13T04:18:07Z",
+ "generated": "2026-12-13T06:51:33Z",
  "samples": {
-  "Stoiximan | Player To Score or Assist": [
+  "Stoiximan | Player Passes": [
    {
     "label": "Adam Smith",
-    "hdp": 0.5,
-    "over": "4.350"
+    "hdp": 28.5,
+    "over": "1.600"
    },
    {
-    "label": "Adrien Truffert",
-    "hdp": 0.5,
-    "over": "4.500"
+    "label": "Adam Smith",
+    "hdp": 31.5,
+    "over": "1.820"
    },
    {
-    "label": "Alex Scott",
-    "hdp": 0.5,
-    "over": "4.050"
+    "label": "Adam Smith",
+    "hdp": 34.5,
+    "over": "2.100"
    }
   ],
   "Stoiximan | Player to be Booked": [
@@ -33,23 +33,6 @@
     "label": "Alex Scott",
     "hdp": 0.5,
     "over": "2.370"
-   }
-  ],
-  "Stoiximan | Player Passes": [
-   {
-    "label": "Adam Smith",
-    "hdp": 28.5,
-    "over": "1.600"
-   },
-   {
-    "label": "Adam Smith",
-    "hdp": 31.5,
-    "over": "1.820"
-   },
-   {
-    "label": "Adam Smith",
-    "hdp": 34.5,
-    "over": "2.100"
    }
   ],
   "Stoiximan | Player Shots HT": [
@@ -86,21 +69,38 @@
     "over": "5.700"
    }
   ],
-  "Stoiximan | Player Offsides": [
+  "Stoiximan | Player Shots on Target HT": [
    {
-    "label": "Adrien Truffert",
+    "label": "Adam Smith",
     "hdp": 0.5,
-    "over": "5.600"
+    "over": "5.500"
    },
    {
-    "label": "Adrien Truffert",
+    "label": "Adam Smith",
     "hdp": 1.5,
     "over": "21.000"
    },
    {
-    "label": "Alex Scott",
+    "label": "Adrien Truffert",
     "hdp": 0.5,
-    "over": "5.600"
+    "over": "6.200"
+   }
+  ],
+  "Stoiximan | Goalkeeper Saves": [
+   {
+    "label": "David Raya",
+    "hdp": 0.5,
+    "over": "1.090"
+   },
+   {
+    "label": "David Raya",
+    "hdp": 1.5,
+    "over": "1.520"
+   },
+   {
+    "label": "David Raya",
+    "hdp": 2.5,
+    "over": "2.500"
    }
   ],
   "Stoiximan | Player Shots": [
@@ -120,106 +120,21 @@
     "over": "12.500"
    }
   ],
-  "Stoiximan | Player Fouls": [
+  "Stoiximan | Player To Score or Assist": [
    {
     "label": "Adam Smith",
     "hdp": 0.5,
-    "over": "1.220"
-   },
-   {
-    "label": "Adam Smith",
-    "hdp": 1.5,
-    "over": "2.050"
-   },
-   {
-    "label": "Adam Smith",
-    "hdp": 2.5,
-    "over": "4.250"
-   }
-  ],
-  "Stoiximan | Player To Be Fouled": [
-   {
-    "label": "Adam Smith",
-    "hdp": 0.5,
-    "over": "1.310"
-   },
-   {
-    "label": "Adam Smith",
-    "hdp": 1.5,
-    "over": "2.420"
-   },
-   {
-    "label": "Adam Smith",
-    "hdp": 2.5,
-    "over": "5.600"
-   }
-  ],
-  "Stoiximan | Player Shots on Target HT": [
-   {
-    "label": "Adam Smith",
-    "hdp": 0.5,
-    "over": "5.500"
-   },
-   {
-    "label": "Adam Smith",
-    "hdp": 1.5,
-    "over": "21.000"
+    "over": "4.300"
    },
    {
     "label": "Adrien Truffert",
     "hdp": 0.5,
-    "over": "6.200"
-   }
-  ],
-  "Stoiximan | Player to be Sent Off": [
-   {
-    "label": "Adam Smith",
-    "hdp": 0.5,
-    "over": "24.000"
-   },
-   {
-    "label": "Adrien Truffert",
-    "hdp": 0.5,
-    "over": "23.000"
+    "over": "4.500"
    },
    {
     "label": "Alex Scott",
     "hdp": 0.5,
-    "over": "18.500"
-   }
-  ],
-  "Stoiximan | Goalkeeper Saves": [
-   {
-    "label": "David Raya",
-    "hdp": 0.5,
-    "over": "1.090"
-   },
-   {
-    "label": "David Raya",
-    "hdp": 1.5,
-    "over": "1.500"
-   },
-   {
-    "label": "David Raya",
-    "hdp": 2.5,
-    "over": "2.500"
-   }
-  ],
-  "Stoiximan | Player Shots on Target": [
-   {
-    "label": "Adam Smith",
-    "hdp": 0.5,
-    "over": "3.300"
-   },
-   {
-    "label": "Adam Smith",
-    "hdp": 1.5,
-    "over": "13.500"
-   },
-   {
-    "label": "Adam Smith",
-    "hdp": 2.5,
-    "over": "23.000"
+    "over": "4.050"
    }
   ],
   "Stoiximan | Player Tackles": [
@@ -239,28 +154,96 @@
     "over": "2.850"
    }
   ],
-  "Superbet | Player To Score or Assist": [
+  "Stoiximan | Player To Be Fouled": [
    {
     "label": "Adam Smith",
     "hdp": 0.5,
-    "over": "6.40"
+    "over": "1.310"
+   },
+   {
+    "label": "Adam Smith",
+    "hdp": 1.5,
+    "over": "2.420"
+   },
+   {
+    "label": "Adam Smith",
+    "hdp": 2.5,
+    "over": "5.600"
+   }
+  ],
+  "Stoiximan | Player Shots on Target": [
+   {
+    "label": "Adam Smith",
+    "hdp": 0.5,
+    "over": "3.300"
+   },
+   {
+    "label": "Adam Smith",
+    "hdp": 1.5,
+    "over": "13.500"
+   },
+   {
+    "label": "Adam Smith",
+    "hdp": 2.5,
+    "over": "23.000"
+   }
+  ],
+  "Stoiximan | Player Fouls": [
+   {
+    "label": "Adam Smith",
+    "hdp": 0.5,
+    "over": "1.220"
+   },
+   {
+    "label": "Adam Smith",
+    "hdp": 1.5,
+    "over": "2.050"
+   },
+   {
+    "label": "Adam Smith",
+    "hdp": 2.5,
+    "over": "4.250"
+   }
+  ],
+  "Stoiximan | Player Offsides": [
+   {
+    "label": "Adrien Truffert",
+    "hdp": 0.5,
+    "over": "5.600"
+   },
+   {
+    "label": "Adrien Truffert",
+    "hdp": 1.5,
+    "over": "21.000"
+   },
+   {
+    "label": "Alex Scott",
+    "hdp": 0.5,
+    "over": "5.600"
+   }
+  ],
+  "Stoiximan | Player to be Sent Off": [
+   {
+    "label": "Adam Smith",
+    "hdp": 0.5,
+    "over": "24.000"
    },
    {
     "label": "Adrien Truffert",
     "hdp": 0.5,
-    "over": "6.40"
+    "over": "23.000"
    },
    {
-    "label": "Alvaro Rodriguez",
+    "label": "Alex Scott",
     "hdp": 0.5,
-    "over": "3.00"
+    "over": "18.500"
    }
   ],
   "Superbet | Player to be Booked": [
    {
     "label": "Adam Smith",
     "hdp": 0.5,
-    "over": "3.25"
+    "over": "3.35"
    },
    {
     "label": "Adrien Truffert",
@@ -270,12 +253,29 @@
    {
     "label": "Alvaro Rodriguez",
     "hdp": 0.5,
-    "over": "3.50"
+    "over": "3.45"
+   }
+  ],
+  "Superbet | Player To Score or Assist": [
+   {
+    "label": "Adam Smith",
+    "hdp": 0.5,
+    "over": "6.40"
+   },
+   {
+    "label": "Adrien Truffert",
+    "hdp": 0.5,
+    "over": "6.30"
+   },
+   {
+    "label": "Alvaro Rodriguez",
+    "hdp": 0.5,
+    "over": "3.00"
    }
   ]
  },
  "diag": {
-  "generated": "2026-12-13T04:18:07Z",
+  "generated": "2026-12-13T06:51:33Z",
   "errors": [],
   "warnings": [],
   "leagues": [
@@ -320,23 +320,23 @@
    "Stoiximan": {
     "events": 27,
     "events_with_props": 23,
-    "entries": 28379,
+    "entries": 28415,
     "unparsed": 0,
     "markets": {
-     "Player To Score or Assist": 685,
-     "Player to be Booked": 883,
-     "Player Passes": 6055,
-     "Player Shots HT": 3320,
-     "Player To Assist": 1609,
-     "Player Offsides": 1388,
-     "Player Shots": 4558,
-     "Player Fouls": 4576,
-     "Player To Be Fouled": 4492,
-     "Player Shots on Target HT": 2272,
-     "Player to be Sent Off": 884,
+     "Player Passes": 6062,
+     "Player to be Booked": 884,
+     "Player Shots HT": 3324,
+     "Player To Assist": 1611,
+     "Player Shots on Target HT": 2275,
      "Goalkeeper Saves": 230,
-     "Player Shots on Target": 3004,
-     "Player Tackles": 4076
+     "Player Shots": 4564,
+     "Player To Score or Assist": 686,
+     "Player Tackles": 4083,
+     "Player To Be Fouled": 4497,
+     "Player Shots on Target": 3008,
+     "Player Fouls": 4582,
+     "Player Offsides": 1389,
+     "Player to be Sent Off": 885
     }
    },
    "Superbet": {
@@ -345,8 +345,8 @@
     "entries": 0,
     "unparsed": 0,
     "markets": {
-     "Player To Score or Assist": 836,
-     "Player to be Booked": 922
+     "Player to be Booked": 914,
+     "Player To Score or Assist": 829
     }
    }
   },
@@ -426,7 +426,7 @@
    "Yeray Alvarez (RC Deportivo de A Coruna - Athletic Bilbao)"
   ],
   "espn": {
-   "calls": 291,
+   "calls": 117,
    "cached": 1737,
    "skipped_budget": 0,
    "history_games": 40,
