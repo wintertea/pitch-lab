@@ -625,7 +625,9 @@
     6,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 4.0,
+   "settled": "2026-12-13T21:20:20Z"
   },
   {
    "key": "72036356|245243|shots|1.5|o",
@@ -681,7 +683,9 @@
     4,
     10
    ],
-   "status": "open"
+   "status": "won",
+   "result": 5.0,
+   "settled": "2026-12-13T21:20:20Z"
   },
   {
    "key": "72221476|243364|sot|1.5|o",
@@ -709,7 +713,9 @@
     5,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 0.0,
+   "settled": "2026-12-13T21:20:20Z"
   },
   {
    "key": "72036354|199381|saves|4.5|o",
@@ -737,7 +743,9 @@
     5,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 2.0,
+   "settled": "2026-12-13T21:20:20Z"
   },
   {
    "key": "71945478|265140|saves|5.5|o",
@@ -765,7 +773,9 @@
     4,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 1.0,
+   "settled": "2026-12-13T21:20:20Z"
   },
   {
    "key": "72036362|323850|sot|2.5|o",
@@ -793,7 +803,9 @@
     6,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 2.0,
+   "settled": "2026-12-13T21:20:20Z"
   },
   {
    "key": "72513378|170257|shots|3.5|o",
@@ -821,7 +833,9 @@
     7,
     10
    ],
-   "status": "open"
+   "status": "won",
+   "result": 4.0,
+   "settled": "2026-12-13T21:20:20Z"
   },
   {
    "key": "72221476|314790|fouled|2.5|o",
@@ -849,7 +863,9 @@
     7,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 1.0,
+   "settled": "2026-12-13T21:20:20Z"
   },
   {
    "key": "71945484|366510|saves|5.5|o",
@@ -877,7 +893,9 @@
     3,
     6
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 3.0,
+   "settled": "2026-12-13T21:20:20Z"
   },
   {
    "key": "71945478|259481|shots|4.5|o",
@@ -905,7 +923,9 @@
     3,
     10
    ],
-   "status": "open"
+   "status": "won",
+   "result": 6.0,
+   "settled": "2026-12-13T21:20:20Z"
   },
   {
    "key": "72513378|212330|shots|3.5|o",
@@ -933,7 +953,8 @@
     8,
     10
    ],
-   "status": "open"
+   "status": "void",
+   "note": "nie zagrał"
   },
   {
    "key": "72478770|300926|saves|4.5|o",
@@ -961,7 +982,9 @@
     4,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 4.0,
+   "settled": "2026-12-13T21:20:20Z"
   },
   {
    "key": "72513370|144620|sot|0.5|o",
@@ -989,7 +1012,8 @@
     4,
     10
    ],
-   "status": "open"
+   "status": "void",
+   "note": "nie zagrał"
   },
   {
    "key": "72513378|212330|shots|4.5|o",
@@ -1017,7 +1041,8 @@
     4,
     10
    ],
-   "status": "open"
+   "status": "void",
+   "note": "nie zagrał"
   },
   {
    "key": "72478782|217319|saves|2.5|o",
@@ -1045,7 +1070,9 @@
     8,
     10
    ],
-   "status": "open"
+   "status": "won",
+   "result": 3.0,
+   "settled": "2026-12-13T21:20:20Z"
   },
   {
    "key": "72221482|124091|shots|4.5|o",
@@ -1101,7 +1128,9 @@
     3,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 0.0,
+   "settled": "2026-12-13T21:20:20Z"
   },
   {
    "key": "72513370|238906|sot|0.5|o",
@@ -1129,7 +1158,9 @@
     4,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 0.0,
+   "settled": "2026-12-13T21:20:20Z"
   },
   {
    "key": "72221478|283586|sot|0.5|o",
@@ -1157,7 +1188,8 @@
     5,
     10
    ],
-   "status": "open"
+   "status": "void",
+   "note": "nie zagrał"
   },
   {
    "key": "72221478|252389|shots|2.5|o",
@@ -1185,7 +1217,9 @@
     5,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 2.0,
+   "settled": "2026-12-13T21:20:20Z"
   },
   {
    "key": "72478766|149622|saves|2.5|o",
@@ -1213,7 +1247,9 @@
     5,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 1.0,
+   "settled": "2026-12-13T21:20:20Z"
   },
   {
    "key": "72513368|222793|sot|0.5|o",
@@ -1241,7 +1277,9 @@
     6,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 0.0,
+   "settled": "2026-12-13T21:20:20Z"
   },
   {
    "key": "71945472|367168|shots|0.5|o",
@@ -1269,7 +1307,9 @@
     6,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 0.0,
+   "settled": "2026-12-13T21:20:20Z"
   },
   {
    "key": "72513368|222793|fouls|1.5|o",
@@ -1297,7 +1337,9 @@
     7,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 1.0,
+   "settled": "2026-12-13T21:20:20Z"
   },
   {
    "key": "71945472|206378|shots|1.5|o",
@@ -1325,7 +1367,8 @@
     4,
     10
    ],
-   "status": "open"
+   "status": "void",
+   "note": "nie zagrał"
   },
   {
    "key": "71945478|259481|shots|3.5|o",
@@ -1353,7 +1396,9 @@
     6,
     10
    ],
-   "status": "open"
+   "status": "won",
+   "result": 6.0,
+   "settled": "2026-12-13T21:20:20Z"
   },
   {
    "key": "72478780|356000|fouled|1.5|o",
@@ -1409,7 +1454,9 @@
     5,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 0.0,
+   "settled": "2026-12-13T21:20:20Z"
   },
   {
    "key": "72478780|169438|sot|0.5|o",
@@ -1438,40 +1485,213 @@
     10
    ],
    "status": "open"
+  },
+  {
+   "key": "75807060|284199|saves|5.5|o",
+   "created": "2026-12-13T21:20:20Z",
+   "kickoff": "2026-12-14T20:00:00Z",
+   "league": "Premier League",
+   "match": "Hull City - Tottenham Hotspur",
+   "match_id": "75807060",
+   "espn_event": "401879205",
+   "espn_league": "eng.1",
+   "player": "Konstantinos Tzolakis",
+   "pid": "284199",
+   "stat": "saves",
+   "line": 5.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 5.8,
+   "p": 0.2313,
+   "ev": 0.3415,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    3,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "75807060|284199|saves|4.5|o",
+   "created": "2026-12-13T21:20:20Z",
+   "kickoff": "2026-12-14T20:00:00Z",
+   "league": "Premier League",
+   "match": "Hull City - Tottenham Hotspur",
+   "match_id": "75807060",
+   "espn_event": "401879205",
+   "espn_league": "eng.1",
+   "player": "Konstantinos Tzolakis",
+   "pid": "284199",
+   "stat": "saves",
+   "line": 4.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 3.3,
+   "p": 0.3728,
+   "ev": 0.2302,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    5,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72478774|138448|offsides|1.5|o",
+   "created": "2026-12-13T21:20:20Z",
+   "kickoff": "2026-12-14T20:00:00Z",
+   "league": "LaLiga",
+   "match": "Espanyol Barcelona - RC Celta de Vigo",
+   "match_id": "72478774",
+   "espn_event": "401882772",
+   "espn_league": "esp.1",
+   "player": "Pablo Durán",
+   "pid": "138448",
+   "stat": "offsides",
+   "line": 1.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 3.0,
+   "p": 0.3955,
+   "ev": 0.1865,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    6,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "71945466|259975|shots|0.5|o",
+   "created": "2026-12-13T21:20:20Z",
+   "kickoff": "2026-12-14T17:30:00Z",
+   "league": "Serie A",
+   "match": "Atalanta BC - Genoa CFC",
+   "match_id": "71945466",
+   "espn_event": "401875032",
+   "espn_league": "ita.1",
+   "player": "Johan Vásquez",
+   "pid": "259975",
+   "stat": "shots",
+   "line": 0.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 2.12,
+   "p": 0.5521,
+   "ev": 0.1705,
+   "cov5": [
+    5,
+    5
+   ],
+   "cov10": [
+    8,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72478774|383900|fouled|2.5|o",
+   "created": "2026-12-13T21:20:20Z",
+   "kickoff": "2026-12-14T20:00:00Z",
+   "league": "LaLiga",
+   "match": "Espanyol Barcelona - RC Celta de Vigo",
+   "match_id": "72478774",
+   "espn_event": "401882772",
+   "espn_league": "esp.1",
+   "player": "Rafael Bauza",
+   "pid": "383900",
+   "stat": "fouled",
+   "line": 2.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 2.95,
+   "p": 0.389,
+   "ev": 0.1476,
+   "cov5": [
+    3,
+    4
+   ],
+   "cov10": [
+    3,
+    4
+   ],
+   "status": "open"
+  },
+  {
+   "key": "71945466|324256|fouled|1.5|o",
+   "created": "2026-12-13T21:20:20Z",
+   "kickoff": "2026-12-14T17:30:00Z",
+   "league": "Serie A",
+   "match": "Atalanta BC - Genoa CFC",
+   "match_id": "71945466",
+   "espn_event": "401875032",
+   "espn_league": "ita.1",
+   "player": "Mikael Ellertsson",
+   "pid": "324256",
+   "stat": "fouled",
+   "line": 1.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 2.05,
+   "p": 0.5444,
+   "ev": 0.116,
+   "cov5": [
+    5,
+    5
+   ],
+   "cov10": [
+    7,
+    10
+   ],
+   "status": "open"
   }
  ],
  "summary": {
-  "total": 50,
-  "open": 30,
-  "settled": 19,
-  "won": 4,
-  "void": 1,
-  "hit": 0.2105,
-  "profit": -3.07,
-  "roi": -0.1617,
-  "avg_odds": 4.339,
+  "total": 56,
+  "open": 10,
+  "settled": 40,
+  "won": 9,
+  "void": 6,
+  "hit": 0.225,
+  "profit": -7.25,
+  "roi": -0.1812,
+  "avg_odds": 4.222,
   "by_stat": {
    "sot": {
-    "n": 7,
+    "n": 11,
     "won": 1,
-    "profit": -1.98
+    "profit": -5.98
    },
    "shots": {
-    "n": 7,
-    "won": 3,
-    "profit": 3.91
+    "n": 14,
+    "won": 6,
+    "profit": 6.7
    },
    "fouls": {
-    "n": 2,
+    "n": 3,
     "won": 0,
-    "profit": -2.0
+    "profit": -3.0
    },
    "saves": {
+    "n": 9,
+    "won": 2,
+    "profit": -1.96
+   },
+   "offsides": {
     "n": 2,
     "won": 0,
     "profit": -2.0
    },
-   "offsides": {
+   "fouled": {
     "n": 1,
     "won": 0,
     "profit": -1.0
@@ -1479,5 +1699,5 @@
   }
  },
  "tax": 0.12,
- "updated": "2026-12-13T06:51:33Z"
+ "updated": "2026-12-13T21:20:20Z"
 }

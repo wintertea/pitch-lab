@@ -1,281 +1,281 @@
 {
- "generated": "2026-12-13T06:51:33Z",
+ "generated": "2026-12-13T21:20:20Z",
  "samples": {
-  "Stoiximan | Player Passes": [
+  "Stoiximan | Goalkeeper Saves": [
    {
-    "label": "Adam Smith",
-    "hdp": 28.5,
-    "over": "1.600"
+    "label": "Antonin Kinsky",
+    "hdp": 1.5,
+    "over": "1.320"
    },
    {
-    "label": "Adam Smith",
-    "hdp": 31.5,
-    "over": "1.820"
+    "label": "Antonin Kinsky",
+    "hdp": 2.5,
+    "over": "2.000"
    },
    {
-    "label": "Adam Smith",
-    "hdp": 34.5,
-    "over": "2.100"
-   }
-  ],
-  "Stoiximan | Player to be Booked": [
-   {
-    "label": "Adam Smith",
-    "hdp": 0.5,
-    "over": "3.100"
-   },
-   {
-    "label": "Adrien Truffert",
-    "hdp": 0.5,
-    "over": "3.050"
-   },
-   {
-    "label": "Alex Scott",
-    "hdp": 0.5,
-    "over": "2.370"
+    "label": "Antonin Kinsky",
+    "hdp": 3.5,
+    "over": "3.500"
    }
   ],
   "Stoiximan | Player Shots HT": [
    {
-    "label": "Adam Smith",
+    "label": "Andy Robertson",
     "hdp": 0.5,
-    "over": "2.950"
+    "over": "2.820"
    },
    {
-    "label": "Adam Smith",
+    "label": "Andy Robertson",
     "hdp": 1.5,
-    "over": "11.500"
+    "over": "10.750"
    },
    {
-    "label": "Adam Smith",
+    "label": "Andy Robertson",
     "hdp": 2.5,
     "over": "22.000"
-   }
-  ],
-  "Stoiximan | Player To Assist": [
-   {
-    "label": "Adam Smith",
-    "hdp": 0.5,
-    "over": "5.800"
-   },
-   {
-    "label": "Adam Smith",
-    "hdp": 1.5,
-    "over": "22.000"
-   },
-   {
-    "label": "Adrien Truffert",
-    "hdp": 0.5,
-    "over": "5.700"
    }
   ],
   "Stoiximan | Player Shots on Target HT": [
    {
-    "label": "Adam Smith",
+    "label": "Andy Robertson",
     "hdp": 0.5,
-    "over": "5.500"
+    "over": "5.400"
    },
    {
-    "label": "Adam Smith",
+    "label": "Andy Robertson",
     "hdp": 1.5,
     "over": "21.000"
    },
    {
-    "label": "Adrien Truffert",
+    "label": "Archie Gray",
     "hdp": 0.5,
-    "over": "6.200"
-   }
-  ],
-  "Stoiximan | Goalkeeper Saves": [
-   {
-    "label": "David Raya",
-    "hdp": 0.5,
-    "over": "1.090"
-   },
-   {
-    "label": "David Raya",
-    "hdp": 1.5,
-    "over": "1.520"
-   },
-   {
-    "label": "David Raya",
-    "hdp": 2.5,
-    "over": "2.500"
-   }
-  ],
-  "Stoiximan | Player Shots": [
-   {
-    "label": "Adam Smith",
-    "hdp": 0.5,
-    "over": "1.780"
-   },
-   {
-    "label": "Adam Smith",
-    "hdp": 1.5,
-    "over": "4.800"
-   },
-   {
-    "label": "Adam Smith",
-    "hdp": 2.5,
-    "over": "12.500"
-   }
-  ],
-  "Stoiximan | Player To Score or Assist": [
-   {
-    "label": "Adam Smith",
-    "hdp": 0.5,
-    "over": "4.300"
-   },
-   {
-    "label": "Adrien Truffert",
-    "hdp": 0.5,
-    "over": "4.500"
-   },
-   {
-    "label": "Alex Scott",
-    "hdp": 0.5,
-    "over": "4.050"
-   }
-  ],
-  "Stoiximan | Player Tackles": [
-   {
-    "label": "Adam Smith",
-    "hdp": 0.5,
-    "over": "1.120"
-   },
-   {
-    "label": "Adam Smith",
-    "hdp": 1.5,
-    "over": "1.620"
-   },
-   {
-    "label": "Adam Smith",
-    "hdp": 2.5,
-    "over": "2.850"
-   }
-  ],
-  "Stoiximan | Player To Be Fouled": [
-   {
-    "label": "Adam Smith",
-    "hdp": 0.5,
-    "over": "1.310"
-   },
-   {
-    "label": "Adam Smith",
-    "hdp": 1.5,
-    "over": "2.420"
-   },
-   {
-    "label": "Adam Smith",
-    "hdp": 2.5,
-    "over": "5.600"
-   }
-  ],
-  "Stoiximan | Player Shots on Target": [
-   {
-    "label": "Adam Smith",
-    "hdp": 0.5,
-    "over": "3.300"
-   },
-   {
-    "label": "Adam Smith",
-    "hdp": 1.5,
-    "over": "13.500"
-   },
-   {
-    "label": "Adam Smith",
-    "hdp": 2.5,
-    "over": "23.000"
+    "over": "5.000"
    }
   ],
   "Stoiximan | Player Fouls": [
    {
-    "label": "Adam Smith",
+    "label": "Andy Robertson",
     "hdp": 0.5,
-    "over": "1.220"
+    "over": "1.440"
    },
    {
-    "label": "Adam Smith",
+    "label": "Andy Robertson",
     "hdp": 1.5,
-    "over": "2.050"
+    "over": "2.920"
    },
    {
-    "label": "Adam Smith",
+    "label": "Andy Robertson",
     "hdp": 2.5,
-    "over": "4.250"
-   }
-  ],
-  "Stoiximan | Player Offsides": [
-   {
-    "label": "Adrien Truffert",
-    "hdp": 0.5,
-    "over": "5.600"
-   },
-   {
-    "label": "Adrien Truffert",
-    "hdp": 1.5,
-    "over": "21.000"
-   },
-   {
-    "label": "Alex Scott",
-    "hdp": 0.5,
-    "over": "5.600"
+    "over": "7.400"
    }
   ],
   "Stoiximan | Player to be Sent Off": [
    {
-    "label": "Adam Smith",
+    "label": "Andy Robertson",
     "hdp": 0.5,
-    "over": "24.000"
+    "over": "32.000"
    },
    {
-    "label": "Adrien Truffert",
+    "label": "Antonin Kinsky",
     "hdp": 0.5,
+    "over": "80.000"
+   },
+   {
+    "label": "Archie Gray",
+    "hdp": 0.5,
+    "over": "28.000"
+   }
+  ],
+  "Stoiximan | Player Shots on Target": [
+   {
+    "label": "Andy Robertson",
+    "hdp": 0.5,
+    "over": "3.250"
+   },
+   {
+    "label": "Andy Robertson",
+    "hdp": 1.5,
+    "over": "13.000"
+   },
+   {
+    "label": "Andy Robertson",
+    "hdp": 2.5,
     "over": "23.000"
+   }
+  ],
+  "Stoiximan | Player To Be Fouled": [
+   {
+    "label": "Andy Robertson",
+    "hdp": 0.5,
+    "over": "1.700"
    },
    {
-    "label": "Alex Scott",
+    "label": "Andy Robertson",
+    "hdp": 1.5,
+    "over": "4.350"
+   },
+   {
+    "label": "Andy Robertson",
+    "hdp": 2.5,
+    "over": "11.500"
+   }
+  ],
+  "Stoiximan | Player Tackles": [
+   {
+    "label": "Andy Robertson",
     "hdp": 0.5,
-    "over": "18.500"
+    "over": "1.120"
+   },
+   {
+    "label": "Andy Robertson",
+    "hdp": 1.5,
+    "over": "1.620"
+   },
+   {
+    "label": "Andy Robertson",
+    "hdp": 2.5,
+    "over": "2.850"
+   }
+  ],
+  "Stoiximan | Player To Assist": [
+   {
+    "label": "Andy Robertson",
+    "hdp": 0.5,
+    "over": "4.500"
+   },
+   {
+    "label": "Andy Robertson",
+    "hdp": 1.5,
+    "over": "18.000"
+   },
+   {
+    "label": "Archie Gray",
+    "hdp": 0.5,
+    "over": "5.100"
+   }
+  ],
+  "Stoiximan | Player to be Booked": [
+   {
+    "label": "Andy Robertson",
+    "hdp": 0.5,
+    "over": "3.900"
+   },
+   {
+    "label": "Antonin Kinsky",
+    "hdp": 0.5,
+    "over": "12.500"
+   },
+   {
+    "label": "Archie Gray",
+    "hdp": 0.5,
+    "over": "3.350"
+   }
+  ],
+  "Stoiximan | Player To Score or Assist": [
+   {
+    "label": "Andy Robertson",
+    "hdp": 0.5,
+    "over": "3.700"
+   },
+   {
+    "label": "Archie Gray",
+    "hdp": 0.5,
+    "over": "3.950"
+   },
+   {
+    "label": "Brooke Norton-Cuffy",
+    "hdp": 0.5,
+    "over": "3.800"
+   }
+  ],
+  "Stoiximan | Player Offsides": [
+   {
+    "label": "Andy Robertson",
+    "hdp": 0.5,
+    "over": "2.400"
+   },
+   {
+    "label": "Andy Robertson",
+    "hdp": 1.5,
+    "over": "8.250"
+   },
+   {
+    "label": "Andy Robertson",
+    "hdp": 2.5,
+    "over": "19.500"
+   }
+  ],
+  "Stoiximan | Player Passes": [
+   {
+    "label": "Andy Robertson",
+    "hdp": 64.5,
+    "over": "1.670"
+   },
+   {
+    "label": "Andy Robertson",
+    "hdp": 69.5,
+    "over": "1.850"
+   },
+   {
+    "label": "Andy Robertson",
+    "hdp": 74.5,
+    "over": "2.070"
+   }
+  ],
+  "Stoiximan | Player Shots": [
+   {
+    "label": "Andy Robertson",
+    "hdp": 0.5,
+    "over": "1.700"
+   },
+   {
+    "label": "Andy Robertson",
+    "hdp": 1.5,
+    "over": "4.350"
+   },
+   {
+    "label": "Andy Robertson",
+    "hdp": 2.5,
+    "over": "11.500"
    }
   ],
   "Superbet | Player to be Booked": [
    {
-    "label": "Adam Smith",
+    "label": "Abdulkadir Omur",
     "hdp": 0.5,
-    "over": "3.35"
+    "over": "4.15"
    },
    {
-    "label": "Adrien Truffert",
+    "label": "Andy Robertson",
     "hdp": 0.5,
-    "over": "3.90"
+    "over": "5.00"
    },
    {
-    "label": "Alvaro Rodriguez",
+    "label": "Antonin Kinsky",
     "hdp": 0.5,
-    "over": "3.45"
+    "over": "8.90"
    }
   ],
   "Superbet | Player To Score or Assist": [
    {
-    "label": "Adam Smith",
+    "label": "Abdulkadir Omur",
     "hdp": 0.5,
-    "over": "6.40"
+    "over": "3.85"
    },
    {
-    "label": "Adrien Truffert",
+    "label": "Andy Robertson",
     "hdp": 0.5,
-    "over": "6.30"
+    "over": "4.00"
    },
    {
-    "label": "Alvaro Rodriguez",
+    "label": "Archie Gray",
     "hdp": 0.5,
-    "over": "3.00"
+    "over": "3.55"
    }
   ]
  },
  "diag": {
-  "generated": "2026-12-13T06:51:33Z",
+  "generated": "2026-12-13T21:20:20Z",
   "errors": [],
   "warnings": [],
   "leagues": [
@@ -283,162 +283,106 @@
     "name": "Premier League",
     "slug": "england-premier-league",
     "found": true,
-    "events_in_api": 136
+    "events_in_api": 141
    },
    {
     "name": "LaLiga",
     "slug": "spain-laliga",
     "found": true,
-    "events_in_api": 113
+    "events_in_api": 110
    },
    {
     "name": "Serie A",
     "slug": "italy-serie-a",
     "found": true,
-    "events_in_api": 126
+    "events_in_api": 123
    },
    {
     "name": "Bundesliga",
     "slug": "germany-bundesliga",
     "found": true,
-    "events_in_api": 111
+    "events_in_api": 117
    },
    {
     "name": "Ligue 1",
     "slug": "france-ligue-1",
     "found": true,
-    "events_in_api": 84
+    "events_in_api": 91
    },
    {
     "name": "Ekstraklasa",
     "slug": "poland-ekstraklasa",
     "found": true,
-    "events_in_api": 60
+    "events_in_api": 66
    }
   ],
   "bookmakers": {
    "Stoiximan": {
-    "events": 27,
-    "events_with_props": 23,
-    "entries": 28415,
+    "events": 5,
+    "events_with_props": 4,
+    "entries": 5220,
     "unparsed": 0,
     "markets": {
-     "Player Passes": 6062,
-     "Player to be Booked": 884,
-     "Player Shots HT": 3324,
-     "Player To Assist": 1611,
-     "Player Shots on Target HT": 2275,
-     "Goalkeeper Saves": 230,
-     "Player Shots": 4564,
-     "Player To Score or Assist": 686,
-     "Player Tackles": 4083,
-     "Player To Be Fouled": 4497,
-     "Player Shots on Target": 3008,
-     "Player Fouls": 4582,
-     "Player Offsides": 1389,
-     "Player to be Sent Off": 885
+     "Goalkeeper Saves": 40,
+     "Player Shots HT": 612,
+     "Player Shots on Target HT": 422,
+     "Player Fouls": 841,
+     "Player to be Sent Off": 160,
+     "Player Shots on Target": 551,
+     "Player To Be Fouled": 826,
+     "Player Tackles": 750,
+     "Player To Assist": 282,
+     "Player to be Booked": 160,
+     "Player To Score or Assist": 122,
+     "Player Offsides": 268,
+     "Player Passes": 1106,
+     "Player Shots": 838
     }
    },
    "Superbet": {
-    "events": 27,
+    "events": 5,
     "events_with_props": 0,
     "entries": 0,
     "unparsed": 0,
     "markets": {
-     "Player to be Booked": 914,
-     "Player To Score or Assist": 829
+     "Player to be Booked": 171,
+     "Player To Score or Assist": 153
     }
    }
   },
   "unmatched_events": [],
   "unmatched_players": [
-   "Abner Vinicius (Olympique Lyon - Olympique Marseille)",
-   "Alberto Risco Alcantara (Real Sociedad San Sebastian - Getafe CF)",
-   "Alejandro Jimenez (Parma Calcio - ACF Fiorentina)",
    "Alejandro Santiago Vargas (Espanyol Barcelona - RC Celta de Vigo)",
-   "Alex Grimaldo (Atletico Madrid - Valencia CF)",
-   "Alexsandro De Souza (FC Lorient - Lille OSC)",
-   "Angelino Tasende (RC Deportivo de A Coruna - Athletic Bilbao)",
-   "Aurelien Guernier (SSC Napoli - AC Milan)",
-   "Ben Broggio (Coventry City - Aston Villa)",
-   "Bendito Mantato (Crystal Palace - Manchester United)",
-   "Cajetan Benjamin Lenz (TSG Hoffenheim - Bayern Munich)",
-   "Carlos Jonas Alcaraz (Brighton & Hove Albion - Everton FC)",
-   "Charlie Dinsdale (Sunderland AFC - Nottingham Forest)",
-   "Christopher Rigg (Sunderland AFC - Nottingham Forest)",
    "Damola Ajayi (Hull City - Tottenham Hotspur)",
-   "Daniel Diaz Gandara (Real Sociedad San Sebastian - Getafe CF)",
-   "Daniel Martinez Moreno (Atletico Madrid - Valencia CF)",
-   "David Romero (Parma Calcio - ACF Fiorentina)",
-   "David Santos (TSG Hoffenheim - Bayern Munich)",
-   "Dawid Kownacki (Werder Bremen - Bayer Leverkusen)",
    "Demba Thiam Ngagne (Juventus Turin - AC Monza)",
-   "Diarra Mouhamadou (Sunderland AFC - Nottingham Forest)",
-   "Ebrahima Drammeh Jaiteh (Real Sociedad San Sebastian - Getafe CF)",
    "Ederson Jose dos Santos Lourenco da Silva (Atalanta BC - Genoa CFC)",
-   "Edoardo Morucci (Lazio Rome - AS Roma)",
-   "Ellis Reco Simms (Coventry City - Aston Villa)",
-   "Ephron Jardell Mason-Clark (Coventry City - Aston Villa)",
-   "Evanilson Barbosa (Arsenal FC - AFC Bournemouth)",
-   "Finn Geragusyan (Sunderland AFC - Nottingham Forest)",
-   "Flavio Nazinho (Stade Rennais FC - AS Monaco)",
-   "Francesco Pio Esposito (Inter Milano - Torino FC)",
    "Franz-Ethan Meichtry (Atalanta BC - Genoa CFC)",
    "Gleison Bremer (Juventus Turin - AC Monza)",
    "Harry Byrne (Hull City - Tottenham Hotspur)",
    "Ionut Radu (Espanyol Barcelona - RC Celta de Vigo)",
-   "Ivan Azon Monzon (Real Sociedad San Sebastian - Getafe CF)",
-   "Ivan Chuki (Werder Bremen - Bayer Leverkusen)",
-   "JJ Gabriel (Crystal Palace - Manchester United)",
-   "Jake Bidwell (Coventry City - Aston Villa)",
-   "Jan-Niklas Beste (FSV Mainz - SC Freiburg)",
-   "Jayden Oosterwolde (Lazio Rome - AS Roma)",
-   "Jonathan Christian David (Atletico Madrid - Valencia CF)",
    "Jonathan Rowe (Atalanta BC - Genoa CFC)",
-   "Jose Manuel Copete (Atletico Madrid - Valencia CF)",
-   "Jose Rodrigues (SSC Napoli - AC Milan)",
-   "Juan Riquelme Angulo Caicedo (Sunderland AFC - Nottingham Forest)",
-   "Kan Guy Arsene Kouassi (FC Lorient - Lille OSC)",
    "Keita Balde (Juventus Turin - AC Monza)",
    "Kevin Martins (Juventus Turin - AC Monza)",
-   "Kike Barja (Real Madrid - CA Osasuna)",
-   "Luka John Lynch (Coventry City - Aston Villa)",
-   "Mattia Marello (Inter Milano - Torino FC)",
    "Miracle Adewole (Hull City - Tottenham Hotspur)",
-   "Mohamed Fares (Lazio Rome - AS Roma)",
-   "Muhammed Bah (Lazio Rome - AS Roma)",
-   "Mykyta Melnyk (SSC Napoli - AC Milan)",
-   "Ndjicoura Bomba (Werder Bremen - Bayer Leverkusen)",
-   "Orri Steinn Oskarsson (Real Sociedad San Sebastian - Getafe CF)",
    "Oscar Marcos Santamaria (Espanyol Barcelona - RC Celta de Vigo)",
-   "Raul Garcia de Haro (Real Madrid - CA Osasuna)",
-   "Rayan Vitor (Arsenal FC - AFC Bournemouth)",
    "Reiss Elliott-Parris (Hull City - Tottenham Hotspur)",
-   "Riccardo Sottil (Parma Calcio - ACF Fiorentina)",
-   "Romano Floriani Mussolini (Lazio Rome - AS Roma)",
-   "Stanis Idumbo Muzambo (Stade Rennais FC - AS Monaco)",
    "Stefano Turco (Juventus Turin - AC Monza)",
-   "Tiago Morais (FC Lorient - Lille OSC)",
-   "Tommaso De Nipoti (Atalanta BC - Genoa CFC)",
-   "Ugo Lamare El Kadmiri (Olympique Lyon - Olympique Marseille)",
-   "Viery Fernandes Santos Lopes (Parma Calcio - ACF Fiorentina)",
-   "Yeli Traore (FC Lorient - Lille OSC)",
-   "Yeray Alvarez (RC Deportivo de A Coruna - Athletic Bilbao)"
+   "Tommaso De Nipoti (Atalanta BC - Genoa CFC)"
   ],
   "espn": {
-   "calls": 117,
-   "cached": 1737,
+   "calls": 31,
+   "cached": 268,
    "skipped_budget": 0,
    "history_games": 40,
-   "teams": 46,
-   "prev_season_games": 1216
+   "teams": 8,
+   "prev_season_games": 220
   },
   "odds_api": {
    "bookmakers_source": "wybór na koncie odds-api.io",
-   "calls": 11,
-   "remaining": "90",
-   "events": 27
+   "calls": 9,
+   "remaining": "92",
+   "events": 5
   },
-  "picks_added": 10
+  "picks_added": 6
  }
 }
