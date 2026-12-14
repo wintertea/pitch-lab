@@ -1,21 +1,140 @@
 {
- "generated": "2026-12-14T03:43:14Z",
+ "generated": "2026-12-14T07:02:18Z",
  "samples": {
-  "Stoiximan | Player Fouls": [
+  "Stoiximan | Player Tackles": [
    {
     "label": "Andy Robertson",
     "hdp": 0.5,
-    "over": "1.440"
+    "over": "1.120"
    },
    {
     "label": "Andy Robertson",
     "hdp": 1.5,
-    "over": "2.920"
+    "over": "1.620"
    },
    {
     "label": "Andy Robertson",
     "hdp": 2.5,
-    "over": "7.400"
+    "over": "2.850"
+   }
+  ],
+  "Stoiximan | Player To Assist": [
+   {
+    "label": "Andy Robertson",
+    "hdp": 0.5,
+    "over": "4.500"
+   },
+   {
+    "label": "Andy Robertson",
+    "hdp": 1.5,
+    "over": "18.000"
+   },
+   {
+    "label": "Archie Gray",
+    "hdp": 0.5,
+    "over": "5.100"
+   }
+  ],
+  "Stoiximan | Player to be Sent Off": [
+   {
+    "label": "Andy Robertson",
+    "hdp": 0.5,
+    "over": "32.000"
+   },
+   {
+    "label": "Antonin Kinsky",
+    "hdp": 0.5,
+    "over": "80.000"
+   },
+   {
+    "label": "Archie Gray",
+    "hdp": 0.5,
+    "over": "27.000"
+   }
+  ],
+  "Stoiximan | Player Shots on Target HT": [
+   {
+    "label": "Andy Robertson",
+    "hdp": 0.5,
+    "over": "5.400"
+   },
+   {
+    "label": "Andy Robertson",
+    "hdp": 1.5,
+    "over": "21.000"
+   },
+   {
+    "label": "Archie Gray",
+    "hdp": 0.5,
+    "over": "5.000"
+   }
+  ],
+  "Stoiximan | Player Shots": [
+   {
+    "label": "Andy Robertson",
+    "hdp": 0.5,
+    "over": "1.700"
+   },
+   {
+    "label": "Andy Robertson",
+    "hdp": 1.5,
+    "over": "4.350"
+   },
+   {
+    "label": "Andy Robertson",
+    "hdp": 2.5,
+    "over": "11.500"
+   }
+  ],
+  "Stoiximan | Player To Score or Assist": [
+   {
+    "label": "Andy Robertson",
+    "hdp": 0.5,
+    "over": "3.700"
+   },
+   {
+    "label": "Archie Gray",
+    "hdp": 0.5,
+    "over": "4.000"
+   },
+   {
+    "label": "Brooke Norton-Cuffy",
+    "hdp": 0.5,
+    "over": "3.700"
+   }
+  ],
+  "Stoiximan | Goalkeeper Saves": [
+   {
+    "label": "Antonin Kinsky",
+    "hdp": 1.5,
+    "over": "1.350"
+   },
+   {
+    "label": "Antonin Kinsky",
+    "hdp": 2.5,
+    "over": "2.070"
+   },
+   {
+    "label": "Antonin Kinsky",
+    "hdp": 3.5,
+    "over": "3.700"
+   }
+  ],
+  "Stoiximan | Player Shots on Target": [
+   {
+    "label": "Andy Robertson",
+    "hdp": 0.5,
+    "over": "3.250"
+   },
+   {
+    "label": "Andy Robertson",
+    "hdp": 1.5,
+    "over": "13.000"
+   },
+   {
+    "label": "Andy Robertson",
+    "hdp": 2.5,
+    "over": "23.000"
    }
   ],
   "Stoiximan | Player Offsides": [
@@ -35,21 +154,55 @@
     "over": "19.500"
    }
   ],
-  "Stoiximan | Goalkeeper Saves": [
+  "Stoiximan | Player Shots HT": [
    {
-    "label": "Antonin Kinsky",
+    "label": "Andy Robertson",
+    "hdp": 0.5,
+    "over": "2.820"
+   },
+   {
+    "label": "Andy Robertson",
     "hdp": 1.5,
-    "over": "1.340"
+    "over": "10.750"
    },
    {
-    "label": "Antonin Kinsky",
+    "label": "Andy Robertson",
     "hdp": 2.5,
-    "over": "2.020"
+    "over": "22.000"
+   }
+  ],
+  "Stoiximan | Player Fouls": [
+   {
+    "label": "Andy Robertson",
+    "hdp": 0.5,
+    "over": "1.440"
+   },
+   {
+    "label": "Andy Robertson",
+    "hdp": 1.5,
+    "over": "2.920"
+   },
+   {
+    "label": "Andy Robertson",
+    "hdp": 2.5,
+    "over": "7.400"
+   }
+  ],
+  "Stoiximan | Player to be Booked": [
+   {
+    "label": "Andy Robertson",
+    "hdp": 0.5,
+    "over": "3.800"
    },
    {
     "label": "Antonin Kinsky",
-    "hdp": 3.5,
-    "over": "3.600"
+    "hdp": 0.5,
+    "over": "12.000"
+   },
+   {
+    "label": "Archie Gray",
+    "hdp": 0.5,
+    "over": "3.250"
    }
   ],
   "Stoiximan | Player To Be Fouled": [
@@ -86,196 +239,43 @@
     "over": "2.070"
    }
   ],
-  "Stoiximan | Player to be Booked": [
+  "Superbet | Player To Score or Assist": [
+   {
+    "label": "Abdulkadir Omur",
+    "hdp": 0.5,
+    "over": "3.75"
+   },
    {
     "label": "Andy Robertson",
     "hdp": 0.5,
-    "over": "3.850"
-   },
-   {
-    "label": "Antonin Kinsky",
-    "hdp": 0.5,
-    "over": "12.500"
+    "over": "4.10"
    },
    {
     "label": "Archie Gray",
     "hdp": 0.5,
-    "over": "3.300"
-   }
-  ],
-  "Stoiximan | Player Shots on Target": [
-   {
-    "label": "Andy Robertson",
-    "hdp": 0.5,
-    "over": "3.250"
-   },
-   {
-    "label": "Andy Robertson",
-    "hdp": 1.5,
-    "over": "13.000"
-   },
-   {
-    "label": "Andy Robertson",
-    "hdp": 2.5,
-    "over": "23.000"
-   }
-  ],
-  "Stoiximan | Player To Assist": [
-   {
-    "label": "Andy Robertson",
-    "hdp": 0.5,
-    "over": "4.500"
-   },
-   {
-    "label": "Andy Robertson",
-    "hdp": 1.5,
-    "over": "18.000"
-   },
-   {
-    "label": "Archie Gray",
-    "hdp": 0.5,
-    "over": "5.100"
-   }
-  ],
-  "Stoiximan | Player Shots on Target HT": [
-   {
-    "label": "Andy Robertson",
-    "hdp": 0.5,
-    "over": "5.400"
-   },
-   {
-    "label": "Andy Robertson",
-    "hdp": 1.5,
-    "over": "21.000"
-   },
-   {
-    "label": "Archie Gray",
-    "hdp": 0.5,
-    "over": "5.000"
-   }
-  ],
-  "Stoiximan | Player To Score or Assist": [
-   {
-    "label": "Andy Robertson",
-    "hdp": 0.5,
-    "over": "3.700"
-   },
-   {
-    "label": "Archie Gray",
-    "hdp": 0.5,
-    "over": "3.950"
-   },
-   {
-    "label": "Brooke Norton-Cuffy",
-    "hdp": 0.5,
-    "over": "3.750"
-   }
-  ],
-  "Stoiximan | Player Shots HT": [
-   {
-    "label": "Andy Robertson",
-    "hdp": 0.5,
-    "over": "2.820"
-   },
-   {
-    "label": "Andy Robertson",
-    "hdp": 1.5,
-    "over": "10.750"
-   },
-   {
-    "label": "Andy Robertson",
-    "hdp": 2.5,
-    "over": "22.000"
-   }
-  ],
-  "Stoiximan | Player to be Sent Off": [
-   {
-    "label": "Andy Robertson",
-    "hdp": 0.5,
-    "over": "32.000"
-   },
-   {
-    "label": "Antonin Kinsky",
-    "hdp": 0.5,
-    "over": "80.000"
-   },
-   {
-    "label": "Archie Gray",
-    "hdp": 0.5,
-    "over": "27.000"
-   }
-  ],
-  "Stoiximan | Player Shots": [
-   {
-    "label": "Andy Robertson",
-    "hdp": 0.5,
-    "over": "1.700"
-   },
-   {
-    "label": "Andy Robertson",
-    "hdp": 1.5,
-    "over": "4.350"
-   },
-   {
-    "label": "Andy Robertson",
-    "hdp": 2.5,
-    "over": "11.500"
-   }
-  ],
-  "Stoiximan | Player Tackles": [
-   {
-    "label": "Andy Robertson",
-    "hdp": 0.5,
-    "over": "1.120"
-   },
-   {
-    "label": "Andy Robertson",
-    "hdp": 1.5,
-    "over": "1.620"
-   },
-   {
-    "label": "Andy Robertson",
-    "hdp": 2.5,
-    "over": "2.850"
+    "over": "3.55"
    }
   ],
   "Superbet | Player to be Booked": [
    {
     "label": "Abdulkadir Omur",
     "hdp": 0.5,
-    "over": "4.15"
+    "over": "4.00"
    },
    {
     "label": "Andy Robertson",
     "hdp": 0.5,
-    "over": "5.00"
+    "over": "4.85"
    },
    {
     "label": "Antonin Kinsky",
     "hdp": 0.5,
-    "over": "8.90"
-   }
-  ],
-  "Superbet | Player To Score or Assist": [
-   {
-    "label": "Abdulkadir Omur",
-    "hdp": 0.5,
-    "over": "3.80"
-   },
-   {
-    "label": "Andy Robertson",
-    "hdp": 0.5,
-    "over": "4.00"
-   },
-   {
-    "label": "Archie Gray",
-    "hdp": 0.5,
-    "over": "3.50"
+    "over": "9.30"
    }
   ]
  },
  "diag": {
-  "generated": "2026-12-14T03:43:14Z",
+  "generated": "2026-12-14T07:02:18Z",
   "errors": [],
   "warnings": [],
   "leagues": [
@@ -323,20 +323,20 @@
     "entries": 4997,
     "unparsed": 0,
     "markets": {
-     "Player Fouls": 807,
-     "Player Offsides": 245,
-     "Goalkeeper Saves": 40,
-     "Player To Be Fouled": 792,
-     "Player Passes": 1064,
-     "Player to be Booked": 154,
-     "Player Shots on Target": 529,
+     "Player Tackles": 720,
      "Player To Assist": 268,
-     "Player Shots on Target HT": 403,
-     "Player To Score or Assist": 116,
-     "Player Shots HT": 586,
      "Player to be Sent Off": 154,
+     "Player Shots on Target HT": 403,
      "Player Shots": 800,
-     "Player Tackles": 720
+     "Player To Score or Assist": 116,
+     "Goalkeeper Saves": 40,
+     "Player Shots on Target": 529,
+     "Player Offsides": 245,
+     "Player Shots HT": 586,
+     "Player Fouls": 807,
+     "Player to be Booked": 154,
+     "Player To Be Fouled": 792,
+     "Player Passes": 1064
     }
    },
    "Superbet": {
@@ -345,8 +345,8 @@
     "entries": 0,
     "unparsed": 0,
     "markets": {
-     "Player to be Booked": 171,
-     "Player To Score or Assist": 153
+     "Player To Score or Assist": 153,
+     "Player to be Booked": 171
     }
    }
   },
@@ -379,6 +379,6 @@
    "remaining": "92",
    "events": 5
   },
-  "picks_added": 4
+  "picks_added": 2
  }
 }

@@ -1773,11 +1773,67 @@
     7
    ],
    "status": "open"
+  },
+  {
+   "key": "71945476|384482|shots|2.5|o",
+   "created": "2026-12-14T07:02:18Z",
+   "kickoff": "2026-12-14T19:45:00Z",
+   "league": "Serie A",
+   "match": "Juventus Turin - AC Monza",
+   "match_id": "71945476",
+   "espn_event": "401874783",
+   "espn_league": "ita.1",
+   "player": "Gustavo Varela",
+   "pid": "384482",
+   "stat": "shots",
+   "line": 2.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 2.67,
+   "p": 0.4631,
+   "ev": 0.2365,
+   "cov5": [
+    4,
+    5
+   ],
+   "cov10": [
+    6,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "71945476|384482|sot|0.5|o",
+   "created": "2026-12-14T07:02:18Z",
+   "kickoff": "2026-12-14T19:45:00Z",
+   "league": "Serie A",
+   "match": "Juventus Turin - AC Monza",
+   "match_id": "71945476",
+   "espn_event": "401874783",
+   "espn_league": "ita.1",
+   "player": "Gustavo Varela",
+   "pid": "384482",
+   "stat": "sot",
+   "line": 0.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 1.65,
+   "p": 0.7013,
+   "ev": 0.1571,
+   "cov5": [
+    5,
+    5
+   ],
+   "cov10": [
+    9,
+    10
+   ],
+   "status": "open"
   }
  ],
  "summary": {
-  "total": 60,
-  "open": 10,
+  "total": 62,
+  "open": 12,
   "settled": 44,
   "won": 9,
   "void": 6,
@@ -1819,5 +1875,5 @@
   }
  },
  "tax": 0.12,
- "updated": "2026-12-14T03:43:14Z"
+ "updated": "2026-12-14T07:02:18Z"
 }
