@@ -655,7 +655,9 @@
     4,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 0.0,
+   "settled": "2026-12-14T03:43:14Z"
   },
   {
    "key": "72513370|206114|saves|4.5|o",
@@ -1100,7 +1102,9 @@
     3,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 2.0,
+   "settled": "2026-12-14T03:43:14Z"
   },
   {
    "key": "71945484|361749|offsides|1.5|o",
@@ -1426,7 +1430,9 @@
     4,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 1.0,
+   "settled": "2026-12-14T03:43:14Z"
   },
   {
    "key": "72513370|134103|shots|1.5|o",
@@ -1484,7 +1490,9 @@
     4,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 0.0,
+   "settled": "2026-12-14T03:43:14Z"
   },
   {
    "key": "75807060|284199|saves|5.5|o",
@@ -1653,28 +1661,140 @@
     10
    ],
    "status": "open"
+  },
+  {
+   "key": "71945476|384482|shots|3.5|o",
+   "created": "2026-12-14T03:43:14Z",
+   "kickoff": "2026-12-14T19:45:00Z",
+   "league": "Serie A",
+   "match": "Juventus Turin - AC Monza",
+   "match_id": "71945476",
+   "espn_event": "401874783",
+   "espn_league": "ita.1",
+   "player": "Gustavo Varela",
+   "pid": "384482",
+   "stat": "shots",
+   "line": 3.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 5.3,
+   "p": 0.3107,
+   "ev": 0.6467,
+   "cov5": [
+    4,
+    5
+   ],
+   "cov10": [
+    5,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "71945476|384482|sot|1.5|o",
+   "created": "2026-12-14T03:43:14Z",
+   "kickoff": "2026-12-14T19:45:00Z",
+   "league": "Serie A",
+   "match": "Juventus Turin - AC Monza",
+   "match_id": "71945476",
+   "espn_event": "401874783",
+   "espn_league": "ita.1",
+   "player": "Gustavo Varela",
+   "pid": "384482",
+   "stat": "sot",
+   "line": 1.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 4.05,
+   "p": 0.3499,
+   "ev": 0.4171,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    6,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72478774|307419|saves|2.5|o",
+   "created": "2026-12-14T03:43:14Z",
+   "kickoff": "2026-12-14T20:00:00Z",
+   "league": "LaLiga",
+   "match": "Espanyol Barcelona - RC Celta de Vigo",
+   "match_id": "72478774",
+   "espn_event": "401882772",
+   "espn_league": "esp.1",
+   "player": "Ángel Fortuño",
+   "pid": "307419",
+   "stat": "saves",
+   "line": 2.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 1.78,
+   "p": 0.6119,
+   "ev": 0.0892,
+   "cov5": [
+    4,
+    5
+   ],
+   "cov10": [
+    7,
+    9
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72478774|311571|fouled|1.5|o",
+   "created": "2026-12-14T03:43:14Z",
+   "kickoff": "2026-12-14T20:00:00Z",
+   "league": "LaLiga",
+   "match": "Espanyol Barcelona - RC Celta de Vigo",
+   "match_id": "72478774",
+   "espn_event": "401882772",
+   "espn_league": "esp.1",
+   "player": "Bryan Zaragoza",
+   "pid": "311571",
+   "stat": "fouled",
+   "line": 1.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 1.62,
+   "p": 0.6696,
+   "ev": 0.0848,
+   "cov5": [
+    5,
+    5
+   ],
+   "cov10": [
+    6,
+    7
+   ],
+   "status": "open"
   }
  ],
  "summary": {
-  "total": 56,
+  "total": 60,
   "open": 10,
-  "settled": 40,
+  "settled": 44,
   "won": 9,
   "void": 6,
-  "hit": 0.225,
-  "profit": -7.25,
-  "roi": -0.1812,
-  "avg_odds": 4.222,
+  "hit": 0.2045,
+  "profit": -11.25,
+  "roi": -0.2556,
+  "avg_odds": 4.275,
   "by_stat": {
    "sot": {
-    "n": 11,
+    "n": 12,
     "won": 1,
-    "profit": -5.98
+    "profit": -6.98
    },
    "shots": {
-    "n": 14,
+    "n": 16,
     "won": 6,
-    "profit": 6.7
+    "profit": 4.7
    },
    "fouls": {
     "n": 3,
@@ -1692,12 +1812,12 @@
     "profit": -2.0
    },
    "fouled": {
-    "n": 1,
+    "n": 2,
     "won": 0,
-    "profit": -1.0
+    "profit": -2.0
    }
   }
  },
  "tax": 0.12,
- "updated": "2026-12-13T21:20:20Z"
+ "updated": "2026-12-14T03:43:14Z"
 }
