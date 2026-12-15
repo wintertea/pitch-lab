@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T01:23:22Z",
+ "generated": "2026-12-15T09:58:36Z",
  "samples": {
   "Superbet | Player To Score or Assist": [
    {
@@ -15,12 +15,12 @@
    {
     "label": "Bartłomiej Wdowik",
     "hdp": 0.5,
-    "over": "2.90"
+    "over": "2.95"
    }
   ]
  },
  "diag": {
-  "generated": "2026-12-15T01:23:22Z",
+  "generated": "2026-12-15T09:58:36Z",
   "errors": [],
   "warnings": [],
   "leagues": [
