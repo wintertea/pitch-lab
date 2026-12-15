@@ -1,26 +1,26 @@
 {
- "generated": "2026-12-15T09:58:36Z",
+ "generated": "2026-12-15T13:17:48Z",
  "samples": {
   "Superbet | Player To Score or Assist": [
    {
     "label": "Apostolos Konstantopoulos",
     "hdp": 0.5,
-    "over": "6.20"
+    "over": "5.90"
    },
    {
     "label": "Attila Szalai",
     "hdp": 0.5,
-    "over": "7.60"
+    "over": "7.50"
    },
    {
     "label": "Bartłomiej Wdowik",
     "hdp": 0.5,
-    "over": "2.95"
+    "over": "3.10"
    }
   ]
  },
  "diag": {
-  "generated": "2026-12-15T09:58:36Z",
+  "generated": "2026-12-15T13:17:48Z",
   "errors": [],
   "warnings": [],
   "leagues": [
