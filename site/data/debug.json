@@ -1,21 +1,21 @@
 {
- "generated": "2026-12-16T20:58:57Z",
+ "generated": "2026-12-16T23:25:37Z",
  "samples": {
-  "Stoiximan | Player Shots HT": [
+  "Stoiximan | Player to be Booked": [
    {
     "label": "Adrian Przyborek",
     "hdp": 0.5,
-    "over": "1.700"
+    "over": "4.250"
    },
    {
-    "label": "Adrian Przyborek",
-    "hdp": 1.5,
-    "over": "4.400"
+    "label": "Albert Gudmundsson",
+    "hdp": 0.5,
+    "over": "3.950"
    },
    {
-    "label": "Adrian Przyborek",
-    "hdp": 2.5,
-    "over": "11.500"
+    "label": "Aleksa Terzic",
+    "hdp": 0.5,
+    "over": "4.550"
    }
   ],
   "Stoiximan | Player Fouls": [
@@ -35,40 +35,6 @@
     "over": "6.200"
    }
   ],
-  "Stoiximan | Player Tackles": [
-   {
-    "label": "Adrian Przyborek",
-    "hdp": 0.5,
-    "over": "1.200"
-   },
-   {
-    "label": "Adrian Przyborek",
-    "hdp": 1.5,
-    "over": "1.950"
-   },
-   {
-    "label": "Adrian Przyborek",
-    "hdp": 2.5,
-    "over": "3.800"
-   }
-  ],
-  "Stoiximan | Player Offsides": [
-   {
-    "label": "Adrian Przyborek",
-    "hdp": 0.5,
-    "over": "5.300"
-   },
-   {
-    "label": "Adrian Przyborek",
-    "hdp": 1.5,
-    "over": "20.000"
-   },
-   {
-    "label": "Albert Gudmundsson",
-    "hdp": 0.5,
-    "over": "2.700"
-   }
-  ],
   "Stoiximan | Goalkeeper Saves": [
    {
     "label": "Christos Mandas",
@@ -84,74 +50,6 @@
     "label": "Christos Mandas",
     "hdp": 4.5,
     "over": "2.570"
-   }
-  ],
-  "Stoiximan | Player To Assist": [
-   {
-    "label": "Adrian Przyborek",
-    "hdp": 0.5,
-    "over": "4.800"
-   },
-   {
-    "label": "Adrian Przyborek",
-    "hdp": 1.5,
-    "over": "19.000"
-   },
-   {
-    "label": "Albert Gudmundsson",
-    "hdp": 0.5,
-    "over": "3.700"
-   }
-  ],
-  "Stoiximan | Player Passes": [
-   {
-    "label": "Adrian Przyborek",
-    "hdp": 36.5,
-    "over": "1.650"
-   },
-   {
-    "label": "Adrian Przyborek",
-    "hdp": 39.5,
-    "over": "1.850"
-   },
-   {
-    "label": "Adrian Przyborek",
-    "hdp": 42.5,
-    "over": "2.070"
-   }
-  ],
-  "Stoiximan | Player To Be Fouled": [
-   {
-    "label": "Adrian Przyborek",
-    "hdp": 0.5,
-    "over": "1.260"
-   },
-   {
-    "label": "Adrian Przyborek",
-    "hdp": 1.5,
-    "over": "2.220"
-   },
-   {
-    "label": "Adrian Przyborek",
-    "hdp": 2.5,
-    "over": "4.850"
-   }
-  ],
-  "Stoiximan | Player to be Booked": [
-   {
-    "label": "Adrian Przyborek",
-    "hdp": 0.5,
-    "over": "4.250"
-   },
-   {
-    "label": "Albert Gudmundsson",
-    "hdp": 0.5,
-    "over": "3.950"
-   },
-   {
-    "label": "Aleksa Terzic",
-    "hdp": 0.5,
-    "over": "4.550"
    }
   ],
   "Stoiximan | Player Shots on Target HT": [
@@ -171,38 +69,55 @@
     "over": "24.000"
    }
   ],
-  "Stoiximan | Player to be Sent Off": [
+  "Stoiximan | Player Offsides": [
    {
     "label": "Adrian Przyborek",
     "hdp": 0.5,
-    "over": "28.000"
-   },
-   {
-    "label": "Albert Gudmundsson",
-    "hdp": 0.5,
-    "over": "26.000"
-   },
-   {
-    "label": "Aleksa Terzic",
-    "hdp": 0.5,
-    "over": "28.000"
-   }
-  ],
-  "Stoiximan | Player Shots": [
-   {
-    "label": "Adrian Przyborek",
-    "hdp": 0.5,
-    "over": "1.160"
+    "over": "5.300"
    },
    {
     "label": "Adrian Przyborek",
     "hdp": 1.5,
-    "over": "1.820"
+    "over": "20.000"
+   },
+   {
+    "label": "Albert Gudmundsson",
+    "hdp": 0.5,
+    "over": "2.700"
+   }
+  ],
+  "Stoiximan | Player Tackles": [
+   {
+    "label": "Adrian Przyborek",
+    "hdp": 0.5,
+    "over": "1.200"
+   },
+   {
+    "label": "Adrian Przyborek",
+    "hdp": 1.5,
+    "over": "1.950"
    },
    {
     "label": "Adrian Przyborek",
     "hdp": 2.5,
-    "over": "3.500"
+    "over": "3.800"
+   }
+  ],
+  "Stoiximan | Player To Be Fouled": [
+   {
+    "label": "Adrian Przyborek",
+    "hdp": 0.5,
+    "over": "1.260"
+   },
+   {
+    "label": "Adrian Przyborek",
+    "hdp": 1.5,
+    "over": "2.220"
+   },
+   {
+    "label": "Adrian Przyborek",
+    "hdp": 2.5,
+    "over": "4.850"
    }
   ],
   "Stoiximan | Player Shots on Target": [
@@ -222,6 +137,23 @@
     "over": "17.000"
    }
   ],
+  "Stoiximan | Player Shots": [
+   {
+    "label": "Adrian Przyborek",
+    "hdp": 0.5,
+    "over": "1.160"
+   },
+   {
+    "label": "Adrian Przyborek",
+    "hdp": 1.5,
+    "over": "1.820"
+   },
+   {
+    "label": "Adrian Przyborek",
+    "hdp": 2.5,
+    "over": "3.500"
+   }
+  ],
   "Stoiximan | Player To Score or Assist": [
    {
     "label": "Adrian Przyborek",
@@ -237,6 +169,74 @@
     "label": "Aleksa Terzic",
     "hdp": 0.5,
     "over": "3.400"
+   }
+  ],
+  "Stoiximan | Player Passes": [
+   {
+    "label": "Adrian Przyborek",
+    "hdp": 36.5,
+    "over": "1.650"
+   },
+   {
+    "label": "Adrian Przyborek",
+    "hdp": 39.5,
+    "over": "1.850"
+   },
+   {
+    "label": "Adrian Przyborek",
+    "hdp": 42.5,
+    "over": "2.070"
+   }
+  ],
+  "Stoiximan | Player to be Sent Off": [
+   {
+    "label": "Adrian Przyborek",
+    "hdp": 0.5,
+    "over": "28.000"
+   },
+   {
+    "label": "Albert Gudmundsson",
+    "hdp": 0.5,
+    "over": "26.000"
+   },
+   {
+    "label": "Aleksa Terzic",
+    "hdp": 0.5,
+    "over": "28.000"
+   }
+  ],
+  "Stoiximan | Player Shots HT": [
+   {
+    "label": "Adrian Przyborek",
+    "hdp": 0.5,
+    "over": "1.700"
+   },
+   {
+    "label": "Adrian Przyborek",
+    "hdp": 1.5,
+    "over": "4.400"
+   },
+   {
+    "label": "Adrian Przyborek",
+    "hdp": 2.5,
+    "over": "11.500"
+   }
+  ],
+  "Stoiximan | Player To Assist": [
+   {
+    "label": "Adrian Przyborek",
+    "hdp": 0.5,
+    "over": "4.800"
+   },
+   {
+    "label": "Adrian Przyborek",
+    "hdp": 1.5,
+    "over": "19.000"
+   },
+   {
+    "label": "Albert Gudmundsson",
+    "hdp": 0.5,
+    "over": "3.700"
    }
   ],
   "Superbet | Player to be Booked": [
@@ -275,7 +275,7 @@
   ]
  },
  "diag": {
-  "generated": "2026-12-16T20:58:57Z",
+  "generated": "2026-12-16T23:25:37Z",
   "errors": [],
   "warnings": [],
   "leagues": [
@@ -313,30 +313,30 @@
     "name": "Ekstraklasa",
     "slug": "poland-ekstraklasa",
     "found": true,
-    "events_in_api": 65
+    "events_in_api": 64
    }
   ],
   "bookmakers": {
    "Stoiximan": {
     "events": 4,
     "events_with_props": 3,
-    "entries": 3562,
+    "entries": 3727,
     "unparsed": 0,
     "markets": {
-     "Player Shots HT": 452,
-     "Player Fouls": 563,
-     "Player Tackles": 535,
-     "Player Offsides": 223,
-     "Goalkeeper Saves": 25,
-     "Player To Assist": 91,
-     "Player Passes": 798,
-     "Player To Be Fouled": 576,
      "Player to be Booked": 114,
+     "Player Fouls": 563,
+     "Goalkeeper Saves": 30,
      "Player Shots on Target HT": 304,
+     "Player Offsides": 223,
+     "Player Tackles": 535,
+     "Player To Be Fouled": 576,
+     "Player Shots on Target": 396,
+     "Player Shots": 606,
+     "Player To Score or Assist": 90,
+     "Player Passes": 798,
      "Player to be Sent Off": 114,
-     "Player Shots": 509,
-     "Player Shots on Target": 333,
-     "Player To Score or Assist": 90
+     "Player Shots HT": 452,
+     "Player To Assist": 218
     }
    },
    "Superbet": {
@@ -368,7 +368,7 @@
    "Yankhoba Ndao (Frosinone Calcio - Lazio Rome)"
   ],
   "espn": {
-   "calls": 32,
+   "calls": 22,
    "cached": 215,
    "skipped_budget": 0,
    "history_games": 40,
