@@ -1,6 +1,23 @@
 {
- "generated": "2026-12-16T02:12:35Z",
+ "generated": "2026-12-16T05:51:51Z",
  "samples": {
+  "Superbet | Player to be Booked": [
+   {
+    "label": "Apostolos Konstantopoulos",
+    "hdp": 0.5,
+    "over": "4.25"
+   },
+   {
+    "label": "Attila Szalai",
+    "hdp": 0.5,
+    "over": "4.10"
+   },
+   {
+    "label": "Bartłomiej Wdowik",
+    "hdp": 0.5,
+    "over": "4.90"
+   }
+  ],
   "Superbet | Player To Score or Assist": [
    {
     "label": "Apostolos Konstantopoulos",
@@ -17,27 +34,10 @@
     "hdp": 0.5,
     "over": "3.10"
    }
-  ],
-  "Superbet | Player to be Booked": [
-   {
-    "label": "Apostolos Konstantopoulos",
-    "hdp": 0.5,
-    "over": "4.35"
-   },
-   {
-    "label": "Attila Szalai",
-    "hdp": 0.5,
-    "over": "4.00"
-   },
-   {
-    "label": "Bartłomiej Wdowik",
-    "hdp": 0.5,
-    "over": "4.90"
-   }
   ]
  },
  "diag": {
-  "generated": "2026-12-16T02:12:35Z",
+  "generated": "2026-12-16T05:51:51Z",
   "errors": [],
   "warnings": [],
   "leagues": [
@@ -92,8 +92,8 @@
     "entries": 0,
     "unparsed": 0,
     "markets": {
-     "Player To Score or Assist": 58,
-     "Player to be Booked": 36
+     "Player to be Booked": 36,
+     "Player To Score or Assist": 58
     }
    }
   },
