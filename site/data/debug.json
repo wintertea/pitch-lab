@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T13:17:48Z",
+ "generated": "2026-12-16T02:12:35Z",
  "samples": {
   "Superbet | Player To Score or Assist": [
    {
@@ -17,10 +17,27 @@
     "hdp": 0.5,
     "over": "3.10"
    }
+  ],
+  "Superbet | Player to be Booked": [
+   {
+    "label": "Apostolos Konstantopoulos",
+    "hdp": 0.5,
+    "over": "4.35"
+   },
+   {
+    "label": "Attila Szalai",
+    "hdp": 0.5,
+    "over": "4.00"
+   },
+   {
+    "label": "Bartłomiej Wdowik",
+    "hdp": 0.5,
+    "over": "4.90"
+   }
   ]
  },
  "diag": {
-  "generated": "2026-12-15T13:17:48Z",
+  "generated": "2026-12-16T02:12:35Z",
   "errors": [],
   "warnings": [],
   "leagues": [
@@ -63,19 +80,20 @@
   ],
   "bookmakers": {
    "Stoiximan": {
-    "events": 1,
+    "events": 2,
     "events_with_props": 0,
     "entries": 0,
     "unparsed": 0,
     "markets": {}
    },
    "Superbet": {
-    "events": 1,
+    "events": 2,
     "events_with_props": 0,
     "entries": 0,
     "unparsed": 0,
     "markets": {
-     "Player To Score or Assist": 32
+     "Player To Score or Assist": 58,
+     "Player to be Booked": 36
     }
    }
   },
@@ -93,7 +111,7 @@
    "bookmakers_source": "wybór na koncie odds-api.io",
    "calls": 9,
    "remaining": "92",
-   "events": 1
+   "events": 2
   },
   "picks_added": 0
  }
