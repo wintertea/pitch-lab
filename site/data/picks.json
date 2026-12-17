@@ -1852,11 +1852,67 @@
    "status": "won",
    "result": 1.0,
    "settled": "2026-12-15T01:23:22Z"
+  },
+  {
+   "key": "71945492|265140|saves|5.5|o",
+   "created": "2026-12-17T12:51:05Z",
+   "kickoff": "2026-12-18T17:30:00Z",
+   "league": "Serie A",
+   "match": "Frosinone Calcio - Lazio Rome",
+   "match_id": "71945492",
+   "espn_event": "401875016",
+   "espn_league": "ita.1",
+   "player": "Christos Mandas",
+   "pid": "265140",
+   "stat": "saves",
+   "line": 5.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 4.25,
+   "p": 0.2747,
+   "ev": 0.1675,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    3,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "71945492|325056|saves|2.5|o",
+   "created": "2026-12-17T12:51:05Z",
+   "kickoff": "2026-12-18T17:30:00Z",
+   "league": "Serie A",
+   "match": "Frosinone Calcio - Lazio Rome",
+   "match_id": "71945492",
+   "espn_event": "401875016",
+   "espn_league": "ita.1",
+   "player": "Lorenzo Palmisani",
+   "pid": "325056",
+   "stat": "saves",
+   "line": 2.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 1.37,
+   "p": 0.7915,
+   "ev": 0.0844,
+   "cov5": [
+    5,
+    5
+   ],
+   "cov10": [
+    10,
+    10
+   ],
+   "status": "open"
   }
  ],
  "summary": {
-  "total": 62,
-  "open": 0,
+  "total": 64,
+  "open": 2,
   "settled": 55,
   "won": 13,
   "void": 7,
@@ -1898,5 +1954,5 @@
   }
  },
  "tax": 0.12,
- "updated": "2026-12-16T23:25:37Z"
+ "updated": "2026-12-17T12:51:05Z"
 }

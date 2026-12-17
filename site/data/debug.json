@@ -1,281 +1,281 @@
 {
- "generated": "2026-12-16T23:25:37Z",
+ "generated": "2026-12-17T12:51:05Z",
  "samples": {
-  "Stoiximan | Player to be Booked": [
+  "Stoiximan | Player To Be Fouled": [
    {
-    "label": "Adrian Przyborek",
+    "label": "Aladji Bamba",
     "hdp": 0.5,
-    "over": "4.250"
+    "over": "1.180"
    },
    {
-    "label": "Albert Gudmundsson",
-    "hdp": 0.5,
-    "over": "3.950"
-   },
-   {
-    "label": "Aleksa Terzic",
-    "hdp": 0.5,
-    "over": "4.550"
-   }
-  ],
-  "Stoiximan | Player Fouls": [
-   {
-    "label": "Adrian Przyborek",
-    "hdp": 0.5,
-    "over": "1.350"
-   },
-   {
-    "label": "Adrian Przyborek",
+    "label": "Aladji Bamba",
     "hdp": 1.5,
-    "over": "2.600"
+    "over": "1.870"
    },
    {
-    "label": "Adrian Przyborek",
+    "label": "Aladji Bamba",
     "hdp": 2.5,
-    "over": "6.200"
-   }
-  ],
-  "Stoiximan | Goalkeeper Saves": [
-   {
-    "label": "Christos Mandas",
-    "hdp": 2.5,
-    "over": "1.280"
-   },
-   {
-    "label": "Christos Mandas",
-    "hdp": 3.5,
-    "over": "1.720"
-   },
-   {
-    "label": "Christos Mandas",
-    "hdp": 4.5,
-    "over": "2.570"
-   }
-  ],
-  "Stoiximan | Player Shots on Target HT": [
-   {
-    "label": "Adrian Przyborek",
-    "hdp": 0.5,
-    "over": "3.600"
-   },
-   {
-    "label": "Adrian Przyborek",
-    "hdp": 1.5,
-    "over": "14.500"
-   },
-   {
-    "label": "Adrian Przyborek",
-    "hdp": 2.5,
-    "over": "24.000"
-   }
-  ],
-  "Stoiximan | Player Offsides": [
-   {
-    "label": "Adrian Przyborek",
-    "hdp": 0.5,
-    "over": "5.300"
-   },
-   {
-    "label": "Adrian Przyborek",
-    "hdp": 1.5,
-    "over": "20.000"
-   },
-   {
-    "label": "Albert Gudmundsson",
-    "hdp": 0.5,
-    "over": "2.700"
+    "over": "3.700"
    }
   ],
   "Stoiximan | Player Tackles": [
    {
-    "label": "Adrian Przyborek",
-    "hdp": 0.5,
-    "over": "1.200"
-   },
-   {
-    "label": "Adrian Przyborek",
+    "label": "Aladji Bamba",
     "hdp": 1.5,
-    "over": "1.950"
+    "over": "1.280"
    },
    {
-    "label": "Adrian Przyborek",
+    "label": "Aladji Bamba",
     "hdp": 2.5,
-    "over": "3.800"
+    "over": "1.850"
+   },
+   {
+    "label": "Aladji Bamba",
+    "hdp": 3.5,
+    "over": "3.050"
    }
   ],
-  "Stoiximan | Player To Be Fouled": [
+  "Stoiximan | Player Offsides": [
    {
-    "label": "Adrian Przyborek",
+    "label": "Amar Dedic",
     "hdp": 0.5,
-    "over": "1.260"
+    "over": "5.900"
    },
    {
-    "label": "Adrian Przyborek",
+    "label": "Amar Dedic",
     "hdp": 1.5,
-    "over": "2.220"
+    "over": "22.000"
    },
    {
-    "label": "Adrian Przyborek",
-    "hdp": 2.5,
-    "over": "4.850"
+    "label": "Bazoumana Toure",
+    "hdp": 0.5,
+    "over": "2.870"
    }
   ],
   "Stoiximan | Player Shots on Target": [
    {
-    "label": "Adrian Przyborek",
+    "label": "Aladji Bamba",
     "hdp": 0.5,
-    "over": "2.120"
+    "over": "4.050"
    },
    {
-    "label": "Adrian Przyborek",
+    "label": "Aladji Bamba",
     "hdp": 1.5,
-    "over": "6.700"
+    "over": "16.500"
    },
    {
-    "label": "Adrian Przyborek",
+    "label": "Aladji Bamba",
     "hdp": 2.5,
-    "over": "17.000"
-   }
-  ],
-  "Stoiximan | Player Shots": [
-   {
-    "label": "Adrian Przyborek",
-    "hdp": 0.5,
-    "over": "1.160"
-   },
-   {
-    "label": "Adrian Przyborek",
-    "hdp": 1.5,
-    "over": "1.820"
-   },
-   {
-    "label": "Adrian Przyborek",
-    "hdp": 2.5,
-    "over": "3.500"
-   }
-  ],
-  "Stoiximan | Player To Score or Assist": [
-   {
-    "label": "Adrian Przyborek",
-    "hdp": 0.5,
-    "over": "2.750"
-   },
-   {
-    "label": "Albert Gudmundsson",
-    "hdp": 0.5,
-    "over": "2.150"
-   },
-   {
-    "label": "Aleksa Terzic",
-    "hdp": 0.5,
-    "over": "3.400"
-   }
-  ],
-  "Stoiximan | Player Passes": [
-   {
-    "label": "Adrian Przyborek",
-    "hdp": 36.5,
-    "over": "1.650"
-   },
-   {
-    "label": "Adrian Przyborek",
-    "hdp": 39.5,
-    "over": "1.850"
-   },
-   {
-    "label": "Adrian Przyborek",
-    "hdp": 42.5,
-    "over": "2.070"
-   }
-  ],
-  "Stoiximan | Player to be Sent Off": [
-   {
-    "label": "Adrian Przyborek",
-    "hdp": 0.5,
-    "over": "28.000"
-   },
-   {
-    "label": "Albert Gudmundsson",
-    "hdp": 0.5,
-    "over": "26.000"
-   },
-   {
-    "label": "Aleksa Terzic",
-    "hdp": 0.5,
-    "over": "28.000"
-   }
-  ],
-  "Stoiximan | Player Shots HT": [
-   {
-    "label": "Adrian Przyborek",
-    "hdp": 0.5,
-    "over": "1.700"
-   },
-   {
-    "label": "Adrian Przyborek",
-    "hdp": 1.5,
-    "over": "4.400"
-   },
-   {
-    "label": "Adrian Przyborek",
-    "hdp": 2.5,
-    "over": "11.500"
+    "over": "24.000"
    }
   ],
   "Stoiximan | Player To Assist": [
    {
-    "label": "Adrian Przyborek",
+    "label": "Aladji Bamba",
     "hdp": 0.5,
-    "over": "4.800"
+    "over": "5.900"
    },
    {
-    "label": "Adrian Przyborek",
+    "label": "Aladji Bamba",
     "hdp": 1.5,
-    "over": "19.000"
+    "over": "22.000"
    },
    {
-    "label": "Albert Gudmundsson",
+    "label": "Amar Dedic",
     "hdp": 0.5,
-    "over": "3.700"
+    "over": "5.600"
    }
   ],
-  "Superbet | Player to be Booked": [
+  "Stoiximan | Goalkeeper Saves": [
    {
-    "label": "Adam Marusic",
-    "hdp": 0.5,
-    "over": "4.15"
+    "label": "Caoimhin Kelleher",
+    "hdp": 1.5,
+    "over": "1.310"
    },
    {
-    "label": "Adrian Przyborek",
-    "hdp": 0.5,
-    "over": "3.75"
+    "label": "Caoimhin Kelleher",
+    "hdp": 2.5,
+    "over": "1.930"
    },
    {
-    "label": "Albert Gudmundsson",
+    "label": "Caoimhin Kelleher",
+    "hdp": 3.5,
+    "over": "3.350"
+   }
+  ],
+  "Stoiximan | Player to be Sent Off": [
+   {
+    "label": "Aladji Bamba",
     "hdp": 0.5,
-    "over": "3.75"
+    "over": "15.000"
+   },
+   {
+    "label": "Amar Dedic",
+    "hdp": 0.5,
+    "over": "19.500"
+   },
+   {
+    "label": "Antoni Milambo",
+    "hdp": 0.5,
+    "over": "29.000"
+   }
+  ],
+  "Stoiximan | Player Shots": [
+   {
+    "label": "Aladji Bamba",
+    "hdp": 0.5,
+    "over": "1.800"
+   },
+   {
+    "label": "Aladji Bamba",
+    "hdp": 1.5,
+    "over": "4.850"
+   },
+   {
+    "label": "Aladji Bamba",
+    "hdp": 2.5,
+    "over": "13.000"
+   }
+  ],
+  "Stoiximan | Player Passes": [
+   {
+    "label": "Aladji Bamba",
+    "hdp": 41.5,
+    "over": "1.720"
+   },
+   {
+    "label": "Aladji Bamba",
+    "hdp": 44.5,
+    "over": "1.910"
+   },
+   {
+    "label": "Aladji Bamba",
+    "hdp": 47.5,
+    "over": "2.120"
+   }
+  ],
+  "Stoiximan | Player To Score or Assist": [
+   {
+    "label": "Aladji Bamba",
+    "hdp": 0.5,
+    "over": "4.500"
+   },
+   {
+    "label": "Amar Dedic",
+    "hdp": 0.5,
+    "over": "4.400"
+   },
+   {
+    "label": "Antoni Milambo",
+    "hdp": 0.5,
+    "over": "2.600"
+   }
+  ],
+  "Stoiximan | Player Fouls": [
+   {
+    "label": "Aladji Bamba",
+    "hdp": 0.5,
+    "over": "1.110"
+   },
+   {
+    "label": "Aladji Bamba",
+    "hdp": 1.5,
+    "over": "1.600"
+   },
+   {
+    "label": "Aladji Bamba",
+    "hdp": 2.5,
+    "over": "2.770"
+   }
+  ],
+  "Stoiximan | Player Shots HT": [
+   {
+    "label": "Aladji Bamba",
+    "hdp": 0.5,
+    "over": "3.000"
+   },
+   {
+    "label": "Aladji Bamba",
+    "hdp": 1.5,
+    "over": "11.750"
+   },
+   {
+    "label": "Aladji Bamba",
+    "hdp": 2.5,
+    "over": "22.000"
+   }
+  ],
+  "Stoiximan | Player to be Booked": [
+   {
+    "label": "Aladji Bamba",
+    "hdp": 0.5,
+    "over": "2.570"
+   },
+   {
+    "label": "Amar Dedic",
+    "hdp": 0.5,
+    "over": "3.400"
+   },
+   {
+    "label": "Antoni Milambo",
+    "hdp": 0.5,
+    "over": "5.000"
+   }
+  ],
+  "Stoiximan | Player Shots on Target HT": [
+   {
+    "label": "Aladji Bamba",
+    "hdp": 0.5,
+    "over": "6.400"
+   },
+   {
+    "label": "Aladji Bamba",
+    "hdp": 1.5,
+    "over": "22.000"
+   },
+   {
+    "label": "Amar Dedic",
+    "hdp": 0.5,
+    "over": "6.100"
    }
   ],
   "Superbet | Player To Score or Assist": [
    {
-    "label": "Adam Marusic",
+    "label": "Aladji Bamba",
     "hdp": 0.5,
-    "over": "3.70"
+    "over": "3.55"
    },
    {
-    "label": "Adrian Przyborek",
+    "label": "Amar Dedic",
     "hdp": 0.5,
-    "over": "2.50"
+    "over": "4.00"
    },
    {
-    "label": "Albert Gudmundsson",
+    "label": "Anthony Elanga",
     "hdp": 0.5,
-    "over": "2.07"
+    "over": "2.80"
+   }
+  ],
+  "Superbet | Player to be Booked": [
+   {
+    "label": "Aladji Bamba",
+    "hdp": 0.5,
+    "over": "3.05"
+   },
+   {
+    "label": "Amar Dedic",
+    "hdp": 0.5,
+    "over": "3.55"
+   },
+   {
+    "label": "Anthony Elanga",
+    "hdp": 0.5,
+    "over": "4.75"
    }
   ]
  },
  "diag": {
-  "generated": "2026-12-16T23:25:37Z",
+  "generated": "2026-12-17T12:51:05Z",
   "errors": [],
   "warnings": [],
   "leagues": [
@@ -318,35 +318,35 @@
   ],
   "bookmakers": {
    "Stoiximan": {
-    "events": 4,
-    "events_with_props": 3,
-    "entries": 3727,
+    "events": 5,
+    "events_with_props": 4,
+    "entries": 4393,
     "unparsed": 0,
     "markets": {
-     "Player to be Booked": 114,
-     "Player Fouls": 563,
-     "Goalkeeper Saves": 30,
-     "Player Shots on Target HT": 304,
-     "Player Offsides": 223,
-     "Player Tackles": 535,
-     "Player To Be Fouled": 576,
-     "Player Shots on Target": 396,
-     "Player Shots": 606,
-     "Player To Score or Assist": 90,
-     "Player Passes": 798,
-     "Player to be Sent Off": 114,
-     "Player Shots HT": 452,
-     "Player To Assist": 218
+     "Player To Be Fouled": 741,
+     "Player Tackles": 697,
+     "Player Offsides": 278,
+     "Player Shots on Target": 369,
+     "Player To Assist": 134,
+     "Goalkeeper Saves": 40,
+     "Player to be Sent Off": 154,
+     "Player Shots": 566,
+     "Player Passes": 952,
+     "Player To Score or Assist": 119,
+     "Player Fouls": 750,
+     "Player Shots HT": 588,
+     "Player to be Booked": 154,
+     "Player Shots on Target HT": 395
     }
    },
    "Superbet": {
-    "events": 4,
+    "events": 5,
     "events_with_props": 0,
     "entries": 0,
     "unparsed": 0,
     "markets": {
-     "Player to be Booked": 119,
-     "Player To Score or Assist": 111
+     "Player To Score or Assist": 149,
+     "Player to be Booked": 159
     }
    }
   },
@@ -359,28 +359,31 @@
    "Dawid Kownacki (Bayern Munich - Werder Bremen)",
    "Filippo Grosso (Frosinone Calcio - Lazio Rome)",
    "Francesco Pio Esposito (US Lecce - Inter Milano)",
+   "Gustavo Fernandes (Brentford FC - Newcastle United)",
    "Ivan Chuki (Bayern Munich - Werder Bremen)",
    "Milos Jovic (US Lecce - Inter Milano)",
    "Mohamed Fares (Frosinone Calcio - Lazio Rome)",
    "Muhammed Colley (Frosinone Calcio - Lazio Rome)",
+   "Nicolas Gonzalez Iglesias (Brentford FC - Newcastle United)",
    "Paco Esteban (US Lecce - Inter Milano)",
+   "Pelenda Da Silva (Brentford FC - Newcastle United)",
    "Vernon Addo (US Lecce - Inter Milano)",
    "Yankhoba Ndao (Frosinone Calcio - Lazio Rome)"
   ],
   "espn": {
-   "calls": 22,
-   "cached": 215,
+   "calls": 41,
+   "cached": 295,
    "skipped_budget": 0,
    "history_games": 40,
-   "teams": 6,
-   "prev_season_games": 174
+   "teams": 8,
+   "prev_season_games": 248
   },
   "odds_api": {
    "bookmakers_source": "wybór na koncie odds-api.io",
    "calls": 9,
    "remaining": "92",
-   "events": 4
+   "events": 5
   },
-  "picks_added": 0
+  "picks_added": 2
  }
 }
