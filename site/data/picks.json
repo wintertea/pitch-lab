@@ -2048,11 +2048,95 @@
     10
    ],
    "status": "open"
+  },
+  {
+   "key": "72513382|170257|shots|4.5|o",
+   "created": "2026-12-17T21:10:42Z",
+   "kickoff": "2026-12-18T19:30:00Z",
+   "league": "Bundesliga",
+   "match": "Bayern Munich - Werder Bremen",
+   "match_id": "72513382",
+   "espn_event": "401884700",
+   "espn_league": "ger.1",
+   "player": "Niclas Füllkrug",
+   "pid": "170257",
+   "stat": "shots",
+   "line": 4.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 5.5,
+   "p": 0.3114,
+   "ev": 0.7127,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    6,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72513382|340639|shots|2.5|o",
+   "created": "2026-12-17T21:10:42Z",
+   "kickoff": "2026-12-18T19:30:00Z",
+   "league": "Bundesliga",
+   "match": "Bayern Munich - Werder Bremen",
+   "match_id": "72513382",
+   "espn_event": "401884700",
+   "espn_league": "ger.1",
+   "player": "Justin Njinmah",
+   "pid": "340639",
+   "stat": "shots",
+   "line": 2.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 3.0,
+   "p": 0.3887,
+   "ev": 0.1661,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    5,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "71945496|219713|shots|5.5|o",
+   "created": "2026-12-17T21:10:42Z",
+   "kickoff": "2026-12-18T19:45:00Z",
+   "league": "Serie A",
+   "match": "US Lecce - Inter Milano",
+   "match_id": "71945496",
+   "espn_event": "401874996",
+   "espn_league": "ita.1",
+   "player": "Lautaro Martínez",
+   "pid": "219713",
+   "stat": "shots",
+   "line": 5.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 3.8,
+   "p": 0.3014,
+   "ev": 0.1453,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    4,
+    10
+   ],
+   "status": "open"
   }
  ],
  "summary": {
-  "total": 69,
-  "open": 7,
+  "total": 72,
+  "open": 10,
   "settled": 55,
   "won": 13,
   "void": 7,
@@ -2094,5 +2178,5 @@
   }
  },
  "tax": 0.12,
- "updated": "2026-12-17T17:52:36Z"
+ "updated": "2026-12-17T21:10:42Z"
 }
