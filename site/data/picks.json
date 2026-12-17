@@ -1908,11 +1908,151 @@
     10
    ],
    "status": "open"
+  },
+  {
+   "key": "72513382|170257|shots|3.5|o",
+   "created": "2026-12-17T17:52:36Z",
+   "kickoff": "2026-12-18T19:30:00Z",
+   "league": "Bundesliga",
+   "match": "Bayern Munich - Werder Bremen",
+   "match_id": "72513382",
+   "espn_event": "401884700",
+   "espn_league": "ger.1",
+   "player": "Niclas Füllkrug",
+   "pid": "170257",
+   "stat": "shots",
+   "line": 3.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 3.7,
+   "p": 0.4317,
+   "ev": 0.5973,
+   "cov5": [
+    4,
+    5
+   ],
+   "cov10": [
+    8,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "71945496|318604|sot|0.5|o",
+   "created": "2026-12-17T17:52:36Z",
+   "kickoff": "2026-12-18T19:45:00Z",
+   "league": "Serie A",
+   "match": "US Lecce - Inter Milano",
+   "match_id": "71945496",
+   "espn_event": "401874996",
+   "espn_league": "ita.1",
+   "player": "Kialonda Gaspar",
+   "pid": "318604",
+   "stat": "sot",
+   "line": 0.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 5.4,
+   "p": 0.2887,
+   "ev": 0.559,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    5,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72513382|222793|fouls|1.5|o",
+   "created": "2026-12-17T17:52:36Z",
+   "kickoff": "2026-12-18T19:30:00Z",
+   "league": "Bundesliga",
+   "match": "Bayern Munich - Werder Bremen",
+   "match_id": "72513382",
+   "espn_event": "401884700",
+   "espn_league": "ger.1",
+   "player": "Dayot Upamecano",
+   "pid": "222793",
+   "stat": "fouls",
+   "line": 1.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 3.0,
+   "p": 0.4254,
+   "ev": 0.2762,
+   "cov5": [
+    4,
+    5
+   ],
+   "cov10": [
+    7,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "71945492|346840|fouls|1.5|o",
+   "created": "2026-12-17T17:52:36Z",
+   "kickoff": "2026-12-18T17:30:00Z",
+   "league": "Serie A",
+   "match": "Frosinone Calcio - Lazio Rome",
+   "match_id": "71945492",
+   "espn_event": "401875016",
+   "espn_league": "ita.1",
+   "player": "Patrizio Masini",
+   "pid": "346840",
+   "stat": "fouls",
+   "line": 1.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 1.65,
+   "p": 0.668,
+   "ev": 0.1022,
+   "cov5": [
+    5,
+    5
+   ],
+   "cov10": [
+    8,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "71945492|356536|sot|0.5|o",
+   "created": "2026-12-17T17:52:36Z",
+   "kickoff": "2026-12-18T17:30:00Z",
+   "league": "Serie A",
+   "match": "Frosinone Calcio - Lazio Rome",
+   "match_id": "71945492",
+   "espn_event": "401875016",
+   "espn_league": "ita.1",
+   "player": "Farès Ghedjemis",
+   "pid": "356536",
+   "stat": "sot",
+   "line": 0.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 1.5,
+   "p": 0.7281,
+   "ev": 0.0921,
+   "cov5": [
+    5,
+    5
+   ],
+   "cov10": [
+    9,
+    10
+   ],
+   "status": "open"
   }
  ],
  "summary": {
-  "total": 64,
-  "open": 2,
+  "total": 69,
+  "open": 7,
   "settled": 55,
   "won": 13,
   "void": 7,
@@ -1954,5 +2094,5 @@
   }
  },
  "tax": 0.12,
- "updated": "2026-12-17T12:51:05Z"
+ "updated": "2026-12-17T17:52:36Z"
 }
