@@ -2412,11 +2412,291 @@
     10
    ],
    "status": "open"
+  },
+  {
+   "key": "72478794|229018|shots|2.5|o",
+   "created": "2026-12-18T17:39:50Z",
+   "kickoff": "2026-12-19T20:00:00Z",
+   "league": "LaLiga",
+   "match": "FC Barcelona - Real Sociedad San Sebastian",
+   "match_id": "72478794",
+   "espn_event": "401882762",
+   "espn_league": "esp.1",
+   "player": "Mikel Oyarzabal",
+   "pid": "229018",
+   "stat": "shots",
+   "line": 2.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 3.6,
+   "p": 0.4028,
+   "ev": 0.4501,
+   "cov5": [
+    4,
+    5
+   ],
+   "cov10": [
+    7,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72478794|306263|shots|2.5|o",
+   "created": "2026-12-18T17:39:50Z",
+   "kickoff": "2026-12-19T20:00:00Z",
+   "league": "LaLiga",
+   "match": "FC Barcelona - Real Sociedad San Sebastian",
+   "match_id": "72478794",
+   "espn_event": "401882762",
+   "espn_league": "esp.1",
+   "player": "Luka Sucic",
+   "pid": "306263",
+   "stat": "shots",
+   "line": 2.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 4.8,
+   "p": 0.2782,
+   "ev": 0.3354,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    4,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72478802|390389|sot|1.5|o",
+   "created": "2026-12-18T17:39:50Z",
+   "kickoff": "2026-12-19T13:00:00Z",
+   "league": "LaLiga",
+   "match": "Sevilla FC - Racing Santander",
+   "match_id": "72478802",
+   "espn_event": "401882758",
+   "espn_league": "esp.1",
+   "player": "Yassir Zabiri",
+   "pid": "390389",
+   "stat": "sot",
+   "line": 1.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 2.8,
+   "p": 0.4564,
+   "ev": 0.2779,
+   "cov5": [
+    4,
+    5
+   ],
+   "cov10": [
+    6,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "71945498|380318|shots|1.5|o",
+   "created": "2026-12-18T17:39:50Z",
+   "kickoff": "2026-12-19T17:00:00Z",
+   "league": "Serie A",
+   "match": "AC Milan - Como 1907",
+   "match_id": "71945498",
+   "espn_event": "401875044",
+   "espn_league": "ita.1",
+   "player": "Jacobo Ramón",
+   "pid": "380318",
+   "stat": "shots",
+   "line": 1.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 3.55,
+   "p": 0.3561,
+   "ev": 0.2642,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    6,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72513386|274887|sot|1.5|o",
+   "created": "2026-12-18T17:39:50Z",
+   "kickoff": "2026-12-19T14:30:00Z",
+   "league": "Bundesliga",
+   "match": "Bayer Leverkusen - Eintracht Frankfurt",
+   "match_id": "72513386",
+   "espn_event": "401884698",
+   "espn_league": "ger.1",
+   "player": "Jonathan Burkardt",
+   "pid": "274887",
+   "stat": "sot",
+   "line": 1.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 3.85,
+   "p": 0.3279,
+   "ev": 0.2624,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    5,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221508|257206|shots|3.5|o",
+   "created": "2026-12-18T17:39:50Z",
+   "kickoff": "2026-12-19T17:30:00Z",
+   "league": "Premier League",
+   "match": "Liverpool FC - Tottenham Hotspur",
+   "match_id": "72221508",
+   "espn_event": "401879200",
+   "espn_league": "eng.1",
+   "player": "Dominik Szoboszlai",
+   "pid": "257206",
+   "stat": "shots",
+   "line": 3.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 5.4,
+   "p": 0.2331,
+   "ev": 0.2587,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    3,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72478804|165334|saves|3.5|o",
+   "created": "2026-12-18T17:39:50Z",
+   "kickoff": "2026-12-19T15:15:00Z",
+   "league": "LaLiga",
+   "match": "Valencia CF - Espanyol Barcelona",
+   "match_id": "72478804",
+   "espn_event": "401882757",
+   "espn_league": "esp.1",
+   "player": "Stole Dimitrievski",
+   "pid": "165334",
+   "stat": "saves",
+   "line": 3.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 3.4,
+   "p": 0.3641,
+   "ev": 0.2379,
+   "cov5": [
+    4,
+    5
+   ],
+   "cov10": [
+    5,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221506|218998|shots|1.5|o",
+   "created": "2026-12-18T17:39:50Z",
+   "kickoff": "2026-12-19T15:00:00Z",
+   "league": "Premier League",
+   "match": "Leeds United - Fulham FC",
+   "match_id": "72221506",
+   "espn_event": "401879201",
+   "espn_league": "eng.1",
+   "player": "Sander Berge",
+   "pid": "218998",
+   "stat": "shots",
+   "line": 1.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 4.45,
+   "p": 0.2763,
+   "ev": 0.2295,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    4,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "71945498|340678|shots|2.5|o",
+   "created": "2026-12-18T17:39:50Z",
+   "kickoff": "2026-12-19T17:00:00Z",
+   "league": "Serie A",
+   "match": "AC Milan - Como 1907",
+   "match_id": "71945498",
+   "espn_event": "401875044",
+   "espn_league": "ita.1",
+   "player": "Diego Moreira",
+   "pid": "340678",
+   "stat": "shots",
+   "line": 2.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 3.7,
+   "p": 0.3312,
+   "ev": 0.2254,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    4,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221500|274633|sot|0.5|o",
+   "created": "2026-12-18T17:39:50Z",
+   "kickoff": "2026-12-19T12:30:00Z",
+   "league": "Premier League",
+   "match": "Brentford FC - Newcastle United",
+   "match_id": "72221500",
+   "espn_event": "401879203",
+   "espn_league": "eng.1",
+   "player": "Sven Botman",
+   "pid": "274633",
+   "stat": "sot",
+   "line": 0.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 4.55,
+   "p": 0.2682,
+   "ev": 0.2203,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    3,
+    10
+   ],
+   "status": "open"
   }
  ],
  "summary": {
-  "total": 82,
-  "open": 20,
+  "total": 92,
+  "open": 30,
   "settled": 55,
   "won": 13,
   "void": 7,
@@ -2458,5 +2738,5 @@
   }
  },
  "tax": 0.12,
- "updated": "2026-12-18T12:31:00Z"
+ "updated": "2026-12-18T17:39:50Z"
 }
