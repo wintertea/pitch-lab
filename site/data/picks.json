@@ -1879,7 +1879,9 @@
     3,
     10
    ],
-   "status": "open"
+   "status": "won",
+   "result": 6.0,
+   "settled": "2026-12-18T21:07:17Z"
   },
   {
    "key": "71945492|325056|saves|2.5|o",
@@ -1907,7 +1909,9 @@
     10,
     10
    ],
-   "status": "open"
+   "status": "won",
+   "result": 3.0,
+   "settled": "2026-12-18T21:07:17Z"
   },
   {
    "key": "72513382|170257|shots|3.5|o",
@@ -2019,7 +2023,9 @@
     8,
     10
    ],
-   "status": "open"
+   "status": "won",
+   "result": 4.0,
+   "settled": "2026-12-18T21:07:17Z"
   },
   {
    "key": "71945492|356536|sot|0.5|o",
@@ -2047,7 +2053,9 @@
     9,
     10
    ],
-   "status": "open"
+   "status": "won",
+   "result": 1.0,
+   "settled": "2026-12-18T21:07:17Z"
   },
   {
    "key": "72513382|170257|shots|4.5|o",
@@ -2692,23 +2700,303 @@
     10
    ],
    "status": "open"
+  },
+  {
+   "key": "72478794|341367|shots|2.5|o",
+   "created": "2026-12-18T21:07:17Z",
+   "kickoff": "2026-12-19T20:00:00Z",
+   "league": "LaLiga",
+   "match": "FC Barcelona - Real Sociedad San Sebastian",
+   "match_id": "72478794",
+   "espn_event": "401882762",
+   "espn_league": "esp.1",
+   "player": "Orri Óskarsson",
+   "pid": "341367",
+   "stat": "shots",
+   "line": 2.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 3.3,
+   "p": 0.3827,
+   "ev": 0.2629,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    6,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221498|256015|sot|0.5|o",
+   "created": "2026-12-18T21:07:17Z",
+   "kickoff": "2026-12-19T15:00:00Z",
+   "league": "Premier League",
+   "match": "AFC Bournemouth - Coventry City",
+   "match_id": "72221498",
+   "espn_event": "401878740",
+   "espn_league": "eng.1",
+   "player": "Victor Torp",
+   "pid": "256015",
+   "stat": "sot",
+   "line": 0.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 2.87,
+   "p": 0.422,
+   "ev": 0.2111,
+   "cov5": [
+    4,
+    5
+   ],
+   "cov10": [
+    4,
+    6
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72513392|206114|saves|3.5|o",
+   "created": "2026-12-18T21:07:17Z",
+   "kickoff": "2026-12-19T14:30:00Z",
+   "league": "Bundesliga",
+   "match": "FSV Mainz - 1. FC Cologne",
+   "match_id": "72513392",
+   "espn_event": "401884695",
+   "espn_league": "ger.1",
+   "player": "Robin Zentner",
+   "pid": "206114",
+   "stat": "saves",
+   "line": 3.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 2.62,
+   "p": 0.4582,
+   "ev": 0.2005,
+   "cov5": [
+    4,
+    5
+   ],
+   "cov10": [
+    6,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221498|314790|fouled|3.5|o",
+   "created": "2026-12-18T21:07:17Z",
+   "kickoff": "2026-12-19T15:00:00Z",
+   "league": "Premier League",
+   "match": "AFC Bournemouth - Coventry City",
+   "match_id": "72221498",
+   "espn_event": "401878740",
+   "espn_league": "eng.1",
+   "player": "Alex Scott",
+   "pid": "314790",
+   "stat": "fouled",
+   "line": 3.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 4.2,
+   "p": 0.2857,
+   "ev": 0.1999,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    4,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "71945502|259838|saves|2.5|o",
+   "created": "2026-12-18T21:07:17Z",
+   "kickoff": "2026-12-19T14:00:00Z",
+   "league": "Serie A",
+   "match": "Sassuolo Calcio - Parma Calcio",
+   "match_id": "71945502",
+   "espn_event": "401874973",
+   "espn_league": "ita.1",
+   "player": "Arijanet Muric",
+   "pid": "259838",
+   "stat": "saves",
+   "line": 2.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 1.98,
+   "p": 0.6045,
+   "ev": 0.1969,
+   "cov5": [
+    4,
+    5
+   ],
+   "cov10": [
+    9,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72478802|323970|saves|4.5|o",
+   "created": "2026-12-18T21:07:17Z",
+   "kickoff": "2026-12-19T13:00:00Z",
+   "league": "LaLiga",
+   "match": "Sevilla FC - Racing Santander",
+   "match_id": "72478802",
+   "espn_event": "401882758",
+   "espn_league": "esp.1",
+   "player": "Julen Agirrezabala",
+   "pid": "323970",
+   "stat": "saves",
+   "line": 4.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 3.0,
+   "p": 0.3986,
+   "ev": 0.1958,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    5,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72513386|290141|shots|0.5|o",
+   "created": "2026-12-18T21:07:17Z",
+   "kickoff": "2026-12-19T14:30:00Z",
+   "league": "Bundesliga",
+   "match": "Bayer Leverkusen - Eintracht Frankfurt",
+   "match_id": "72513386",
+   "espn_event": "401884698",
+   "espn_league": "ger.1",
+   "player": "Lilian Brassier",
+   "pid": "290141",
+   "stat": "shots",
+   "line": 0.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 2.25,
+   "p": 0.5253,
+   "ev": 0.1819,
+   "cov5": [
+    4,
+    5
+   ],
+   "cov10": [
+    7,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72478794|229018|sot|0.5|o",
+   "created": "2026-12-18T21:07:17Z",
+   "kickoff": "2026-12-19T20:00:00Z",
+   "league": "LaLiga",
+   "match": "FC Barcelona - Real Sociedad San Sebastian",
+   "match_id": "72478794",
+   "espn_event": "401882762",
+   "espn_league": "esp.1",
+   "player": "Mikel Oyarzabal",
+   "pid": "229018",
+   "stat": "sot",
+   "line": 0.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 1.82,
+   "p": 0.6464,
+   "ev": 0.1764,
+   "cov5": [
+    5,
+    5
+   ],
+   "cov10": [
+    9,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "71945498|380318|sot|0.5|o",
+   "created": "2026-12-18T21:07:17Z",
+   "kickoff": "2026-12-19T17:00:00Z",
+   "league": "Serie A",
+   "match": "AC Milan - Como 1907",
+   "match_id": "71945498",
+   "espn_event": "401875044",
+   "espn_league": "ita.1",
+   "player": "Jacobo Ramón",
+   "pid": "380318",
+   "stat": "sot",
+   "line": 0.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 3.75,
+   "p": 0.3135,
+   "ev": 0.1756,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    4,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72513386|337306|sot|0.5|o",
+   "created": "2026-12-18T21:07:17Z",
+   "kickoff": "2026-12-19T14:30:00Z",
+   "league": "Bundesliga",
+   "match": "Bayer Leverkusen - Eintracht Frankfurt",
+   "match_id": "72513386",
+   "espn_event": "401884698",
+   "espn_league": "ger.1",
+   "player": "Farès Chaïbi",
+   "pid": "337306",
+   "stat": "sot",
+   "line": 0.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 1.95,
+   "p": 0.5964,
+   "ev": 0.163,
+   "cov5": [
+    5,
+    5
+   ],
+   "cov10": [
+    9,
+    10
+   ],
+   "status": "open"
   }
  ],
  "summary": {
-  "total": 92,
-  "open": 30,
-  "settled": 55,
-  "won": 13,
+  "total": 102,
+  "open": 36,
+  "settled": 59,
+  "won": 17,
   "void": 7,
-  "hit": 0.2364,
-  "profit": -14.46,
-  "roi": -0.2629,
-  "avg_odds": 4.026,
+  "hit": 0.2881,
+  "profit": -10.74,
+  "roi": -0.182,
+  "avg_odds": 3.902,
   "by_stat": {
    "sot": {
-    "n": 14,
-    "won": 2,
-    "profit": -7.53
+    "n": 15,
+    "won": 3,
+    "profit": -7.21
    },
    "shots": {
     "n": 19,
@@ -2716,14 +3004,14 @@
     "profit": 3.56
    },
    "fouls": {
-    "n": 3,
-    "won": 0,
-    "profit": -3.0
+    "n": 4,
+    "won": 1,
+    "profit": -2.55
    },
    "saves": {
-    "n": 12,
-    "won": 4,
-    "profit": -0.49
+    "n": 14,
+    "won": 6,
+    "profit": 2.46
    },
    "offsides": {
     "n": 3,
@@ -2738,5 +3026,5 @@
   }
  },
  "tax": 0.12,
- "updated": "2026-12-18T17:39:50Z"
+ "updated": "2026-12-18T21:07:17Z"
 }
