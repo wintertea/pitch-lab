@@ -1,40 +1,6 @@
 {
- "generated": "2026-12-17T21:10:42Z",
+ "generated": "2026-12-18T12:31:00Z",
  "samples": {
-  "Stoiximan | Player Passes": [
-   {
-    "label": "Aladji Bamba",
-    "hdp": 40.5,
-    "over": "1.670"
-   },
-   {
-    "label": "Aladji Bamba",
-    "hdp": 43.5,
-    "over": "1.850"
-   },
-   {
-    "label": "Aladji Bamba",
-    "hdp": 46.5,
-    "over": "2.050"
-   }
-  ],
-  "Stoiximan | Player to be Booked": [
-   {
-    "label": "Aladji Bamba",
-    "hdp": 0.5,
-    "over": "2.570"
-   },
-   {
-    "label": "Amar Dedic",
-    "hdp": 0.5,
-    "over": "3.400"
-   },
-   {
-    "label": "Antoni Milambo",
-    "hdp": 0.5,
-    "over": "5.000"
-   }
-  ],
   "Stoiximan | Player Tackles": [
    {
     "label": "Aladji Bamba",
@@ -50,91 +16,6 @@
     "label": "Aladji Bamba",
     "hdp": 3.5,
     "over": "3.050"
-   }
-  ],
-  "Stoiximan | Player to be Sent Off": [
-   {
-    "label": "Aladji Bamba",
-    "hdp": 0.5,
-    "over": "15.000"
-   },
-   {
-    "label": "Amar Dedic",
-    "hdp": 0.5,
-    "over": "19.500"
-   },
-   {
-    "label": "Antoni Milambo",
-    "hdp": 0.5,
-    "over": "29.000"
-   }
-  ],
-  "Stoiximan | Goalkeeper Saves": [
-   {
-    "label": "Caoimhin Kelleher",
-    "hdp": 1.5,
-    "over": "1.300"
-   },
-   {
-    "label": "Caoimhin Kelleher",
-    "hdp": 2.5,
-    "over": "1.930"
-   },
-   {
-    "label": "Caoimhin Kelleher",
-    "hdp": 3.5,
-    "over": "3.350"
-   }
-  ],
-  "Stoiximan | Player Shots HT": [
-   {
-    "label": "Aladji Bamba",
-    "hdp": 0.5,
-    "over": "2.870"
-   },
-   {
-    "label": "Aladji Bamba",
-    "hdp": 1.5,
-    "over": "11.000"
-   },
-   {
-    "label": "Aladji Bamba",
-    "hdp": 2.5,
-    "over": "22.000"
-   }
-  ],
-  "Stoiximan | Player Fouls": [
-   {
-    "label": "Aladji Bamba",
-    "hdp": 0.5,
-    "over": "1.110"
-   },
-   {
-    "label": "Aladji Bamba",
-    "hdp": 1.5,
-    "over": "1.600"
-   },
-   {
-    "label": "Aladji Bamba",
-    "hdp": 2.5,
-    "over": "2.770"
-   }
-  ],
-  "Stoiximan | Player To Assist": [
-   {
-    "label": "Aladji Bamba",
-    "hdp": 0.5,
-    "over": "5.900"
-   },
-   {
-    "label": "Aladji Bamba",
-    "hdp": 1.5,
-    "over": "22.000"
-   },
-   {
-    "label": "Amar Dedic",
-    "hdp": 0.5,
-    "over": "5.600"
    }
   ],
   "Stoiximan | Player Shots": [
@@ -154,6 +35,23 @@
     "over": "12.000"
    }
   ],
+  "Stoiximan | Goalkeeper Saves": [
+   {
+    "label": "Caoimhin Kelleher",
+    "hdp": 1.5,
+    "over": "1.300"
+   },
+   {
+    "label": "Caoimhin Kelleher",
+    "hdp": 2.5,
+    "over": "1.930"
+   },
+   {
+    "label": "Caoimhin Kelleher",
+    "hdp": 3.5,
+    "over": "3.350"
+   }
+  ],
   "Stoiximan | Player Offsides": [
    {
     "label": "Afner Ca",
@@ -171,55 +69,21 @@
     "over": "21.000"
    }
   ],
-  "Stoiximan | Player Shots on Target HT": [
+  "Stoiximan | Player Fouls": [
    {
     "label": "Aladji Bamba",
     "hdp": 0.5,
-    "over": "6.400"
+    "over": "1.110"
    },
    {
     "label": "Aladji Bamba",
     "hdp": 1.5,
-    "over": "22.000"
-   },
-   {
-    "label": "Amar Dedic",
-    "hdp": 0.5,
-    "over": "6.100"
-   }
-  ],
-  "Stoiximan | Player To Be Fouled": [
-   {
-    "label": "Aladji Bamba",
-    "hdp": 0.5,
-    "over": "1.180"
-   },
-   {
-    "label": "Aladji Bamba",
-    "hdp": 1.5,
-    "over": "1.870"
+    "over": "1.600"
    },
    {
     "label": "Aladji Bamba",
     "hdp": 2.5,
-    "over": "3.700"
-   }
-  ],
-  "Stoiximan | Player Shots on Target": [
-   {
-    "label": "Aladji Bamba",
-    "hdp": 0.5,
-    "over": "4.050"
-   },
-   {
-    "label": "Aladji Bamba",
-    "hdp": 1.5,
-    "over": "16.500"
-   },
-   {
-    "label": "Aladji Bamba",
-    "hdp": 2.5,
-    "over": "24.000"
+    "over": "2.770"
    }
   ],
   "Stoiximan | Player To Score or Assist": [
@@ -239,21 +103,140 @@
     "over": "2.600"
    }
   ],
-  "Superbet | Player To Score or Assist": [
+  "Stoiximan | Player Shots on Target": [
    {
     "label": "Aladji Bamba",
     "hdp": 0.5,
-    "over": "3.55"
+    "over": "4.050"
+   },
+   {
+    "label": "Aladji Bamba",
+    "hdp": 1.5,
+    "over": "16.500"
+   },
+   {
+    "label": "Aladji Bamba",
+    "hdp": 2.5,
+    "over": "24.000"
+   }
+  ],
+  "Stoiximan | Player Shots on Target HT": [
+   {
+    "label": "Aladji Bamba",
+    "hdp": 0.5,
+    "over": "6.400"
+   },
+   {
+    "label": "Aladji Bamba",
+    "hdp": 1.5,
+    "over": "22.000"
    },
    {
     "label": "Amar Dedic",
     "hdp": 0.5,
-    "over": "4.00"
+    "over": "6.100"
+   }
+  ],
+  "Stoiximan | Player To Assist": [
+   {
+    "label": "Aladji Bamba",
+    "hdp": 0.5,
+    "over": "5.900"
    },
    {
-    "label": "Anthony Elanga",
+    "label": "Aladji Bamba",
+    "hdp": 1.5,
+    "over": "22.000"
+   },
+   {
+    "label": "Amar Dedic",
     "hdp": 0.5,
-    "over": "2.80"
+    "over": "5.600"
+   }
+  ],
+  "Stoiximan | Player Shots HT": [
+   {
+    "label": "Aladji Bamba",
+    "hdp": 0.5,
+    "over": "2.870"
+   },
+   {
+    "label": "Aladji Bamba",
+    "hdp": 1.5,
+    "over": "11.000"
+   },
+   {
+    "label": "Aladji Bamba",
+    "hdp": 2.5,
+    "over": "22.000"
+   }
+  ],
+  "Stoiximan | Player To Be Fouled": [
+   {
+    "label": "Aladji Bamba",
+    "hdp": 0.5,
+    "over": "1.180"
+   },
+   {
+    "label": "Aladji Bamba",
+    "hdp": 1.5,
+    "over": "1.870"
+   },
+   {
+    "label": "Aladji Bamba",
+    "hdp": 2.5,
+    "over": "3.700"
+   }
+  ],
+  "Stoiximan | Player to be Booked": [
+   {
+    "label": "Aladji Bamba",
+    "hdp": 0.5,
+    "over": "2.570"
+   },
+   {
+    "label": "Amar Dedic",
+    "hdp": 0.5,
+    "over": "3.400"
+   },
+   {
+    "label": "Antoni Milambo",
+    "hdp": 0.5,
+    "over": "5.000"
+   }
+  ],
+  "Stoiximan | Player Passes": [
+   {
+    "label": "Aladji Bamba",
+    "hdp": 40.5,
+    "over": "1.670"
+   },
+   {
+    "label": "Aladji Bamba",
+    "hdp": 43.5,
+    "over": "1.850"
+   },
+   {
+    "label": "Aladji Bamba",
+    "hdp": 46.5,
+    "over": "2.050"
+   }
+  ],
+  "Stoiximan | Player to be Sent Off": [
+   {
+    "label": "Aladji Bamba",
+    "hdp": 0.5,
+    "over": "18.500"
+   },
+   {
+    "label": "Amar Dedic",
+    "hdp": 0.5,
+    "over": "24.000"
+   },
+   {
+    "label": "Antoni Milambo",
+    "hdp": 0.5,
+    "over": "37.000"
    }
   ],
   "Superbet | Player to be Booked": [
@@ -270,12 +253,29 @@
    {
     "label": "Anthony Elanga",
     "hdp": 0.5,
-    "over": "4.65"
+    "over": "4.70"
+   }
+  ],
+  "Superbet | Player To Score or Assist": [
+   {
+    "label": "Aladji Bamba",
+    "hdp": 0.5,
+    "over": "3.60"
+   },
+   {
+    "label": "Amar Dedic",
+    "hdp": 0.5,
+    "over": "4.10"
+   },
+   {
+    "label": "Anthony Elanga",
+    "hdp": 0.5,
+    "over": "2.80"
    }
   ]
  },
  "diag": {
-  "generated": "2026-12-17T21:10:42Z",
+  "generated": "2026-12-18T12:31:00Z",
   "errors": [],
   "warnings": [],
   "leagues": [
@@ -318,35 +318,35 @@
   ],
   "bookmakers": {
    "Stoiximan": {
-    "events": 20,
-    "events_with_props": 20,
-    "entries": 25135,
+    "events": 21,
+    "events_with_props": 21,
+    "entries": 26255,
     "unparsed": 0,
     "markets": {
-     "Player Passes": 5432,
-     "Player to be Booked": 779,
-     "Player Tackles": 3615,
-     "Player to be Sent Off": 781,
-     "Goalkeeper Saves": 190,
-     "Player Shots HT": 2994,
-     "Player Fouls": 4015,
-     "Player To Assist": 1440,
-     "Player Shots": 3948,
-     "Player Offsides": 1348,
-     "Player Shots on Target HT": 2029,
-     "Player To Be Fouled": 3954,
-     "Player Shots on Target": 2633,
-     "Player To Score or Assist": 600
+     "Player Tackles": 3760,
+     "Player Shots": 4202,
+     "Goalkeeper Saves": 200,
+     "Player Offsides": 1395,
+     "Player Fouls": 4186,
+     "Player To Score or Assist": 622,
+     "Player Shots on Target": 2741,
+     "Player Shots on Target HT": 2112,
+     "Player To Assist": 1492,
+     "Player Shots HT": 3115,
+     "Player To Be Fouled": 4115,
+     "Player to be Booked": 811,
+     "Player Passes": 5656,
+     "Player to be Sent Off": 813
     }
    },
    "Superbet": {
-    "events": 20,
+    "events": 21,
     "events_with_props": 0,
     "entries": 0,
     "unparsed": 0,
     "markets": {
-     "Player To Score or Assist": 655,
-     "Player to be Booked": 540
+     "Player to be Booked": 746,
+     "Player To Score or Assist": 688
     }
    }
   },
@@ -355,6 +355,7 @@
    "Abdulay Juma Bah (FC Augsburg - SC Paderborn 07)",
    "Albert Garcia (CA Osasuna - Villarreal CF)",
    "Alejandro Cichero (Frosinone Calcio - Lazio Rome)",
+   "Alejandro Jimenez (ACF Fiorentina - Bologna FC)",
    "Alejandro Santiago Vargas (Valencia CF - Espanyol Barcelona)",
    "Alexander Freeman (CA Osasuna - Villarreal CF)",
    "Allan Andrade Elias (Manchester City - Hull City)",
@@ -365,6 +366,7 @@
    "Ayoube Amaimouni Echghouyab (Bayer Leverkusen - Eintracht Frankfurt)",
    "Bradley Slade (Leeds United - Fulham FC)",
    "Chibuzo Nwoko (Leeds United - Fulham FC)",
+   "Christ-Owen Kouassi (US Lecce - Inter Milano)",
    "Conor Bradley (Liverpool FC - Tottenham Hotspur)",
    "Cristian Mazzara (AC Milan - Como 1907)",
    "Damola Ajayi (Liverpool FC - Tottenham Hotspur)",
@@ -374,6 +376,7 @@
    "Edoardo Morucci (AS Roma - Juventus Turin)",
    "Fabrizio Caligara (Sassuolo Calcio - Parma Calcio)",
    "Facundo Gonzalez Molino (Sevilla FC - Racing Santander)",
+   "Federico Cassa (ACF Fiorentina - Bologna FC)",
    "Filippo Grosso (Frosinone Calcio - Lazio Rome)",
    "Finn Barkowsky (SV 07 Elversberg - Hamburger SV)",
    "Flavio Russo (Sassuolo Calcio - Parma Calcio)",
@@ -408,6 +411,7 @@
    "Marlon Mustapha (AC Milan - Como 1907)",
    "Matthias Braunoder (AC Milan - Como 1907)",
    "Matty Henderson-Hall (Manchester City - Hull City)",
+   "Milos Jovic (US Lecce - Inter Milano)",
    "Miracle Adewole (Liverpool FC - Tottenham Hotspur)",
    "Mohamed Fares (Frosinone Calcio - Lazio Rome)",
    "Muhammed Colley (Frosinone Calcio - Lazio Rome)",
@@ -418,30 +422,33 @@
    "Pelenda Da Silva (Brentford FC - Newcastle United)",
    "Raul Garcia de Haro (CA Osasuna - Villarreal CF)",
    "Reiss Elliott-Parris (Liverpool FC - Tottenham Hotspur)",
+   "Riccardo Sottil (ACF Fiorentina - Bologna FC)",
    "Romulo Cardoso da Cruz (RB Leipzig - Borussia Dortmund)",
    "Samuele Pisati (AC Milan - Como 1907)",
    "Samuele Ricci (AC Milan - Como 1907)",
    "Trevan Sanusi (Brentford FC - Newcastle United)",
    "Tyrone Samba (Manchester City - Hull City)",
+   "Vernon Addo (US Lecce - Inter Milano)",
+   "Viery Fernandes Santos Lopes (ACF Fiorentina - Bologna FC)",
    "Warren Bondo (AC Milan - Como 1907)",
    "Will Wright (Liverpool FC - Tottenham Hotspur)",
    "Xavier Parker (Manchester City - Hull City)",
    "Yankhoba Ndao (Frosinone Calcio - Lazio Rome)"
   ],
   "espn": {
-   "calls": 107,
-   "cached": 1447,
+   "calls": 108,
+   "cached": 1527,
    "skipped_budget": 0,
    "history_games": 40,
-   "teams": 40,
-   "prev_season_games": 992
+   "teams": 42,
+   "prev_season_games": 1030
   },
   "odds_api": {
    "bookmakers_source": "wybór na koncie odds-api.io",
-   "calls": 10,
-   "remaining": "91",
-   "events": 20
+   "calls": 11,
+   "remaining": "90",
+   "events": 21
   },
-  "picks_added": 3
+  "picks_added": 10
  }
 }
