@@ -1,281 +1,281 @@
 {
- "generated": "2026-12-19T16:55:10Z",
+ "generated": "2026-12-19T20:14:10Z",
  "samples": {
   "Stoiximan | Player To Be Fouled": [
    {
-    "label": "Alexander Isak",
+    "label": "Abdoul Ouattara",
     "hdp": 0.5,
-    "over": "1.620"
+    "over": "1.750"
    },
    {
-    "label": "Alexander Isak",
+    "label": "Abdoul Ouattara",
     "hdp": 1.5,
-    "over": "3.900"
+    "over": "4.650"
    },
    {
-    "label": "Alexander Isak",
+    "label": "Abdoul Ouattara",
     "hdp": 2.5,
-    "over": "10.250"
-   }
-  ],
-  "Stoiximan | Player Fouls": [
-   {
-    "label": "Alexander Isak",
-    "hdp": 0.5,
-    "over": "1.310"
-   },
-   {
-    "label": "Alexander Isak",
-    "hdp": 1.5,
-    "over": "2.420"
-   },
-   {
-    "label": "Alexander Isak",
-    "hdp": 2.5,
-    "over": "5.600"
-   }
-  ],
-  "Stoiximan | Player Tackles": [
-   {
-    "label": "Alexander Isak",
-    "hdp": 0.5,
-    "over": "1.670"
-   },
-   {
-    "label": "Alexander Isak",
-    "hdp": 1.5,
-    "over": "4.100"
-   },
-   {
-    "label": "Alexander Isak",
-    "hdp": 2.5,
-    "over": "10.500"
+    "over": "12.500"
    }
   ],
   "Stoiximan | Player Shots on Target": [
    {
-    "label": "Alexander Isak",
+    "label": "Abdoul Ouattara",
     "hdp": 0.5,
-    "over": "1.370"
+    "over": "3.050"
    },
    {
-    "label": "Alexander Isak",
+    "label": "Abdoul Ouattara",
     "hdp": 1.5,
-    "over": "2.650"
+    "over": "12.000"
    },
    {
-    "label": "Alexander Isak",
+    "label": "Abdoul Ouattara",
     "hdp": 2.5,
-    "over": "6.400"
-   }
-  ],
-  "Stoiximan | Player Offsides": [
-   {
-    "label": "Alexander Isak",
-    "hdp": 0.5,
-    "over": "2.300"
-   },
-   {
-    "label": "Alexander Isak",
-    "hdp": 1.5,
-    "over": "7.800"
-   },
-   {
-    "label": "Alexander Isak",
-    "hdp": 2.5,
-    "over": "18.500"
-   }
-  ],
-  "Stoiximan | Player To Score or Assist": [
-   {
-    "label": "Alexander Isak",
-    "hdp": 0.5,
-    "over": "1.870"
-   },
-   {
-    "label": "Alexis Mac Allister",
-    "hdp": 0.5,
-    "over": "2.950"
-   },
-   {
-    "label": "Andy Robertson",
-    "hdp": 0.5,
-    "over": "4.900"
-   }
-  ],
-  "Stoiximan | Player Shots": [
-   {
-    "label": "Alexander Isak",
-    "hdp": 1.5,
-    "over": "1.190"
-   },
-   {
-    "label": "Alexander Isak",
-    "hdp": 2.5,
-    "over": "1.620"
-   },
-   {
-    "label": "Alexander Isak",
-    "hdp": 3.5,
-    "over": "2.520"
-   }
-  ],
-  "Stoiximan | Player to be Sent Off": [
-   {
-    "label": "Alexander Isak",
-    "hdp": 0.5,
-    "over": "45.000"
-   },
-   {
-    "label": "Alexis Mac Allister",
-    "hdp": 0.5,
-    "over": "25.000"
-   },
-   {
-    "label": "Alisson",
-    "hdp": 0.5,
-    "over": "65.000"
-   }
-  ],
-  "Stoiximan | Player Passes": [
-   {
-    "label": "Alexander Isak",
-    "hdp": 17.5,
-    "over": "1.620"
-   },
-   {
-    "label": "Alexander Isak",
-    "hdp": 19.5,
-    "over": "1.830"
-   },
-   {
-    "label": "Alexander Isak",
-    "hdp": 21.5,
-    "over": "2.100"
-   }
-  ],
-  "Stoiximan | Player To Assist": [
-   {
-    "label": "Alexander Isak",
-    "hdp": 0.5,
-    "over": "4.100"
-   },
-   {
-    "label": "Alexander Isak",
-    "hdp": 1.5,
-    "over": "17.000"
-   },
-   {
-    "label": "Alexander Isak",
-    "hdp": 2.5,
-    "over": "24.000"
+    "over": "22.000"
    }
   ],
   "Stoiximan | Player Shots HT": [
    {
-    "label": "Alexander Isak",
+    "label": "Abdoul Ouattara",
     "hdp": 0.5,
-    "over": "1.260"
+    "over": "2.650"
    },
    {
-    "label": "Alexander Isak",
+    "label": "Abdoul Ouattara",
     "hdp": 1.5,
-    "over": "2.250"
+    "over": "9.750"
    },
    {
-    "label": "Alexander Isak",
+    "label": "Abdoul Ouattara",
     "hdp": 2.5,
-    "over": "4.900"
+    "over": "21.000"
+   }
+  ],
+  "Stoiximan | Player To Score or Assist": [
+   {
+    "label": "Abdoul Ouattara",
+    "hdp": 0.5,
+    "over": "4.700"
+   },
+   {
+    "label": "Abdul Fatawu Issahaku",
+    "hdp": 0.5,
+    "over": "3.750"
+   },
+   {
+    "label": "Charalampos Kostoulas",
+    "hdp": 0.5,
+    "over": "1.780"
+   }
+  ],
+  "Stoiximan | Player Shots": [
+   {
+    "label": "Abdoul Ouattara",
+    "hdp": 0.5,
+    "over": "1.620"
+   },
+   {
+    "label": "Abdoul Ouattara",
+    "hdp": 1.5,
+    "over": "3.900"
+   },
+   {
+    "label": "Abdoul Ouattara",
+    "hdp": 2.5,
+    "over": "10.250"
+   }
+  ],
+  "Stoiximan | Player To Assist": [
+   {
+    "label": "Abdoul Ouattara",
+    "hdp": 0.5,
+    "over": "6.000"
+   },
+   {
+    "label": "Abdoul Ouattara",
+    "hdp": 1.5,
+    "over": "22.000"
+   },
+   {
+    "label": "Abdul Fatawu Issahaku",
+    "hdp": 0.5,
+    "over": "5.600"
+   }
+  ],
+  "Stoiximan | Player Offsides": [
+   {
+    "label": "Abdoul Ouattara",
+    "hdp": 0.5,
+    "over": "2.900"
+   },
+   {
+    "label": "Abdoul Ouattara",
+    "hdp": 1.5,
+    "over": "11.250"
+   },
+   {
+    "label": "Abdoul Ouattara",
+    "hdp": 2.5,
+    "over": "22.000"
+   }
+  ],
+  "Stoiximan | Player Fouls": [
+   {
+    "label": "Abdoul Ouattara",
+    "hdp": 0.5,
+    "over": "1.670"
+   },
+   {
+    "label": "Abdoul Ouattara",
+    "hdp": 1.5,
+    "over": "4.150"
+   },
+   {
+    "label": "Abdoul Ouattara",
+    "hdp": 2.5,
+    "over": "11.000"
    }
   ],
   "Stoiximan | Player to be Booked": [
    {
-    "label": "Alexander Isak",
+    "label": "Abdoul Ouattara",
     "hdp": 0.5,
-    "over": "7.000"
+    "over": "3.750"
    },
    {
-    "label": "Alexis Mac Allister",
+    "label": "Abdul Fatawu Issahaku",
     "hdp": 0.5,
-    "over": "3.450"
+    "over": "3.850"
    },
    {
-    "label": "Alisson",
+    "label": "Azor Matusiwa",
     "hdp": 0.5,
-    "over": "10.750"
+    "over": "3.050"
    }
   ],
   "Stoiximan | Player Shots on Target HT": [
    {
-    "label": "Alexander Isak",
+    "label": "Abdoul Ouattara",
     "hdp": 0.5,
-    "over": "2.150"
+    "over": "5.100"
    },
    {
-    "label": "Alexander Isak",
+    "label": "Abdoul Ouattara",
     "hdp": 1.5,
-    "over": "6.900"
+    "over": "20.000"
    },
    {
-    "label": "Alexander Isak",
+    "label": "Abdoul Ouattara",
     "hdp": 2.5,
-    "over": "17.000"
+    "over": "25.000"
+   }
+  ],
+  "Stoiximan | Player Tackles": [
+   {
+    "label": "Abdoul Ouattara",
+    "hdp": 0.5,
+    "over": "1.150"
+   },
+   {
+    "label": "Abdoul Ouattara",
+    "hdp": 1.5,
+    "over": "1.720"
+   },
+   {
+    "label": "Abdoul Ouattara",
+    "hdp": 2.5,
+    "over": "3.150"
+   }
+  ],
+  "Stoiximan | Player to be Sent Off": [
+   {
+    "label": "Abdoul Ouattara",
+    "hdp": 0.5,
+    "over": "27.000"
+   },
+   {
+    "label": "Abdul Fatawu Issahaku",
+    "hdp": 0.5,
+    "over": "28.000"
+   },
+   {
+    "label": "Azor Matusiwa",
+    "hdp": 0.5,
+    "over": "22.000"
+   }
+  ],
+  "Stoiximan | Player Passes": [
+   {
+    "label": "Abdoul Ouattara",
+    "hdp": 31.5,
+    "over": "1.650"
+   },
+   {
+    "label": "Abdoul Ouattara",
+    "hdp": 34.5,
+    "over": "1.870"
+   },
+   {
+    "label": "Abdoul Ouattara",
+    "hdp": 37.5,
+    "over": "2.120"
    }
   ],
   "Stoiximan | Goalkeeper Saves": [
    {
-    "label": "Alisson",
+    "label": "Bart Verbruggen",
+    "hdp": 0.5,
+    "over": "1.100"
+   },
+   {
+    "label": "Bart Verbruggen",
     "hdp": 1.5,
-    "over": "1.380"
+    "over": "1.570"
    },
    {
-    "label": "Alisson",
+    "label": "Bart Verbruggen",
     "hdp": 2.5,
-    "over": "2.150"
-   },
-   {
-    "label": "Alisson",
-    "hdp": 3.5,
-    "over": "3.900"
+    "over": "2.700"
    }
   ],
   "Superbet | Player To Score or Assist": [
    {
-    "label": "Alexander Isak",
+    "label": "Abdoul Ouattara",
     "hdp": 0.5,
-    "over": "1.74"
+    "over": "6.10"
    },
    {
-    "label": "Alexis Mac Allister",
+    "label": "Abdul Fatawu Issahaku",
     "hdp": 0.5,
     "over": "3.35"
    },
    {
-    "label": "Andy Robertson",
+    "label": "Azor Matusiwa",
     "hdp": 0.5,
-    "over": "4.70"
+    "over": "5.70"
    }
   ],
   "Superbet | Player to be Booked": [
    {
-    "label": "Alexander Isak",
+    "label": "Abdoul Ouattara",
     "hdp": 0.5,
-    "over": "5.10"
+    "over": "4.55"
    },
    {
-    "label": "Alexis Mac Allister",
+    "label": "Abdul Fatawu Issahaku",
     "hdp": 0.5,
-    "over": "3.25"
+    "over": "3.60"
    },
    {
-    "label": "Alisson",
+    "label": "Azor Matusiwa",
     "hdp": 0.5,
-    "over": "8.30"
+    "over": "3.35"
    }
   ]
  },
  "diag": {
-  "generated": "2026-12-19T16:55:10Z",
+  "generated": "2026-12-19T20:14:10Z",
   "errors": [],
   "warnings": [],
   "leagues": [
@@ -283,25 +283,25 @@
     "name": "Premier League",
     "slug": "england-premier-league",
     "found": true,
-    "events_in_api": 139
+    "events_in_api": 135
    },
    {
     "name": "LaLiga",
     "slug": "spain-laliga",
     "found": true,
-    "events_in_api": 117
+    "events_in_api": 115
    },
    {
     "name": "Serie A",
     "slug": "italy-serie-a",
     "found": true,
-    "events_in_api": 127
+    "events_in_api": 126
    },
    {
     "name": "Bundesliga",
     "slug": "germany-bundesliga",
     "found": true,
-    "events_in_api": 112
+    "events_in_api": 111
    },
    {
     "name": "Ligue 1",
@@ -318,73 +318,68 @@
   ],
   "bookmakers": {
    "Stoiximan": {
-    "events": 23,
-    "events_with_props": 23,
-    "entries": 29076,
+    "events": 19,
+    "events_with_props": 19,
+    "entries": 23968,
     "unparsed": 0,
     "markets": {
-     "Player To Be Fouled": 4579,
-     "Player Fouls": 4689,
-     "Player Tackles": 4170,
-     "Player Shots on Target": 3005,
-     "Player Offsides": 1523,
-     "Player To Score or Assist": 681,
-     "Player Shots": 4670,
-     "Player to be Sent Off": 930,
-     "Player Passes": 6230,
-     "Player To Assist": 1576,
-     "Player Shots HT": 3428,
-     "Player to be Booked": 928,
-     "Player Shots on Target HT": 2294,
-     "Goalkeeper Saves": 210
+     "Player To Be Fouled": 3770,
+     "Player Shots on Target": 2478,
+     "Player Shots HT": 2827,
+     "Player To Score or Assist": 555,
+     "Player Shots": 3876,
+     "Player To Assist": 1281,
+     "Player Offsides": 1252,
+     "Player Fouls": 3863,
+     "Player to be Booked": 766,
+     "Player Shots on Target HT": 1886,
+     "Player Tackles": 3425,
+     "Player to be Sent Off": 766,
+     "Player Passes": 5124,
+     "Goalkeeper Saves": 180
     }
    },
    "Superbet": {
-    "events": 23,
+    "events": 19,
     "events_with_props": 0,
     "entries": 0,
     "unparsed": 0,
     "markets": {
-     "Player To Score or Assist": 722,
-     "Player to be Booked": 790
+     "Player To Score or Assist": 652,
+     "Player to be Booked": 655
     }
    }
   },
   "unmatched_events": [],
   "unmatched_players": [
+   "Abdessamad Ezzalzouli (Athletic Bilbao - Real Betis Seville)",
    "Abdul Fatawu Issahaku (Brighton & Hove Albion - Ipswich Town)",
    "Aboubacar Sangare (Deportivo Alaves - Elche CF)",
    "Adam Boayar (Deportivo Alaves - Elche CF)",
    "Adrian Dela (Getafe CF - Levante UD)",
    "Agustin Albarracin Basil (Torino FC - Cagliari Calcio)",
-   "Albert Garcia (CA Osasuna - Villarreal CF)",
    "Alberto Risco Alcantara (Getafe CF - Levante UD)",
    "Aldiyar Nurgali (Getafe CF - Levante UD)",
    "Alejandro Jimenez (ACF Fiorentina - Bologna FC)",
    "Alejandro Moya (Getafe CF - Levante UD)",
    "Alessandro Berretta (Venezia FC - AC Monza)",
-   "Alexander Freeman (CA Osasuna - Villarreal CF)",
-   "Anastasios Douvikas (AC Milan - Como 1907)",
-   "Aurelien Guernier (AC Milan - Como 1907)",
+   "Ben Broggio (Chelsea FC - Aston Villa)",
    "Bendito Mantato (Arsenal FC - Manchester United)",
    "Cajetan Benjamin Lenz (Union Berlin - TSG Hoffenheim)",
+   "Calvin Diakite (Chelsea FC - Aston Villa)",
    "Carlos Alcaraz (Nottingham Forest - Everton FC)",
    "Carlos Benavidez (Deportivo Alaves - Elche CF)",
    "Charlie Dinsdale (Sunderland AFC - Crystal Palace)",
-   "Cristian Mazzara (AC Milan - Como 1907)",
-   "Damola Ajayi (Liverpool FC - Tottenham Hotspur)",
    "Daniel Martinez Moreno (RC Celta de Vigo - Atletico Madrid)",
+   "Denner (Chelsea FC - Aston Villa)",
    "Ebrahima Drammeh Jaiteh (Getafe CF - Levante UD)",
    "Ederson Jose dos Santos Lourenco da Silva (Atalanta BC - SSC Napoli)",
-   "Edoardo Morucci (AS Roma - Juventus Turin)",
    "Federico Cassa (ACF Fiorentina - Bologna FC)",
    "Finn Geragusyan (Sunderland AFC - Crystal Palace)",
    "Florentino Luis (Brighton & Hove Albion - Ipswich Town)",
    "Francisco Cortes Gracia (Getafe CF - Levante UD)",
    "Franz-Ethan Meichtry (Genoa CFC - Udinese Calcio)",
    "Germain Miller (RC Celta de Vigo - Atletico Madrid)",
-   "Gleison Bremer (AS Roma - Juventus Turin)",
-   "Harry Byrne (Liverpool FC - Tottenham Hotspur)",
    "Hugo Gonzalez Sotos (RC Celta de Vigo - Atletico Madrid)",
    "Ionut Radu (RC Celta de Vigo - Atletico Madrid)",
    "Ismael Bekhoucha (Getafe CF - Levante UD)",
@@ -392,36 +387,23 @@
    "Jack Whittaker (Sunderland AFC - Crystal Palace)",
    "Jaden Philogene-Bidace (Brighton & Hove Albion - Ipswich Town)",
    "Jan-Niklas Beste (SC Freiburg - VfB Stuttgart)",
-   "Jayden Oosterwolde (AS Roma - Juventus Turin)",
-   "Joane Kouakou Gadou (RB Leipzig - Borussia Dortmund)",
    "Jonny Castro Otto (Deportivo Alaves - Elche CF)",
-   "Jose Rodrigues (Atalanta BC - SSC Napoli)",
-   "Joshua Abe (Liverpool FC - Tottenham Hotspur)",
    "Juan Fernandez (Rayo Vallecano - Malaga CF)",
    "Juan Martin Rodriguez (Torino FC - Cagliari Calcio)",
    "Juan Riquelme Angulo Caicedo (Sunderland AFC - Crystal Palace)",
    "Karl Etta (Getafe CF - Levante UD)",
    "Kevin Omoruyi (Torino FC - Cagliari Calcio)",
-   "Kike Barja (CA Osasuna - Villarreal CF)",
    "Kike Perez (Venezia FC - AC Monza)",
    "Konare Umaru (Deportivo Alaves - Elche CF)",
    "Lamine Fanne (Venezia FC - AC Monza)",
-   "Lorenzo Bonsignori (AC Milan - Como 1907)",
-   "Marlon Mustapha (AC Milan - Como 1907)",
-   "Matthias Braunoder (AC Milan - Como 1907)",
+   "Luka John Lynch (Chelsea FC - Aston Villa)",
    "Maximilian Rosenfelder (SC Freiburg - VfB Stuttgart)",
    "Mikael Egill Ellertsson (Genoa CFC - Udinese Calcio)",
-   "Miracle Adewole (Liverpool FC - Tottenham Hotspur)",
    "Oscar Gonzalez Campos (Rayo Vallecano - Malaga CF)",
    "Oscar Marcos Santamaria (RC Celta de Vigo - Atletico Madrid)",
    "Rafael Nunez (Deportivo Alaves - Elche CF)",
-   "Raul Garcia de Haro (CA Osasuna - Villarreal CF)",
-   "Reiss Elliott-Parris (Liverpool FC - Tottenham Hotspur)",
    "Riccardo Sottil (ACF Fiorentina - Bologna FC)",
-   "Romulo Cardoso da Cruz (RB Leipzig - Borussia Dortmund)",
    "Saad El Haddad (Venezia FC - AC Monza)",
-   "Samuele Pisati (AC Milan - Como 1907)",
-   "Samuele Ricci (AC Milan - Como 1907)",
    "Sebas Salazar (Getafe CF - Levante UD)",
    "Tai Abed (Getafe CF - Levante UD)",
    "Tete Morente (Deportivo Alaves - Elche CF)",
@@ -431,24 +413,22 @@
    "Victor Garcia Raja (Getafe CF - Levante UD)",
    "Viery Fernandes Santos Lopes (ACF Fiorentina - Bologna FC)",
    "Ville Aleksi Jukanpoika Koski (Deportivo Alaves - Elche CF)",
-   "Warren Bondo (AC Milan - Como 1907)",
-   "Will Wright (Liverpool FC - Tottenham Hotspur)",
    "Youssef Enriquez Lekhedim (Deportivo Alaves - Elche CF)",
    "Ze Pedro Figueiredo (Torino FC - Cagliari Calcio)"
   ],
   "espn": {
-   "calls": 112,
-   "cached": 1690,
+   "calls": 103,
+   "cached": 1370,
    "skipped_budget": 0,
    "history_games": 40,
-   "teams": 46,
-   "prev_season_games": 1114
+   "teams": 38,
+   "prev_season_games": 958
   },
   "odds_api": {
    "bookmakers_source": "wybór na koncie odds-api.io",
-   "calls": 11,
-   "remaining": "90",
-   "events": 23
+   "calls": 10,
+   "remaining": "91",
+   "events": 19
   },
   "picks_added": 10
  }

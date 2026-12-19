@@ -2179,7 +2179,9 @@
     5,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 2.0,
+   "settled": "2026-12-19T20:14:10Z"
   },
   {
    "key": "71945502|259838|saves|3.5|o",
@@ -2237,7 +2239,9 @@
     4,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 2.0,
+   "settled": "2026-12-19T20:14:10Z"
   },
   {
    "key": "72221500|275599|saves|3.5|o",
@@ -2295,7 +2299,9 @@
     6,
     10
    ],
-   "status": "open"
+   "status": "won",
+   "result": 4.0,
+   "settled": "2026-12-19T20:14:10Z"
   },
   {
    "key": "72478802|390389|shots|4.5|o",
@@ -2383,7 +2389,9 @@
     3,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 1.0,
+   "settled": "2026-12-19T20:14:10Z"
   },
   {
    "key": "72513392|290398|shots|2.5|o",
@@ -2411,7 +2419,9 @@
     3,
     4
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 1.0,
+   "settled": "2026-12-19T20:14:10Z"
   },
   {
    "key": "72221508|270821|shots|1.5|o",
@@ -2439,7 +2449,9 @@
     4,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 0.0,
+   "settled": "2026-12-19T20:14:10Z"
   },
   {
    "key": "72478794|229018|shots|2.5|o",
@@ -2553,7 +2565,9 @@
     6,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 1.0,
+   "settled": "2026-12-19T20:14:10Z"
   },
   {
    "key": "72513386|274887|sot|1.5|o",
@@ -2581,7 +2595,9 @@
     5,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 0.0,
+   "settled": "2026-12-19T20:14:10Z"
   },
   {
    "key": "72221508|257206|shots|3.5|o",
@@ -2609,7 +2625,9 @@
     3,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 1.0,
+   "settled": "2026-12-19T20:14:10Z"
   },
   {
    "key": "72478804|165334|saves|3.5|o",
@@ -2637,7 +2655,9 @@
     5,
     10
    ],
-   "status": "open"
+   "status": "won",
+   "result": 6.0,
+   "settled": "2026-12-19T20:14:10Z"
   },
   {
    "key": "72221506|218998|shots|1.5|o",
@@ -2665,7 +2685,9 @@
     4,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 1.0,
+   "settled": "2026-12-19T20:14:10Z"
   },
   {
    "key": "71945498|340678|shots|2.5|o",
@@ -2693,7 +2715,9 @@
     4,
     10
    ],
-   "status": "open"
+   "status": "won",
+   "result": 4.0,
+   "settled": "2026-12-19T20:14:10Z"
   },
   {
    "key": "72221500|274633|sot|0.5|o",
@@ -2779,7 +2803,9 @@
     4,
     6
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 0.0,
+   "settled": "2026-12-19T20:14:10Z"
   },
   {
    "key": "72513392|206114|saves|3.5|o",
@@ -2807,7 +2833,9 @@
     6,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 2.0,
+   "settled": "2026-12-19T20:14:10Z"
   },
   {
    "key": "72221498|314790|fouled|3.5|o",
@@ -2835,7 +2863,9 @@
     4,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 2.0,
+   "settled": "2026-12-19T20:14:10Z"
   },
   {
    "key": "71945502|259838|saves|2.5|o",
@@ -2923,7 +2953,9 @@
     7,
     10
    ],
-   "status": "open"
+   "status": "won",
+   "result": 1.0,
+   "settled": "2026-12-19T20:14:10Z"
   },
   {
    "key": "72478794|229018|sot|0.5|o",
@@ -2979,7 +3011,9 @@
     4,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 0.0,
+   "settled": "2026-12-19T20:14:10Z"
   },
   {
    "key": "72513386|337306|sot|0.5|o",
@@ -3007,7 +3041,9 @@
     9,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 0.0,
+   "settled": "2026-12-19T20:14:10Z"
   },
   {
    "key": "72221502|20975|shots|3.5|o",
@@ -3568,28 +3604,308 @@
     10
    ],
    "status": "open"
+  },
+  {
+   "key": "72221496|157073|sot|0.5|o",
+   "created": "2026-12-19T20:14:10Z",
+   "kickoff": "2026-12-20T16:30:00Z",
+   "league": "Premier League",
+   "match": "Arsenal FC - Manchester United",
+   "match_id": "72221496",
+   "espn_event": "401879204",
+   "espn_league": "eng.1",
+   "player": "Harry Maguire",
+   "pid": "157073",
+   "stat": "sot",
+   "line": 0.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 4.5,
+   "p": 0.2793,
+   "ev": 0.2569,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    4,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "71945488|188412|sot|0.5|o",
+   "created": "2026-12-19T20:14:10Z",
+   "kickoff": "2026-12-20T19:45:00Z",
+   "league": "Serie A",
+   "match": "Atalanta BC - SSC Napoli",
+   "match_id": "71945488",
+   "espn_event": "401874777",
+   "espn_league": "ita.1",
+   "player": "Stanislav Lobotka",
+   "pid": "188412",
+   "stat": "sot",
+   "line": 0.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 4.4,
+   "p": 0.2682,
+   "ev": 0.1801,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    3,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72513396|149297|saves|3.5|o",
+   "created": "2026-12-19T20:14:10Z",
+   "kickoff": "2026-12-20T18:30:00Z",
+   "league": "Bundesliga",
+   "match": "Schalke 04 - Borussia Monchengladbach",
+   "match_id": "72513396",
+   "espn_event": "401884693",
+   "espn_league": "ger.1",
+   "player": "Daniel Batz",
+   "pid": "149297",
+   "stat": "saves",
+   "line": 3.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 1.93,
+   "p": 0.6107,
+   "ev": 0.1787,
+   "cov5": [
+    5,
+    5
+   ],
+   "cov10": [
+    6,
+    6
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221496|271170|sot|0.5|o",
+   "created": "2026-12-19T20:14:10Z",
+   "kickoff": "2026-12-20T16:30:00Z",
+   "league": "Premier League",
+   "match": "Arsenal FC - Manchester United",
+   "match_id": "72221496",
+   "espn_event": "401879204",
+   "espn_league": "eng.1",
+   "player": "Bryan Mbeumo",
+   "pid": "271170",
+   "stat": "sot",
+   "line": 0.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 1.93,
+   "p": 0.6081,
+   "ev": 0.1736,
+   "cov5": [
+    4,
+    5
+   ],
+   "cov10": [
+    9,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "71945488|258158|sot|1.5|o",
+   "created": "2026-12-19T20:14:10Z",
+   "kickoff": "2026-12-20T19:45:00Z",
+   "league": "Serie A",
+   "match": "Atalanta BC - SSC Napoli",
+   "match_id": "71945488",
+   "espn_event": "401874777",
+   "espn_league": "ita.1",
+   "player": "Nikola Krstovic",
+   "pid": "258158",
+   "stat": "sot",
+   "line": 1.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 2.07,
+   "p": 0.5619,
+   "ev": 0.1631,
+   "cov5": [
+    5,
+    5
+   ],
+   "cov10": [
+    8,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "71945490|250707|shots|0.5|o",
+   "created": "2026-12-19T20:14:10Z",
+   "kickoff": "2026-12-20T11:30:00Z",
+   "league": "Serie A",
+   "match": "ACF Fiorentina - Bologna FC",
+   "match_id": "71945490",
+   "espn_event": "401874836",
+   "espn_league": "ita.1",
+   "player": "Nicoló Casale",
+   "pid": "250707",
+   "stat": "shots",
+   "line": 0.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 2.05,
+   "p": 0.5664,
+   "ev": 0.1611,
+   "cov5": [
+    5,
+    5
+   ],
+   "cov10": [
+    7,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72513396|238033|shots|0.5|o",
+   "created": "2026-12-19T20:14:10Z",
+   "kickoff": "2026-12-20T18:30:00Z",
+   "league": "Bundesliga",
+   "match": "Schalke 04 - Borussia Monchengladbach",
+   "match_id": "72513396",
+   "espn_event": "401884693",
+   "espn_league": "ger.1",
+   "player": "Kou Itakura",
+   "pid": "238033",
+   "stat": "shots",
+   "line": 0.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 2.0,
+   "p": 0.5792,
+   "ev": 0.1584,
+   "cov5": [
+    5,
+    5
+   ],
+   "cov10": [
+    5,
+    5
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221502|230963|fouls|1.5|o",
+   "created": "2026-12-19T20:14:10Z",
+   "kickoff": "2026-12-20T14:00:00Z",
+   "league": "Premier League",
+   "match": "Brighton & Hove Albion - Ipswich Town",
+   "match_id": "72221502",
+   "espn_event": "401878739",
+   "espn_league": "eng.1",
+   "player": "Issa Diop",
+   "pid": "230963",
+   "stat": "fouls",
+   "line": 1.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 3.55,
+   "p": 0.3252,
+   "ev": 0.1545,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    4,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72478792|169438|sot|0.5|o",
+   "created": "2026-12-19T20:14:10Z",
+   "kickoff": "2026-12-20T20:00:00Z",
+   "league": "LaLiga",
+   "match": "RC Deportivo de A Coruna - Real Madrid",
+   "match_id": "72478792",
+   "espn_event": "401882763",
+   "espn_league": "esp.1",
+   "player": "Antonio Rüdiger",
+   "pid": "169438",
+   "stat": "sot",
+   "line": 0.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 3.85,
+   "p": 0.2994,
+   "ev": 0.1527,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    4,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72513388|218714|sot|0.5|o",
+   "created": "2026-12-19T20:14:10Z",
+   "kickoff": "2026-12-20T14:30:00Z",
+   "league": "Bundesliga",
+   "match": "SC Freiburg - VfB Stuttgart",
+   "match_id": "72513388",
+   "espn_event": "401884697",
+   "espn_league": "ger.1",
+   "player": "Grischa Prömel",
+   "pid": "218714",
+   "stat": "sot",
+   "line": 0.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 2.42,
+   "p": 0.4714,
+   "ev": 0.1408,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    6,
+    9
+   ],
+   "status": "open"
   }
  ],
  "summary": {
-  "total": 122,
-  "open": 42,
-  "settled": 73,
-  "won": 18,
+  "total": 132,
+  "open": 34,
+  "settled": 91,
+  "won": 22,
   "void": 7,
-  "hit": 0.2466,
-  "profit": -22.1,
-  "roi": -0.3028,
-  "avg_odds": 3.855,
+  "hit": 0.2418,
+  "profit": -28.84,
+  "roi": -0.3169,
+  "avg_odds": 3.848,
   "by_stat": {
    "sot": {
-    "n": 18,
+    "n": 22,
     "won": 3,
-    "profit": -10.21
+    "profit": -14.21
    },
    "shots": {
-    "n": 25,
-    "won": 7,
-    "profit": -2.44
+    "n": 35,
+    "won": 10,
+    "profit": -4.16
    },
    "fouls": {
     "n": 5,
@@ -3597,9 +3913,9 @@
     "profit": -3.55
    },
    "saves": {
-    "n": 18,
-    "won": 7,
-    "profit": 1.1
+    "n": 21,
+    "won": 8,
+    "profit": 1.09
    },
    "offsides": {
     "n": 3,
@@ -3607,12 +3923,12 @@
     "profit": -3.0
    },
    "fouled": {
-    "n": 4,
+    "n": 5,
     "won": 0,
-    "profit": -4.0
+    "profit": -5.0
    }
   }
  },
  "tax": 0.12,
- "updated": "2026-12-19T16:55:10Z"
+ "updated": "2026-12-19T20:14:10Z"
 }
