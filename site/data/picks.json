@@ -1939,7 +1939,9 @@
     8,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 1.0,
+   "settled": "2026-12-19T11:53:09Z"
   },
   {
    "key": "71945496|318604|sot|0.5|o",
@@ -1967,7 +1969,9 @@
     5,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 0.0,
+   "settled": "2026-12-19T11:53:09Z"
   },
   {
    "key": "72513382|222793|fouls|1.5|o",
@@ -1995,7 +1999,9 @@
     7,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 0.0,
+   "settled": "2026-12-19T11:53:09Z"
   },
   {
    "key": "71945492|346840|fouls|1.5|o",
@@ -2083,7 +2089,9 @@
     6,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 1.0,
+   "settled": "2026-12-19T11:53:09Z"
   },
   {
    "key": "72513382|340639|shots|2.5|o",
@@ -2111,7 +2119,9 @@
     5,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 2.0,
+   "settled": "2026-12-19T11:53:09Z"
   },
   {
    "key": "71945496|219713|shots|5.5|o",
@@ -2139,7 +2149,9 @@
     4,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 2.0,
+   "settled": "2026-12-19T11:53:09Z"
   },
   {
    "key": "72513392|206114|saves|4.5|o",
@@ -2980,33 +2992,313 @@
     10
    ],
    "status": "open"
+  },
+  {
+   "key": "72221502|20975|shots|3.5|o",
+   "created": "2026-12-19T11:53:09Z",
+   "kickoff": "2026-12-20T14:00:00Z",
+   "league": "Premier League",
+   "match": "Brighton & Hove Albion - Ipswich Town",
+   "match_id": "72221502",
+   "espn_event": "401878739",
+   "espn_league": "eng.1",
+   "player": "Julio Enciso",
+   "pid": "20975",
+   "stat": "shots",
+   "line": 3.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 5.2,
+   "p": 0.3189,
+   "ev": 0.6583,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    6,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "71945490|250707|sot|0.5|o",
+   "created": "2026-12-19T11:53:09Z",
+   "kickoff": "2026-12-20T11:30:00Z",
+   "league": "Serie A",
+   "match": "ACF Fiorentina - Bologna FC",
+   "match_id": "71945490",
+   "espn_event": "401874836",
+   "espn_league": "ita.1",
+   "player": "Nicoló Casale",
+   "pid": "250707",
+   "stat": "sot",
+   "line": 0.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 5.1,
+   "p": 0.2648,
+   "ev": 0.3505,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    4,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72478800|373542|offsides|1.5|o",
+   "created": "2026-12-19T11:53:09Z",
+   "kickoff": "2026-12-20T13:00:00Z",
+   "league": "LaLiga",
+   "match": "Rayo Vallecano - Malaga CF",
+   "match_id": "72478800",
+   "espn_event": "401882759",
+   "espn_league": "esp.1",
+   "player": "Adrián Niño",
+   "pid": "373542",
+   "stat": "offsides",
+   "line": 1.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 4.3,
+   "p": 0.312,
+   "ev": 0.3416,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    4,
+    9
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72478796|141438|saves|4.5|o",
+   "created": "2026-12-19T11:53:09Z",
+   "kickoff": "2026-12-20T17:30:00Z",
+   "league": "LaLiga",
+   "match": "Getafe CF - Levante UD",
+   "match_id": "72478796",
+   "espn_event": "401882761",
+   "espn_league": "esp.1",
+   "player": "Mathew Ryan",
+   "pid": "141438",
+   "stat": "saves",
+   "line": 4.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 5.5,
+   "p": 0.2419,
+   "ev": 0.3304,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    3,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72478790|138448|offsides|1.5|o",
+   "created": "2026-12-19T11:53:09Z",
+   "kickoff": "2026-12-20T15:15:00Z",
+   "league": "LaLiga",
+   "match": "RC Celta de Vigo - Atletico Madrid",
+   "match_id": "72478790",
+   "espn_event": "401882764",
+   "espn_league": "esp.1",
+   "player": "Pablo Durán",
+   "pid": "138448",
+   "stat": "offsides",
+   "line": 1.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 4.0,
+   "p": 0.3295,
+   "ev": 0.318,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    5,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72513388|266839|shots|1.5|o",
+   "created": "2026-12-19T11:53:09Z",
+   "kickoff": "2026-12-20T14:30:00Z",
+   "league": "Bundesliga",
+   "match": "SC Freiburg - VfB Stuttgart",
+   "match_id": "72513388",
+   "espn_event": "401884697",
+   "espn_league": "ger.1",
+   "player": "Josha Vagnoman",
+   "pid": "266839",
+   "stat": "shots",
+   "line": 1.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 4.15,
+   "p": 0.3037,
+   "ev": 0.2604,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    4,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221512|283586|sot|0.5|o",
+   "created": "2026-12-19T11:53:09Z",
+   "kickoff": "2026-12-20T14:00:00Z",
+   "league": "Premier League",
+   "match": "Nottingham Forest - Everton FC",
+   "match_id": "72221512",
+   "espn_event": "401879198",
+   "espn_league": "eng.1",
+   "player": "Jake O'Brien",
+   "pid": "283586",
+   "stat": "sot",
+   "line": 0.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 3.9,
+   "p": 0.3188,
+   "ev": 0.2433,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    5,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72513388|336595|sot|1.5|o",
+   "created": "2026-12-19T11:53:09Z",
+   "kickoff": "2026-12-20T14:30:00Z",
+   "league": "Bundesliga",
+   "match": "SC Freiburg - VfB Stuttgart",
+   "match_id": "72513388",
+   "espn_event": "401884697",
+   "espn_league": "ger.1",
+   "player": "Bilal El Khannouss",
+   "pid": "336595",
+   "stat": "sot",
+   "line": 1.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 4.75,
+   "p": 0.2597,
+   "ev": 0.2336,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    3,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221502|20975|shots|2.5|o",
+   "created": "2026-12-19T11:53:09Z",
+   "kickoff": "2026-12-20T14:00:00Z",
+   "league": "Premier League",
+   "match": "Brighton & Hove Albion - Ipswich Town",
+   "match_id": "72221502",
+   "espn_event": "401878739",
+   "espn_league": "eng.1",
+   "player": "Julio Enciso",
+   "pid": "20975",
+   "stat": "shots",
+   "line": 2.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 2.67,
+   "p": 0.4503,
+   "ev": 0.2023,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    6,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221496|230945|shots|2.5|o",
+   "created": "2026-12-19T11:53:09Z",
+   "kickoff": "2026-12-20T16:30:00Z",
+   "league": "Premier League",
+   "match": "Arsenal FC - Manchester United",
+   "match_id": "72221496",
+   "espn_event": "401879204",
+   "espn_league": "eng.1",
+   "player": "Marcus Rashford",
+   "pid": "230945",
+   "stat": "shots",
+   "line": 2.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 2.77,
+   "p": 0.4308,
+   "ev": 0.1933,
+   "cov5": [
+    4,
+    5
+   ],
+   "cov10": [
+    4,
+    6
+   ],
+   "status": "open"
   }
  ],
  "summary": {
-  "total": 102,
-  "open": 36,
-  "settled": 59,
+  "total": 112,
+  "open": 40,
+  "settled": 65,
   "won": 17,
   "void": 7,
-  "hit": 0.2881,
-  "profit": -10.74,
-  "roi": -0.182,
-  "avg_odds": 3.902,
+  "hit": 0.2615,
+  "profit": -16.74,
+  "roi": -0.2576,
+  "avg_odds": 3.917,
   "by_stat": {
    "sot": {
-    "n": 15,
+    "n": 16,
     "won": 3,
-    "profit": -7.21
+    "profit": -8.21
    },
    "shots": {
-    "n": 19,
+    "n": 23,
     "won": 7,
-    "profit": 3.56
+    "profit": -0.44
    },
    "fouls": {
-    "n": 4,
+    "n": 5,
     "won": 1,
-    "profit": -2.55
+    "profit": -3.55
    },
    "saves": {
     "n": 14,
@@ -3026,5 +3318,5 @@
   }
  },
  "tax": 0.12,
- "updated": "2026-12-18T21:07:17Z"
+ "updated": "2026-12-19T11:53:09Z"
 }
