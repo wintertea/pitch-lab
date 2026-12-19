@@ -2207,7 +2207,9 @@
     7,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 1.0,
+   "settled": "2026-12-19T16:55:10Z"
   },
   {
    "key": "72513398|310692|shots|4.5|o",
@@ -2263,7 +2265,9 @@
     6,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 1.0,
+   "settled": "2026-12-19T16:55:10Z"
   },
   {
    "key": "72221510|320417|shots|2.5|o",
@@ -2319,7 +2323,9 @@
     3,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 1.0,
+   "settled": "2026-12-19T16:55:10Z"
   },
   {
    "key": "72478802|390389|shots|3.5|o",
@@ -2347,7 +2353,9 @@
     6,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 1.0,
+   "settled": "2026-12-19T16:55:10Z"
   },
   {
    "key": "72221506|243408|shots|2.5|o",
@@ -2515,7 +2523,9 @@
     6,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 1.0,
+   "settled": "2026-12-19T16:55:10Z"
   },
   {
    "key": "71945498|380318|shots|1.5|o",
@@ -2711,7 +2721,9 @@
     3,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 0.0,
+   "settled": "2026-12-19T16:55:10Z"
   },
   {
    "key": "72478794|341367|shots|2.5|o",
@@ -2851,7 +2863,9 @@
     9,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 1.0,
+   "settled": "2026-12-19T16:55:10Z"
   },
   {
    "key": "72478802|323970|saves|4.5|o",
@@ -2879,7 +2893,9 @@
     5,
     10
    ],
-   "status": "open"
+   "status": "won",
+   "result": 7.0,
+   "settled": "2026-12-19T16:55:10Z"
   },
   {
    "key": "72513386|290141|shots|0.5|o",
@@ -3272,28 +3288,308 @@
     6
    ],
    "status": "open"
+  },
+  {
+   "key": "71945488|255850|shots|4.5|o",
+   "created": "2026-12-19T16:55:10Z",
+   "kickoff": "2026-12-20T19:45:00Z",
+   "league": "Serie A",
+   "match": "Atalanta BC - SSC Napoli",
+   "match_id": "71945488",
+   "espn_event": "401874777",
+   "espn_league": "ita.1",
+   "player": "Scott McTominay",
+   "pid": "255850",
+   "stat": "shots",
+   "line": 4.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 4.55,
+   "p": 0.2982,
+   "ev": 0.3568,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    5,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221496|124091|shots|2.5|o",
+   "created": "2026-12-19T16:55:10Z",
+   "kickoff": "2026-12-20T16:30:00Z",
+   "league": "Premier League",
+   "match": "Arsenal FC - Manchester United",
+   "match_id": "72221496",
+   "espn_event": "401879204",
+   "espn_league": "eng.1",
+   "player": "Bruno Fernandes",
+   "pid": "124091",
+   "stat": "shots",
+   "line": 2.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 3.05,
+   "p": 0.4427,
+   "ev": 0.3502,
+   "cov5": [
+    4,
+    5
+   ],
+   "cov10": [
+    7,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221496|314858|fouled|2.5|o",
+   "created": "2026-12-19T16:55:10Z",
+   "kickoff": "2026-12-20T16:30:00Z",
+   "league": "Premier League",
+   "match": "Arsenal FC - Manchester United",
+   "match_id": "72221496",
+   "espn_event": "401879204",
+   "espn_league": "eng.1",
+   "player": "Andrey Santos",
+   "pid": "314858",
+   "stat": "fouled",
+   "line": 2.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 4.8,
+   "p": 0.2791,
+   "ev": 0.3397,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    3,
+    6
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72478790|384643|fouled|1.5|o",
+   "created": "2026-12-19T16:55:10Z",
+   "kickoff": "2026-12-20T15:15:00Z",
+   "league": "LaLiga",
+   "match": "RC Celta de Vigo - Atletico Madrid",
+   "match_id": "72478790",
+   "espn_event": "401882764",
+   "espn_league": "esp.1",
+   "player": "Yoel Lago",
+   "pid": "384643",
+   "stat": "fouled",
+   "line": 1.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 3.3,
+   "p": 0.396,
+   "ev": 0.3068,
+   "cov5": [
+    4,
+    5
+   ],
+   "cov10": [
+    6,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72513396|149297|saves|4.5|o",
+   "created": "2026-12-19T16:55:10Z",
+   "kickoff": "2026-12-20T18:30:00Z",
+   "league": "Bundesliga",
+   "match": "Schalke 04 - Borussia Monchengladbach",
+   "match_id": "72513396",
+   "espn_event": "401884693",
+   "espn_league": "ger.1",
+   "player": "Daniel Batz",
+   "pid": "149297",
+   "stat": "saves",
+   "line": 4.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 3.0,
+   "p": 0.4113,
+   "ev": 0.2339,
+   "cov5": [
+    4,
+    5
+   ],
+   "cov10": [
+    4,
+    6
+   ],
+   "status": "open"
+  },
+  {
+   "key": "71945488|255850|shots|3.5|o",
+   "created": "2026-12-19T16:55:10Z",
+   "kickoff": "2026-12-20T19:45:00Z",
+   "league": "Serie A",
+   "match": "Atalanta BC - SSC Napoli",
+   "match_id": "71945488",
+   "espn_event": "401874777",
+   "espn_league": "ita.1",
+   "player": "Scott McTominay",
+   "pid": "255850",
+   "stat": "shots",
+   "line": 3.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 2.6,
+   "p": 0.4609,
+   "ev": 0.1983,
+   "cov5": [
+    4,
+    5
+   ],
+   "cov10": [
+    6,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221502|246771|fouls|1.5|o",
+   "created": "2026-12-19T16:55:10Z",
+   "kickoff": "2026-12-20T14:00:00Z",
+   "league": "Premier League",
+   "match": "Brighton & Hove Albion - Ipswich Town",
+   "match_id": "72221502",
+   "espn_event": "401878739",
+   "espn_league": "eng.1",
+   "player": "Pascal Struijk",
+   "pid": "246771",
+   "stat": "fouls",
+   "line": 1.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 3.6,
+   "p": 0.3281,
+   "ev": 0.1812,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    3,
+    6
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72478794|306263|shots|1.5|o",
+   "created": "2026-12-19T16:55:10Z",
+   "kickoff": "2026-12-19T20:00:00Z",
+   "league": "LaLiga",
+   "match": "FC Barcelona - Real Sociedad San Sebastian",
+   "match_id": "72478794",
+   "espn_event": "401882762",
+   "espn_league": "esp.1",
+   "player": "Luka Sucic",
+   "pid": "306263",
+   "stat": "shots",
+   "line": 1.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 2.3,
+   "p": 0.5128,
+   "ev": 0.1794,
+   "cov5": [
+    4,
+    5
+   ],
+   "cov10": [
+    7,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221514|234172|saves|3.5|o",
+   "created": "2026-12-19T16:55:10Z",
+   "kickoff": "2026-12-20T14:00:00Z",
+   "league": "Premier League",
+   "match": "Sunderland AFC - Crystal Palace",
+   "match_id": "72221514",
+   "espn_event": "401878738",
+   "espn_league": "eng.1",
+   "player": "Dean Henderson",
+   "pid": "234172",
+   "stat": "saves",
+   "line": 3.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 2.3,
+   "p": 0.5126,
+   "ev": 0.179,
+   "cov5": [
+    4,
+    5
+   ],
+   "cov10": [
+    8,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72513388|266839|sot|0.5|o",
+   "created": "2026-12-19T16:55:10Z",
+   "kickoff": "2026-12-20T14:30:00Z",
+   "league": "Bundesliga",
+   "match": "SC Freiburg - VfB Stuttgart",
+   "match_id": "72513388",
+   "espn_event": "401884697",
+   "espn_league": "ger.1",
+   "player": "Josha Vagnoman",
+   "pid": "266839",
+   "stat": "sot",
+   "line": 0.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 3.1,
+   "p": 0.379,
+   "ev": 0.1749,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    5,
+    10
+   ],
+   "status": "open"
   }
  ],
  "summary": {
-  "total": 112,
-  "open": 40,
-  "settled": 65,
-  "won": 17,
+  "total": 122,
+  "open": 42,
+  "settled": 73,
+  "won": 18,
   "void": 7,
-  "hit": 0.2615,
-  "profit": -16.74,
-  "roi": -0.2576,
-  "avg_odds": 3.917,
+  "hit": 0.2466,
+  "profit": -22.1,
+  "roi": -0.3028,
+  "avg_odds": 3.855,
   "by_stat": {
    "sot": {
-    "n": 16,
+    "n": 18,
     "won": 3,
-    "profit": -8.21
+    "profit": -10.21
    },
    "shots": {
-    "n": 23,
+    "n": 25,
     "won": 7,
-    "profit": -0.44
+    "profit": -2.44
    },
    "fouls": {
     "n": 5,
@@ -3301,9 +3597,9 @@
     "profit": -3.55
    },
    "saves": {
-    "n": 14,
-    "won": 6,
-    "profit": 2.46
+    "n": 18,
+    "won": 7,
+    "profit": 1.1
    },
    "offsides": {
     "n": 3,
@@ -3318,5 +3614,5 @@
   }
  },
  "tax": 0.12,
- "updated": "2026-12-19T11:53:09Z"
+ "updated": "2026-12-19T16:55:10Z"
 }
