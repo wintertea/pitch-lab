@@ -3079,7 +3079,9 @@
     6,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 0.0,
+   "settled": "2026-12-20T17:12:01Z"
   },
   {
    "key": "71945490|250707|sot|0.5|o",
@@ -3107,7 +3109,9 @@
     4,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 0.0,
+   "settled": "2026-12-20T17:12:01Z"
   },
   {
    "key": "72478800|373542|offsides|1.5|o",
@@ -3135,7 +3139,9 @@
     4,
     9
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 0.0,
+   "settled": "2026-12-20T17:12:01Z"
   },
   {
    "key": "72478796|141438|saves|4.5|o",
@@ -3219,7 +3225,8 @@
     4,
     10
    ],
-   "status": "open"
+   "status": "void",
+   "note": "nie zagrał"
   },
   {
    "key": "72221512|283586|sot|0.5|o",
@@ -3247,7 +3254,9 @@
     5,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 0.0,
+   "settled": "2026-12-20T17:12:01Z"
   },
   {
    "key": "72513388|336595|sot|1.5|o",
@@ -3275,7 +3284,9 @@
     3,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 0.0,
+   "settled": "2026-12-20T17:12:01Z"
   },
   {
    "key": "72221502|20975|shots|2.5|o",
@@ -3303,7 +3314,9 @@
     6,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 0.0,
+   "settled": "2026-12-20T17:12:01Z"
   },
   {
    "key": "72221496|230945|shots|2.5|o",
@@ -3527,7 +3540,9 @@
     3,
     6
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 0.0,
+   "settled": "2026-12-20T17:12:01Z"
   },
   {
    "key": "72478794|306263|shots|1.5|o",
@@ -3585,7 +3600,9 @@
     8,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 3.0,
+   "settled": "2026-12-20T17:12:01Z"
   },
   {
    "key": "72513388|266839|sot|0.5|o",
@@ -3613,7 +3630,8 @@
     5,
     10
    ],
-   "status": "open"
+   "status": "void",
+   "note": "nie zagrał"
   },
   {
    "key": "72221496|157073|sot|0.5|o",
@@ -3781,7 +3799,9 @@
     7,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 0.0,
+   "settled": "2026-12-20T17:12:01Z"
   },
   {
    "key": "72513396|238033|shots|0.5|o",
@@ -3837,7 +3857,9 @@
     4,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 0.0,
+   "settled": "2026-12-20T17:12:01Z"
   },
   {
    "key": "72478792|169438|sot|0.5|o",
@@ -3893,7 +3915,9 @@
     6,
     9
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 0.0,
+   "settled": "2026-12-20T17:12:01Z"
   },
   {
    "key": "72221496|124091|shots|3.5|o",
@@ -3977,7 +4001,9 @@
     5,
     6
    ],
-   "status": "open"
+   "status": "won",
+   "result": 2.0,
+   "settled": "2026-12-20T17:12:01Z"
   },
   {
    "key": "72478796|196339|saves|2.5|o",
@@ -4117,7 +4143,9 @@
     5,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 1.0,
+   "settled": "2026-12-20T17:12:01Z"
   },
   {
    "key": "71945494|259975|shots|1.5|o",
@@ -4174,43 +4202,239 @@
     10
    ],
    "status": "open"
+  },
+  {
+   "key": "72478788|143564|sot|1.5|o",
+   "created": "2026-12-20T17:12:01Z",
+   "kickoff": "2026-12-21T20:00:00Z",
+   "league": "LaLiga",
+   "match": "Athletic Bilbao - Real Betis Seville",
+   "match_id": "72478788",
+   "espn_event": "401882765",
+   "espn_league": "esp.1",
+   "player": "Isco",
+   "pid": "143564",
+   "stat": "sot",
+   "line": 1.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 5.2,
+   "p": 0.2929,
+   "ev": 0.5231,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    5,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221504|251100|shots|0.5|o",
+   "created": "2026-12-20T17:12:01Z",
+   "kickoff": "2026-12-21T20:00:00Z",
+   "league": "Premier League",
+   "match": "Chelsea FC - Aston Villa",
+   "match_id": "72221504",
+   "espn_event": "401879202",
+   "espn_league": "eng.1",
+   "player": "Pau Torres",
+   "pid": "251100",
+   "stat": "shots",
+   "line": 0.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 2.52,
+   "p": 0.5012,
+   "ev": 0.263,
+   "cov5": [
+    5,
+    5
+   ],
+   "cov10": [
+    7,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221504|296410|shots|1.5|o",
+   "created": "2026-12-20T17:12:01Z",
+   "kickoff": "2026-12-21T20:00:00Z",
+   "league": "Premier League",
+   "match": "Chelsea FC - Aston Villa",
+   "match_id": "72221504",
+   "espn_event": "401879202",
+   "espn_league": "eng.1",
+   "player": "Levi Colwill",
+   "pid": "296410",
+   "stat": "shots",
+   "line": 1.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 5.2,
+   "p": 0.2385,
+   "ev": 0.2402,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    3,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72478796|141438|saves|3.5|o",
+   "created": "2026-12-20T17:12:01Z",
+   "kickoff": "2026-12-20T17:30:00Z",
+   "league": "LaLiga",
+   "match": "Getafe CF - Levante UD",
+   "match_id": "72478796",
+   "espn_event": "401882761",
+   "espn_league": "esp.1",
+   "player": "Mathew Ryan",
+   "pid": "141438",
+   "stat": "saves",
+   "line": 3.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 2.92,
+   "p": 0.3731,
+   "ev": 0.0895,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    4,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72478786|318084|sot|0.5|o",
+   "created": "2026-12-20T17:12:01Z",
+   "kickoff": "2026-12-20T17:30:00Z",
+   "league": "LaLiga",
+   "match": "Deportivo Alaves - Elche CF",
+   "match_id": "72478786",
+   "espn_event": "401882766",
+   "espn_league": "esp.1",
+   "player": "Nicolás Valentini",
+   "pid": "318084",
+   "stat": "sot",
+   "line": 0.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 3.1,
+   "p": 0.3497,
+   "ev": 0.0841,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    3,
+    8
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72513396|341707|fouls|1.5|o",
+   "created": "2026-12-20T17:12:01Z",
+   "kickoff": "2026-12-20T18:30:00Z",
+   "league": "Bundesliga",
+   "match": "Schalke 04 - Borussia Monchengladbach",
+   "match_id": "72513396",
+   "espn_event": "401884693",
+   "espn_league": "ger.1",
+   "player": "Zento Uno",
+   "pid": "341707",
+   "stat": "fouls",
+   "line": 1.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 2.05,
+   "p": 0.5288,
+   "ev": 0.084,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    6,
+    8
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72513396|188057|offsides|0.5|o",
+   "created": "2026-12-20T17:12:01Z",
+   "kickoff": "2026-12-20T18:30:00Z",
+   "league": "Bundesliga",
+   "match": "Schalke 04 - Borussia Monchengladbach",
+   "match_id": "72513396",
+   "espn_event": "401884693",
+   "espn_league": "ger.1",
+   "player": "Kenan Karaman",
+   "pid": "188057",
+   "stat": "offsides",
+   "line": 0.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 1.85,
+   "p": 0.5845,
+   "ev": 0.0813,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    8,
+    10
+   ],
+   "status": "open"
   }
  ],
  "summary": {
-  "total": 142,
-  "open": 39,
-  "settled": 96,
-  "won": 24,
-  "void": 7,
-  "hit": 0.25,
-  "profit": -27.59,
-  "roi": -0.2874,
-  "avg_odds": 3.812,
+  "total": 149,
+  "open": 31,
+  "settled": 109,
+  "won": 25,
+  "void": 9,
+  "hit": 0.2294,
+  "profit": -38.78,
+  "roi": -0.3558,
+  "avg_odds": 3.767,
   "by_stat": {
    "sot": {
-    "n": 23,
+    "n": 27,
     "won": 3,
-    "profit": -15.21
+    "profit": -19.21
    },
    "shots": {
-    "n": 39,
+    "n": 43,
     "won": 12,
-    "profit": -1.92
+    "profit": -5.92
    },
    "fouls": {
-    "n": 5,
-    "won": 1,
-    "profit": -3.55
+    "n": 8,
+    "won": 2,
+    "profit": -4.74
    },
    "saves": {
-    "n": 21,
+    "n": 22,
     "won": 8,
-    "profit": 1.09
+    "profit": 0.09
    },
    "offsides": {
-    "n": 3,
+    "n": 4,
     "won": 0,
-    "profit": -3.0
+    "profit": -4.0
    },
    "fouled": {
     "n": 5,
@@ -4220,5 +4444,5 @@
   }
  },
  "tax": 0.12,
- "updated": "2026-12-20T11:58:21Z"
+ "updated": "2026-12-20T17:12:01Z"
 }
