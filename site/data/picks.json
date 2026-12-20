@@ -2479,7 +2479,9 @@
     7,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 0.0,
+   "settled": "2026-12-20T11:58:21Z"
   },
   {
    "key": "72478794|306263|shots|2.5|o",
@@ -2507,7 +2509,9 @@
     4,
     10
    ],
-   "status": "open"
+   "status": "won",
+   "result": 6.0,
+   "settled": "2026-12-20T11:58:21Z"
   },
   {
    "key": "72478802|390389|sot|1.5|o",
@@ -2775,7 +2779,9 @@
     6,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 0.0,
+   "settled": "2026-12-20T11:58:21Z"
   },
   {
    "key": "72221498|256015|sot|0.5|o",
@@ -2983,7 +2989,9 @@
     9,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 0.0,
+   "settled": "2026-12-20T11:58:21Z"
   },
   {
    "key": "71945498|380318|sot|0.5|o",
@@ -3547,7 +3555,9 @@
     7,
     10
    ],
-   "status": "open"
+   "status": "won",
+   "result": 6.0,
+   "settled": "2026-12-20T11:58:21Z"
   },
   {
    "key": "72221514|234172|saves|3.5|o",
@@ -3884,28 +3894,308 @@
     9
    ],
    "status": "open"
+  },
+  {
+   "key": "72221496|124091|shots|3.5|o",
+   "created": "2026-12-20T11:58:21Z",
+   "kickoff": "2026-12-20T16:30:00Z",
+   "league": "Premier League",
+   "match": "Arsenal FC - Manchester United",
+   "match_id": "72221496",
+   "espn_event": "401879204",
+   "espn_league": "eng.1",
+   "player": "Bruno Fernandes",
+   "pid": "124091",
+   "stat": "shots",
+   "line": 3.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 4.65,
+   "p": 0.2871,
+   "ev": 0.335,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    4,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221496|271170|shots|2.5|o",
+   "created": "2026-12-20T11:58:21Z",
+   "kickoff": "2026-12-20T16:30:00Z",
+   "league": "Premier League",
+   "match": "Arsenal FC - Manchester United",
+   "match_id": "72221496",
+   "espn_event": "401879204",
+   "espn_league": "eng.1",
+   "player": "Bryan Mbeumo",
+   "pid": "271170",
+   "stat": "shots",
+   "line": 2.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 3.05,
+   "p": 0.3852,
+   "ev": 0.1749,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    5,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221514|410687|fouls|1.5|o",
+   "created": "2026-12-20T11:58:21Z",
+   "kickoff": "2026-12-20T14:00:00Z",
+   "league": "Premier League",
+   "match": "Sunderland AFC - Crystal Palace",
+   "match_id": "72221514",
+   "espn_event": "401878738",
+   "espn_league": "eng.1",
+   "player": "Jules Ahoka",
+   "pid": "410687",
+   "stat": "fouls",
+   "line": 1.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 2.05,
+   "p": 0.5643,
+   "ev": 0.1568,
+   "cov5": [
+    5,
+    5
+   ],
+   "cov10": [
+    5,
+    6
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72478796|196339|saves|2.5|o",
+   "created": "2026-12-20T11:58:21Z",
+   "kickoff": "2026-12-20T17:30:00Z",
+   "league": "LaLiga",
+   "match": "Getafe CF - Levante UD",
+   "match_id": "72478796",
+   "espn_event": "401882761",
+   "espn_league": "esp.1",
+   "player": "David Soria",
+   "pid": "196339",
+   "stat": "saves",
+   "line": 2.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 1.93,
+   "p": 0.5876,
+   "ev": 0.1341,
+   "cov5": [
+    4,
+    5
+   ],
+   "cov10": [
+    8,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72478796|267591|shots|2.5|o",
+   "created": "2026-12-20T11:58:21Z",
+   "kickoff": "2026-12-20T17:30:00Z",
+   "league": "LaLiga",
+   "match": "Getafe CF - Levante UD",
+   "match_id": "72478796",
+   "espn_event": "401882761",
+   "espn_league": "esp.1",
+   "player": "Roger Brugué",
+   "pid": "267591",
+   "stat": "shots",
+   "line": 2.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 3.0,
+   "p": 0.3759,
+   "ev": 0.1277,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    4,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72513394|191209|fouled|1.5|o",
+   "created": "2026-12-20T11:58:21Z",
+   "kickoff": "2026-12-20T16:30:00Z",
+   "league": "Bundesliga",
+   "match": "Union Berlin - TSG Hoffenheim",
+   "match_id": "72513394",
+   "espn_event": "401884694",
+   "espn_league": "ger.1",
+   "player": "Vladimír Coufal",
+   "pid": "191209",
+   "stat": "fouled",
+   "line": 1.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 2.65,
+   "p": 0.425,
+   "ev": 0.1262,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    6,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "71945488|274217|sot|0.5|o",
+   "created": "2026-12-20T11:58:21Z",
+   "kickoff": "2026-12-20T19:45:00Z",
+   "league": "Serie A",
+   "match": "Atalanta BC - SSC Napoli",
+   "match_id": "71945488",
+   "espn_event": "401874777",
+   "espn_league": "ita.1",
+   "player": "Billy Gilmour",
+   "pid": "274217",
+   "stat": "sot",
+   "line": 0.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 3.2,
+   "p": 0.3514,
+   "ev": 0.1245,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    4,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "71945506|384482|shots|3.5|o",
+   "created": "2026-12-20T11:58:21Z",
+   "kickoff": "2026-12-20T14:00:00Z",
+   "league": "Serie A",
+   "match": "Venezia FC - AC Monza",
+   "match_id": "71945506",
+   "espn_event": "401875118",
+   "espn_league": "ita.1",
+   "player": "Gustavo Varela",
+   "pid": "384482",
+   "stat": "shots",
+   "line": 3.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 2.72,
+   "p": 0.4134,
+   "ev": 0.1244,
+   "cov5": [
+    4,
+    5
+   ],
+   "cov10": [
+    5,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "71945494|259975|shots|1.5|o",
+   "created": "2026-12-20T11:58:21Z",
+   "kickoff": "2026-12-20T17:00:00Z",
+   "league": "Serie A",
+   "match": "Genoa CFC - Udinese Calcio",
+   "match_id": "71945494",
+   "espn_event": "401875045",
+   "espn_league": "ita.1",
+   "player": "Johan Vásquez",
+   "pid": "259975",
+   "stat": "shots",
+   "line": 1.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 4.45,
+   "p": 0.2519,
+   "ev": 0.121,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    3,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "71945488|297360|fouled|0.5|o",
+   "created": "2026-12-20T11:58:21Z",
+   "kickoff": "2026-12-20T19:45:00Z",
+   "league": "Serie A",
+   "match": "Atalanta BC - SSC Napoli",
+   "match_id": "71945488",
+   "espn_event": "401874777",
+   "espn_league": "ita.1",
+   "player": "Rafa Marín",
+   "pid": "297360",
+   "stat": "fouled",
+   "line": 0.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 2.1,
+   "p": 0.5313,
+   "ev": 0.1157,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    7,
+    10
+   ],
+   "status": "open"
   }
  ],
  "summary": {
-  "total": 132,
-  "open": 34,
-  "settled": 91,
-  "won": 22,
+  "total": 142,
+  "open": 39,
+  "settled": 96,
+  "won": 24,
   "void": 7,
-  "hit": 0.2418,
-  "profit": -28.84,
-  "roi": -0.3169,
-  "avg_odds": 3.848,
+  "hit": 0.25,
+  "profit": -27.59,
+  "roi": -0.2874,
+  "avg_odds": 3.812,
   "by_stat": {
    "sot": {
-    "n": 22,
+    "n": 23,
     "won": 3,
-    "profit": -14.21
+    "profit": -15.21
    },
    "shots": {
-    "n": 35,
-    "won": 10,
-    "profit": -4.16
+    "n": 39,
+    "won": 12,
+    "profit": -1.92
    },
    "fouls": {
     "n": 5,
@@ -3930,5 +4220,5 @@
   }
  },
  "tax": 0.12,
- "updated": "2026-12-19T20:14:10Z"
+ "updated": "2026-12-20T11:58:21Z"
 }
