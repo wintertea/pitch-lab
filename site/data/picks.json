@@ -3169,7 +3169,9 @@
     3,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 1.0,
+   "settled": "2026-12-20T20:34:09Z"
   },
   {
    "key": "72478790|138448|offsides|1.5|o",
@@ -3197,7 +3199,9 @@
     5,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 1.0,
+   "settled": "2026-12-20T20:34:09Z"
   },
   {
    "key": "72513388|266839|shots|1.5|o",
@@ -3344,7 +3348,9 @@
     4,
     6
    ],
-   "status": "open"
+   "status": "won",
+   "result": 3.0,
+   "settled": "2026-12-20T20:34:09Z"
   },
   {
    "key": "71945488|255850|shots|4.5|o",
@@ -3400,7 +3406,9 @@
     7,
     10
    ],
-   "status": "open"
+   "status": "won",
+   "result": 5.0,
+   "settled": "2026-12-20T20:34:09Z"
   },
   {
    "key": "72221496|314858|fouled|2.5|o",
@@ -3428,7 +3436,9 @@
     3,
     6
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 1.0,
+   "settled": "2026-12-20T20:34:09Z"
   },
   {
    "key": "72478790|384643|fouled|1.5|o",
@@ -3456,7 +3466,9 @@
     6,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 0.0,
+   "settled": "2026-12-20T20:34:09Z"
   },
   {
    "key": "72513396|149297|saves|4.5|o",
@@ -3659,7 +3671,9 @@
     4,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 0.0,
+   "settled": "2026-12-20T20:34:09Z"
   },
   {
    "key": "71945488|188412|sot|0.5|o",
@@ -3743,7 +3757,9 @@
     9,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 0.0,
+   "settled": "2026-12-20T20:34:09Z"
   },
   {
    "key": "71945488|258158|sot|1.5|o",
@@ -3945,7 +3961,9 @@
     4,
     10
    ],
-   "status": "open"
+   "status": "won",
+   "result": 5.0,
+   "settled": "2026-12-20T20:34:09Z"
   },
   {
    "key": "72221496|271170|shots|2.5|o",
@@ -3973,7 +3991,9 @@
     5,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 2.0,
+   "settled": "2026-12-20T20:34:09Z"
   },
   {
    "key": "72221514|410687|fouls|1.5|o",
@@ -4031,7 +4051,9 @@
     8,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 2.0,
+   "settled": "2026-12-20T20:34:09Z"
   },
   {
    "key": "72478796|267591|shots|2.5|o",
@@ -4059,7 +4081,9 @@
     4,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 0.0,
+   "settled": "2026-12-20T20:34:09Z"
   },
   {
    "key": "72513394|191209|fouled|1.5|o",
@@ -4087,7 +4111,9 @@
     6,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 1.0,
+   "settled": "2026-12-20T20:34:09Z"
   },
   {
    "key": "71945488|274217|sot|0.5|o",
@@ -4173,7 +4199,9 @@
     3,
     10
    ],
-   "status": "open"
+   "status": "won",
+   "result": 2.0,
+   "settled": "2026-12-20T20:34:09Z"
   },
   {
    "key": "71945488|297360|fouled|0.5|o",
@@ -4313,7 +4341,9 @@
     4,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 1.0,
+   "settled": "2026-12-20T20:34:09Z"
   },
   {
    "key": "72478786|318084|sot|0.5|o",
@@ -4341,7 +4371,8 @@
     3,
     8
    ],
-   "status": "open"
+   "status": "void",
+   "note": "nie zagrał"
   },
   {
    "key": "72513396|341707|fouls|1.5|o",
@@ -4398,28 +4429,84 @@
     10
    ],
    "status": "open"
+  },
+  {
+   "key": "72221504|386992|shots|2.5|o",
+   "created": "2026-12-20T20:34:09Z",
+   "kickoff": "2026-12-21T20:00:00Z",
+   "league": "Premier League",
+   "match": "Chelsea FC - Aston Villa",
+   "match_id": "72221504",
+   "espn_event": "401879202",
+   "espn_league": "eng.1",
+   "player": "Johan Manzambi",
+   "pid": "386992",
+   "stat": "shots",
+   "line": 2.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 3.05,
+   "p": 0.3919,
+   "ev": 0.1953,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    5,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221504|158626|saves|3.5|o",
+   "created": "2026-12-20T20:34:09Z",
+   "kickoff": "2026-12-21T20:00:00Z",
+   "league": "Premier League",
+   "match": "Chelsea FC - Aston Villa",
+   "match_id": "72221504",
+   "espn_event": "401879202",
+   "espn_league": "eng.1",
+   "player": "Emiliano Martínez",
+   "pid": "158626",
+   "stat": "saves",
+   "line": 3.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 3.05,
+   "p": 0.3919,
+   "ev": 0.1953,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    5,
+    10
+   ],
+   "status": "open"
   }
  ],
  "summary": {
-  "total": 149,
-  "open": 31,
-  "settled": 109,
-  "won": 25,
-  "void": 9,
-  "hit": 0.2294,
-  "profit": -38.78,
-  "roi": -0.3558,
-  "avg_odds": 3.767,
+  "total": 151,
+  "open": 17,
+  "settled": 124,
+  "won": 29,
+  "void": 10,
+  "hit": 0.2339,
+  "profit": -40.66,
+  "roi": -0.3279,
+  "avg_odds": 3.735,
   "by_stat": {
    "sot": {
-    "n": 27,
+    "n": 29,
     "won": 3,
-    "profit": -19.21
+    "profit": -21.21
    },
    "shots": {
-    "n": 43,
-    "won": 12,
-    "profit": -5.92
+    "n": 49,
+    "won": 16,
+    "profit": 1.21
    },
    "fouls": {
     "n": 8,
@@ -4427,22 +4514,22 @@
     "profit": -4.74
    },
    "saves": {
-    "n": 22,
+    "n": 25,
     "won": 8,
-    "profit": 0.09
+    "profit": -2.91
    },
    "offsides": {
-    "n": 4,
-    "won": 0,
-    "profit": -4.0
-   },
-   "fouled": {
     "n": 5,
     "won": 0,
     "profit": -5.0
+   },
+   "fouled": {
+    "n": 8,
+    "won": 0,
+    "profit": -8.0
    }
   }
  },
  "tax": 0.12,
- "updated": "2026-12-20T17:12:01Z"
+ "updated": "2026-12-20T20:34:09Z"
 }

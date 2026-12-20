@@ -1,193 +1,6 @@
 {
- "generated": "2026-12-20T17:12:01Z",
+ "generated": "2026-12-20T20:34:09Z",
  "samples": {
-  "Stoiximan | Player to be Booked": [
-   {
-    "label": "Aaron Wan-Bissaka",
-    "hdp": 0.5,
-    "over": "3.300"
-   },
-   {
-    "label": "Alejandro Garnacho",
-    "hdp": 0.5,
-    "over": "4.900"
-   },
-   {
-    "label": "Alysson",
-    "hdp": 0.5,
-    "over": "3.700"
-   }
-  ],
-  "Stoiximan | Goalkeeper Saves": [
-   {
-    "label": "Emiliano Martinez",
-    "hdp": 1.5,
-    "over": "1.260"
-   },
-   {
-    "label": "Emiliano Martinez",
-    "hdp": 2.5,
-    "over": "1.830"
-   },
-   {
-    "label": "Emiliano Martinez",
-    "hdp": 3.5,
-    "over": "3.050"
-   }
-  ],
-  "Stoiximan | Player Shots on Target": [
-   {
-    "label": "Aaron Wan-Bissaka",
-    "hdp": 0.5,
-    "over": "2.750"
-   },
-   {
-    "label": "Aaron Wan-Bissaka",
-    "hdp": 1.5,
-    "over": "10.500"
-   },
-   {
-    "label": "Aaron Wan-Bissaka",
-    "hdp": 2.5,
-    "over": "21.000"
-   }
-  ],
-  "Stoiximan | Player Passes": [
-   {
-    "label": "Aaron Wan-Bissaka",
-    "hdp": 43.5,
-    "over": "2.300"
-   },
-   {
-    "label": "Aaron Wan-Bissaka",
-    "hdp": 46.5,
-    "over": "2.620"
-   },
-   {
-    "label": "Aaron Wan-Bissaka",
-    "hdp": 49.5,
-    "over": "3.050"
-   }
-  ],
-  "Stoiximan | Player Shots": [
-   {
-    "label": "Aaron Wan-Bissaka",
-    "hdp": 0.5,
-    "over": "1.470"
-   },
-   {
-    "label": "Aaron Wan-Bissaka",
-    "hdp": 1.5,
-    "over": "3.100"
-   },
-   {
-    "label": "Aaron Wan-Bissaka",
-    "hdp": 2.5,
-    "over": "7.900"
-   }
-  ],
-  "Stoiximan | Player Shots HT": [
-   {
-    "label": "Aaron Wan-Bissaka",
-    "hdp": 0.5,
-    "over": "2.350"
-   },
-   {
-    "label": "Aaron Wan-Bissaka",
-    "hdp": 1.5,
-    "over": "8.250"
-   },
-   {
-    "label": "Aaron Wan-Bissaka",
-    "hdp": 2.5,
-    "over": "19.000"
-   }
-  ],
-  "Stoiximan | Player To Assist": [
-   {
-    "label": "Aaron Wan-Bissaka",
-    "hdp": 0.5,
-    "over": "5.700"
-   },
-   {
-    "label": "Aaron Wan-Bissaka",
-    "hdp": 1.5,
-    "over": "21.000"
-   },
-   {
-    "label": "Alejandro Garnacho",
-    "hdp": 0.5,
-    "over": "4.300"
-   }
-  ],
-  "Stoiximan | Player To Score or Assist": [
-   {
-    "label": "Aaron Wan-Bissaka",
-    "hdp": 0.5,
-    "over": "3.750"
-   },
-   {
-    "label": "Alejandro Garnacho",
-    "hdp": 0.5,
-    "over": "2.620"
-   },
-   {
-    "label": "Alysson",
-    "hdp": 0.5,
-    "over": "2.750"
-   }
-  ],
-  "Stoiximan | Player Offsides": [
-   {
-    "label": "Aaron Wan-Bissaka",
-    "hdp": 0.5,
-    "over": "6.000"
-   },
-   {
-    "label": "Aaron Wan-Bissaka",
-    "hdp": 1.5,
-    "over": "22.000"
-   },
-   {
-    "label": "Alejandro Garnacho",
-    "hdp": 0.5,
-    "over": "5.100"
-   }
-  ],
-  "Stoiximan | Player Fouls": [
-   {
-    "label": "Aaron Wan-Bissaka",
-    "hdp": 0.5,
-    "over": "1.570"
-   },
-   {
-    "label": "Aaron Wan-Bissaka",
-    "hdp": 1.5,
-    "over": "3.700"
-   },
-   {
-    "label": "Aaron Wan-Bissaka",
-    "hdp": 2.5,
-    "over": "9.500"
-   }
-  ],
-  "Stoiximan | Player to be Sent Off": [
-   {
-    "label": "Aaron Wan-Bissaka",
-    "hdp": 0.5,
-    "over": "22.000"
-   },
-   {
-    "label": "Alejandro Garnacho",
-    "hdp": 0.5,
-    "over": "32.000"
-   },
-   {
-    "label": "Alysson",
-    "hdp": 0.5,
-    "over": "25.000"
-   }
-  ],
   "Stoiximan | Player Shots on Target HT": [
    {
     "label": "Aaron Wan-Bissaka",
@@ -203,23 +16,6 @@
     "label": "Aaron Wan-Bissaka",
     "hdp": 2.5,
     "over": "25.000"
-   }
-  ],
-  "Stoiximan | Player Tackles": [
-   {
-    "label": "Aaron Wan-Bissaka",
-    "hdp": 0.5,
-    "over": "1.110"
-   },
-   {
-    "label": "Aaron Wan-Bissaka",
-    "hdp": 1.5,
-    "over": "1.600"
-   },
-   {
-    "label": "Aaron Wan-Bissaka",
-    "hdp": 2.5,
-    "over": "2.770"
    }
   ],
   "Stoiximan | Player To Be Fouled": [
@@ -239,21 +35,208 @@
     "over": "14.500"
    }
   ],
-  "Superbet | Player To Score or Assist": [
+  "Stoiximan | Player Shots": [
    {
     "label": "Aaron Wan-Bissaka",
     "hdp": 0.5,
-    "over": "4.40"
+    "over": "1.570"
+   },
+   {
+    "label": "Aaron Wan-Bissaka",
+    "hdp": 1.5,
+    "over": "3.650"
+   },
+   {
+    "label": "Aaron Wan-Bissaka",
+    "hdp": 2.5,
+    "over": "9.500"
+   }
+  ],
+  "Stoiximan | Player Tackles": [
+   {
+    "label": "Aaron Wan-Bissaka",
+    "hdp": 0.5,
+    "over": "1.110"
+   },
+   {
+    "label": "Aaron Wan-Bissaka",
+    "hdp": 1.5,
+    "over": "1.600"
+   },
+   {
+    "label": "Aaron Wan-Bissaka",
+    "hdp": 2.5,
+    "over": "2.770"
+   }
+  ],
+  "Stoiximan | Player Shots on Target": [
+   {
+    "label": "Aaron Wan-Bissaka",
+    "hdp": 0.5,
+    "over": "2.750"
+   },
+   {
+    "label": "Aaron Wan-Bissaka",
+    "hdp": 1.5,
+    "over": "10.500"
+   },
+   {
+    "label": "Aaron Wan-Bissaka",
+    "hdp": 2.5,
+    "over": "21.000"
+   }
+  ],
+  "Stoiximan | Player Offsides": [
+   {
+    "label": "Aaron Wan-Bissaka",
+    "hdp": 0.5,
+    "over": "6.000"
+   },
+   {
+    "label": "Aaron Wan-Bissaka",
+    "hdp": 1.5,
+    "over": "22.000"
    },
    {
     "label": "Alejandro Garnacho",
     "hdp": 0.5,
-    "over": "2.67"
+    "over": "5.100"
+   }
+  ],
+  "Stoiximan | Player To Score or Assist": [
+   {
+    "label": "Aaron Wan-Bissaka",
+    "hdp": 0.5,
+    "over": "3.750"
+   },
+   {
+    "label": "Alejandro Garnacho",
+    "hdp": 0.5,
+    "over": "2.620"
    },
    {
     "label": "Alysson",
     "hdp": 0.5,
-    "over": "2.60"
+    "over": "2.750"
+   }
+  ],
+  "Stoiximan | Player to be Sent Off": [
+   {
+    "label": "Aaron Wan-Bissaka",
+    "hdp": 0.5,
+    "over": "23.000"
+   },
+   {
+    "label": "Alejandro Garnacho",
+    "hdp": 0.5,
+    "over": "32.000"
+   },
+   {
+    "label": "Alysson",
+    "hdp": 0.5,
+    "over": "25.000"
+   }
+  ],
+  "Stoiximan | Player To Assist": [
+   {
+    "label": "Aaron Wan-Bissaka",
+    "hdp": 0.5,
+    "over": "5.700"
+   },
+   {
+    "label": "Aaron Wan-Bissaka",
+    "hdp": 1.5,
+    "over": "21.000"
+   },
+   {
+    "label": "Alejandro Garnacho",
+    "hdp": 0.5,
+    "over": "4.300"
+   }
+  ],
+  "Stoiximan | Player Shots HT": [
+   {
+    "label": "Aaron Wan-Bissaka",
+    "hdp": 0.5,
+    "over": "2.550"
+   },
+   {
+    "label": "Aaron Wan-Bissaka",
+    "hdp": 1.5,
+    "over": "9.250"
+   },
+   {
+    "label": "Aaron Wan-Bissaka",
+    "hdp": 2.5,
+    "over": "20.000"
+   }
+  ],
+  "Stoiximan | Goalkeeper Saves": [
+   {
+    "label": "Emiliano Martinez",
+    "hdp": 1.5,
+    "over": "1.260"
+   },
+   {
+    "label": "Emiliano Martinez",
+    "hdp": 2.5,
+    "over": "1.830"
+   },
+   {
+    "label": "Emiliano Martinez",
+    "hdp": 3.5,
+    "over": "3.050"
+   }
+  ],
+  "Stoiximan | Player Passes": [
+   {
+    "label": "Aaron Wan-Bissaka",
+    "hdp": 41.5,
+    "over": "1.700"
+   },
+   {
+    "label": "Aaron Wan-Bissaka",
+    "hdp": 44.5,
+    "over": "1.870"
+   },
+   {
+    "label": "Aaron Wan-Bissaka",
+    "hdp": 47.5,
+    "over": "2.070"
+   }
+  ],
+  "Stoiximan | Player Fouls": [
+   {
+    "label": "Aaron Wan-Bissaka",
+    "hdp": 0.5,
+    "over": "1.570"
+   },
+   {
+    "label": "Aaron Wan-Bissaka",
+    "hdp": 1.5,
+    "over": "3.700"
+   },
+   {
+    "label": "Aaron Wan-Bissaka",
+    "hdp": 2.5,
+    "over": "9.500"
+   }
+  ],
+  "Stoiximan | Player to be Booked": [
+   {
+    "label": "Aaron Wan-Bissaka",
+    "hdp": 0.5,
+    "over": "3.300"
+   },
+   {
+    "label": "Alejandro Garnacho",
+    "hdp": 0.5,
+    "over": "4.900"
+   },
+   {
+    "label": "Alysson",
+    "hdp": 0.5,
+    "over": "3.700"
    }
   ],
   "Superbet | Player to be Booked": [
@@ -270,12 +253,29 @@
    {
     "label": "Alysson",
     "hdp": 0.5,
-    "over": "3.00"
+    "over": "2.95"
+   }
+  ],
+  "Superbet | Player To Score or Assist": [
+   {
+    "label": "Aaron Wan-Bissaka",
+    "hdp": 0.5,
+    "over": "4.40"
+   },
+   {
+    "label": "Alejandro Garnacho",
+    "hdp": 0.5,
+    "over": "2.67"
+   },
+   {
+    "label": "Alysson",
+    "hdp": 0.5,
+    "over": "2.60"
    }
   ]
  },
  "diag": {
-  "generated": "2026-12-20T17:12:01Z",
+  "generated": "2026-12-20T20:34:09Z",
   "errors": [],
   "warnings": [],
   "leagues": [
@@ -283,25 +283,25 @@
     "name": "Premier League",
     "slug": "england-premier-league",
     "found": true,
-    "events_in_api": 142
+    "events_in_api": 141
    },
    {
     "name": "LaLiga",
     "slug": "spain-laliga",
     "found": true,
-    "events_in_api": 113
+    "events_in_api": 110
    },
    {
     "name": "Serie A",
     "slug": "italy-serie-a",
     "found": true,
-    "events_in_api": 122
+    "events_in_api": 121
    },
    {
     "name": "Bundesliga",
     "slug": "germany-bundesliga",
     "found": true,
-    "events_in_api": 119
+    "events_in_api": 117
    },
    {
     "name": "Ligue 1",
@@ -318,79 +318,60 @@
   ],
   "bookmakers": {
    "Stoiximan": {
-    "events": 7,
-    "events_with_props": 7,
-    "entries": 9099,
+    "events": 2,
+    "events_with_props": 2,
+    "entries": 2558,
     "unparsed": 0,
     "markets": {
-     "Player to be Booked": 287,
-     "Goalkeeper Saves": 65,
-     "Player Shots on Target": 950,
-     "Player Passes": 1939,
-     "Player Shots": 1455,
-     "Player Shots HT": 1073,
-     "Player To Assist": 493,
-     "Player To Score or Assist": 209,
-     "Player Offsides": 483,
-     "Player Fouls": 1471,
-     "Player to be Sent Off": 287,
-     "Player Shots on Target HT": 723,
-     "Player Tackles": 1298,
-     "Player To Be Fouled": 1438
+     "Player Shots on Target HT": 199,
+     "Player To Be Fouled": 401,
+     "Player Shots": 397,
+     "Player Tackles": 365,
+     "Player Shots on Target": 267,
+     "Player Offsides": 151,
+     "Player To Score or Assist": 63,
+     "Player to be Sent Off": 81,
+     "Player To Assist": 150,
+     "Player Shots HT": 292,
+     "Goalkeeper Saves": 20,
+     "Player Passes": 546,
+     "Player Fouls": 411,
+     "Player to be Booked": 81
     }
    },
    "Superbet": {
-    "events": 7,
+    "events": 2,
     "events_with_props": 0,
     "entries": 0,
     "unparsed": 0,
     "markets": {
-     "Player To Score or Assist": 229,
-     "Player to be Booked": 244
+     "Player to be Booked": 84,
+     "Player To Score or Assist": 81
     }
    }
   },
   "unmatched_events": [],
   "unmatched_players": [
    "Abdessamad Ezzalzouli (Athletic Bilbao - Real Betis Seville)",
-   "Aboubacar Sangare (Deportivo Alaves - Elche CF)",
-   "Adam Boayar (Deportivo Alaves - Elche CF)",
-   "Adrian Dela (Getafe CF - Levante UD)",
-   "Alberto Risco Alcantara (Getafe CF - Levante UD)",
-   "Aldiyar Nurgali (Getafe CF - Levante UD)",
-   "Alejandro Moya (Getafe CF - Levante UD)",
-   "Carlos Benavidez (Deportivo Alaves - Elche CF)",
-   "Djene Dakonam (Getafe CF - Levante UD)",
-   "Ederson Jose dos Santos Lourenco da Silva (Atalanta BC - SSC Napoli)",
-   "Francisco Cortes Gracia (Getafe CF - Levante UD)",
-   "Ismael Bekhoucha (Getafe CF - Levante UD)",
-   "Jonny Castro Otto (Deportivo Alaves - Elche CF)",
-   "Jose Rodrigues (Atalanta BC - SSC Napoli)",
-   "Karl Etta (Getafe CF - Levante UD)",
-   "Konare Umaru (Deportivo Alaves - Elche CF)",
-   "Rafael Nunez (Deportivo Alaves - Elche CF)",
-   "Sebas Salazar (Getafe CF - Levante UD)",
-   "Tai Abed (Getafe CF - Levante UD)",
-   "Tete Morente (Deportivo Alaves - Elche CF)",
-   "Tomas Mendes (Deportivo Alaves - Elche CF)",
-   "Victor Garcia Raja (Getafe CF - Levante UD)",
-   "Ville Aleksi Jukanpoika Koski (Deportivo Alaves - Elche CF)",
-   "Youssef Enriquez Lekhedim (Deportivo Alaves - Elche CF)"
+   "Ben Broggio (Chelsea FC - Aston Villa)",
+   "Calvin Diakite (Chelsea FC - Aston Villa)",
+   "Denner (Chelsea FC - Aston Villa)",
+   "Luka John Lynch (Chelsea FC - Aston Villa)"
   ],
   "espn": {
-   "calls": 48,
-   "cached": 509,
+   "calls": 18,
+   "cached": 160,
    "skipped_budget": 0,
    "history_games": 40,
-   "teams": 14,
-   "prev_season_games": 406
+   "teams": 4,
+   "prev_season_games": 148
   },
   "odds_api": {
    "bookmakers_source": "wybór na koncie odds-api.io",
    "calls": 9,
    "remaining": "92",
-   "events": 7
+   "events": 2
   },
-  "picks_added": 7
+  "picks_added": 2
  }
 }
