@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-21T21:00:00Z",
+ "generated": "2026-12-21T23:32:58Z",
  "samples": {},
  "diag": {
-  "generated": "2026-12-21T21:00:00Z",
+  "generated": "2026-12-21T23:32:58Z",
   "errors": [],
   "warnings": [],
   "leagues": [
@@ -10,13 +10,13 @@
     "name": "Premier League",
     "slug": "england-premier-league",
     "found": true,
-    "events_in_api": 141
+    "events_in_api": 140
    },
    {
     "name": "LaLiga",
     "slug": "spain-laliga",
     "found": true,
-    "events_in_api": 119
+    "events_in_api": 118
    },
    {
     "name": "Serie A",

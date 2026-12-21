@@ -4277,7 +4277,9 @@
     5,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 1.0,
+   "settled": "2026-12-21T23:32:58Z"
   },
   {
    "key": "72221504|251100|shots|0.5|o",
@@ -4305,7 +4307,9 @@
     7,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 0.0,
+   "settled": "2026-12-21T23:32:58Z"
   },
   {
    "key": "72221504|296410|shots|1.5|o",
@@ -4333,7 +4337,9 @@
     3,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 1.0,
+   "settled": "2026-12-21T23:32:58Z"
   },
   {
    "key": "72478796|141438|saves|3.5|o",
@@ -4480,7 +4486,9 @@
     5,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 1.0,
+   "settled": "2026-12-21T23:32:58Z"
   },
   {
    "key": "72221504|158626|saves|3.5|o",
@@ -4508,7 +4516,9 @@
     5,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 1.0,
+   "settled": "2026-12-21T23:32:58Z"
   },
   {
    "key": "72221504|270190|fouled|1.5|o",
@@ -4536,7 +4546,8 @@
     5,
     10
    ],
-   "status": "open"
+   "status": "void",
+   "note": "nie zagrał"
   },
   {
    "key": "72478788|145078|shots|0.5|o",
@@ -4564,7 +4575,9 @@
     7,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 0.0,
+   "settled": "2026-12-21T23:32:58Z"
   },
   {
    "key": "72478788|143564|sot|0.5|o",
@@ -4592,29 +4605,31 @@
     7,
     10
    ],
-   "status": "open"
+   "status": "won",
+   "result": 1.0,
+   "settled": "2026-12-21T23:32:58Z"
   }
  ],
  "summary": {
   "total": 154,
-  "open": 8,
-  "settled": 136,
-  "won": 32,
-  "void": 10,
-  "hit": 0.2353,
-  "profit": -44.56,
-  "roi": -0.3276,
-  "avg_odds": 3.652,
+  "open": 0,
+  "settled": 143,
+  "won": 33,
+  "void": 11,
+  "hit": 0.2308,
+  "profit": -49.78,
+  "roi": -0.3481,
+  "avg_odds": 3.636,
   "by_stat": {
    "sot": {
-    "n": 33,
-    "won": 3,
-    "profit": -25.21
+    "n": 35,
+    "won": 4,
+    "profit": -25.43
    },
    "shots": {
-    "n": 52,
+    "n": 56,
     "won": 18,
-    "profit": 4.5
+    "profit": 0.5
    },
    "fouls": {
     "n": 9,
@@ -4622,9 +4637,9 @@
     "profit": -3.94
    },
    "saves": {
-    "n": 27,
+    "n": 28,
     "won": 8,
-    "profit": -4.91
+    "profit": -5.91
    },
    "offsides": {
     "n": 6,
@@ -4639,5 +4654,5 @@
   }
  },
  "tax": 0.12,
- "updated": "2026-12-21T21:00:00Z"
+ "updated": "2026-12-21T23:32:58Z"
 }
