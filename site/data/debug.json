@@ -1,8 +1,281 @@
 {
- "generated": "2026-12-23T21:55:10Z",
- "samples": {},
+ "generated": "2026-12-24T13:41:37Z",
+ "samples": {
+  "Stoiximan | Player To Score or Assist": [
+   {
+    "label": "Aaron Wan-Bissaka",
+    "hdp": 0.5,
+    "over": "3.200"
+   },
+   {
+    "label": "Alejandro Garnacho",
+    "hdp": 0.5,
+    "over": "2.470"
+   },
+   {
+    "label": "Alysson",
+    "hdp": 0.5,
+    "over": "2.720"
+   }
+  ],
+  "Stoiximan | Goalkeeper Saves": [
+   {
+    "label": "James Trafford",
+    "hdp": 1.5,
+    "over": "1.210"
+   },
+   {
+    "label": "James Trafford",
+    "hdp": 2.5,
+    "over": "1.700"
+   },
+   {
+    "label": "James Trafford",
+    "hdp": 3.5,
+    "over": "2.650"
+   }
+  ],
+  "Stoiximan | Player to be Booked": [
+   {
+    "label": "Aaron Wan-Bissaka",
+    "hdp": 0.5,
+    "over": "4.550"
+   },
+   {
+    "label": "Alejandro Garnacho",
+    "hdp": 0.5,
+    "over": "5.600"
+   },
+   {
+    "label": "Alysson",
+    "hdp": 0.5,
+    "over": "5.500"
+   }
+  ],
+  "Stoiximan | Player Passes": [
+   {
+    "label": "Aaron Wan-Bissaka",
+    "hdp": 47.5,
+    "over": "1.670"
+   },
+   {
+    "label": "Aaron Wan-Bissaka",
+    "hdp": 51.5,
+    "over": "1.870"
+   },
+   {
+    "label": "Aaron Wan-Bissaka",
+    "hdp": 55.5,
+    "over": "2.120"
+   }
+  ],
+  "Stoiximan | Player Offsides": [
+   {
+    "label": "Alejandro Garnacho",
+    "hdp": 0.5,
+    "over": "5.400"
+   },
+   {
+    "label": "Alejandro Garnacho",
+    "hdp": 1.5,
+    "over": "21.000"
+   },
+   {
+    "label": "Alfie Cresswell",
+    "hdp": 0.5,
+    "over": "5.300"
+   }
+  ],
+  "Stoiximan | Player Shots on Target HT": [
+   {
+    "label": "Aaron Wan-Bissaka",
+    "hdp": 0.5,
+    "over": "4.300"
+   },
+   {
+    "label": "Aaron Wan-Bissaka",
+    "hdp": 1.5,
+    "over": "17.500"
+   },
+   {
+    "label": "Aaron Wan-Bissaka",
+    "hdp": 2.5,
+    "over": "24.000"
+   }
+  ],
+  "Stoiximan | Player Shots": [
+   {
+    "label": "Aaron Wan-Bissaka",
+    "hdp": 0.5,
+    "over": "1.300"
+   },
+   {
+    "label": "Aaron Wan-Bissaka",
+    "hdp": 1.5,
+    "over": "2.370"
+   },
+   {
+    "label": "Aaron Wan-Bissaka",
+    "hdp": 2.5,
+    "over": "5.400"
+   }
+  ],
+  "Stoiximan | Player to be Sent Off": [
+   {
+    "label": "Aaron Wan-Bissaka",
+    "hdp": 0.5,
+    "over": "32.000"
+   },
+   {
+    "label": "Alejandro Garnacho",
+    "hdp": 0.5,
+    "over": "40.000"
+   },
+   {
+    "label": "Alysson",
+    "hdp": 0.5,
+    "over": "40.000"
+   }
+  ],
+  "Stoiximan | Player Shots HT": [
+   {
+    "label": "Aaron Wan-Bissaka",
+    "hdp": 0.5,
+    "over": "2.020"
+   },
+   {
+    "label": "Aaron Wan-Bissaka",
+    "hdp": 1.5,
+    "over": "6.100"
+   },
+   {
+    "label": "Aaron Wan-Bissaka",
+    "hdp": 2.5,
+    "over": "15.500"
+   }
+  ],
+  "Stoiximan | Player Tackles": [
+   {
+    "label": "Aaron Wan-Bissaka",
+    "hdp": 0.5,
+    "over": "1.120"
+   },
+   {
+    "label": "Aaron Wan-Bissaka",
+    "hdp": 1.5,
+    "over": "1.620"
+   },
+   {
+    "label": "Aaron Wan-Bissaka",
+    "hdp": 2.5,
+    "over": "2.870"
+   }
+  ],
+  "Stoiximan | Player Fouls": [
+   {
+    "label": "Aaron Wan-Bissaka",
+    "hdp": 0.5,
+    "over": "1.530"
+   },
+   {
+    "label": "Aaron Wan-Bissaka",
+    "hdp": 1.5,
+    "over": "3.450"
+   },
+   {
+    "label": "Aaron Wan-Bissaka",
+    "hdp": 2.5,
+    "over": "8.750"
+   }
+  ],
+  "Stoiximan | Player To Assist": [
+   {
+    "label": "Ilia Gruev",
+    "hdp": 0.5,
+    "over": "6.800"
+   },
+   {
+    "label": "Ilia Gruev",
+    "hdp": 1.5,
+    "over": "23.000"
+   },
+   {
+    "label": "Melvin Bard",
+    "hdp": 0.5,
+    "over": "6.900"
+   }
+  ],
+  "Stoiximan | Player Shots on Target": [
+   {
+    "label": "Aaron Wan-Bissaka",
+    "hdp": 0.5,
+    "over": "2.550"
+   },
+   {
+    "label": "Aaron Wan-Bissaka",
+    "hdp": 1.5,
+    "over": "9.250"
+   },
+   {
+    "label": "Aaron Wan-Bissaka",
+    "hdp": 2.5,
+    "over": "20.000"
+   }
+  ],
+  "Stoiximan | Player To Be Fouled": [
+   {
+    "label": "Aaron Wan-Bissaka",
+    "hdp": 0.5,
+    "over": "1.820"
+   },
+   {
+    "label": "Aaron Wan-Bissaka",
+    "hdp": 1.5,
+    "over": "5.000"
+   },
+   {
+    "label": "Aaron Wan-Bissaka",
+    "hdp": 2.5,
+    "over": "13.000"
+   }
+  ],
+  "Superbet | Player to be Booked": [
+   {
+    "label": "Aaron Wan-Bissaka",
+    "hdp": 0.5,
+    "over": "4.00"
+   },
+   {
+    "label": "Alejandro Garnacho",
+    "hdp": 0.5,
+    "over": "4.30"
+   },
+   {
+    "label": "Anton Stach",
+    "hdp": 0.5,
+    "over": "3.20"
+   }
+  ],
+  "Superbet | Player To Score or Assist": [
+   {
+    "label": "Aaron Wan-Bissaka",
+    "hdp": 0.5,
+    "over": "4.20"
+   },
+   {
+    "label": "Alejandro Garnacho",
+    "hdp": 0.5,
+    "over": "2.57"
+   },
+   {
+    "label": "Anton Stach",
+    "hdp": 0.5,
+    "over": "3.30"
+   }
+  ]
+ },
  "diag": {
-  "generated": "2026-12-23T21:55:10Z",
+  "generated": "2026-12-24T13:41:37Z",
   "errors": [],
   "warnings": [],
   "leagues": [
@@ -43,22 +316,59 @@
     "events_in_api": 72
    }
   ],
-  "bookmakers": {},
+  "bookmakers": {
+   "Stoiximan": {
+    "events": 1,
+    "events_with_props": 1,
+    "entries": 1195,
+    "unparsed": 0,
+    "markets": {
+     "Player To Score or Assist": 29,
+     "Goalkeeper Saves": 10,
+     "Player to be Booked": 37,
+     "Player Passes": 259,
+     "Player Offsides": 73,
+     "Player Shots on Target HT": 90,
+     "Player Shots": 188,
+     "Player to be Sent Off": 37,
+     "Player Shots HT": 137,
+     "Player Tackles": 172,
+     "Player Fouls": 187,
+     "Player To Assist": 8,
+     "Player Shots on Target": 122,
+     "Player To Be Fouled": 184
+    }
+   },
+   "Superbet": {
+    "events": 1,
+    "events_with_props": 0,
+    "entries": 0,
+    "unparsed": 0,
+    "markets": {
+     "Player to be Booked": 38,
+     "Player To Score or Assist": 36
+    }
+   }
+  },
   "unmatched_events": [],
-  "unmatched_players": [],
+  "unmatched_players": [
+   "Ben Broggio (Aston Villa - Leeds United)",
+   "Freddie Lane (Aston Villa - Leeds United)",
+   "Luka John Lynch (Aston Villa - Leeds United)"
+  ],
   "espn": {
-   "calls": 0,
-   "cached": 0,
+   "calls": 9,
+   "cached": 80,
    "skipped_budget": 0,
    "history_games": 40,
-   "teams": 0,
-   "prev_season_games": 0
+   "teams": 2,
+   "prev_season_games": 74
   },
   "odds_api": {
    "bookmakers_source": "wybór na koncie odds-api.io",
-   "calls": 8,
-   "remaining": "93",
-   "events": 0
+   "calls": 9,
+   "remaining": "92",
+   "events": 1
   },
   "picks_added": 0
  }
