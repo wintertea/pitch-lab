@@ -5112,11 +5112,95 @@
     10
    ],
    "status": "open"
+  },
+  {
+   "key": "72221532|106139|fouled|1.5|o",
+   "created": "2026-12-25T21:56:32Z",
+   "kickoff": "2026-12-26T20:00:00Z",
+   "league": "Premier League",
+   "match": "Newcastle United - Manchester City",
+   "match_id": "72221532",
+   "espn_event": "401878732",
+   "espn_league": "eng.1",
+   "player": "Lewis Hall",
+   "pid": "106139",
+   "stat": "fouled",
+   "line": 1.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 1.85,
+   "p": 0.5958,
+   "ev": 0.1022,
+   "cov5": [
+    4,
+    5
+   ],
+   "cov10": [
+    8,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221532|265907|fouled|0.5|o",
+   "created": "2026-12-25T21:56:32Z",
+   "kickoff": "2026-12-26T20:00:00Z",
+   "league": "Premier League",
+   "match": "Newcastle United - Manchester City",
+   "match_id": "72221532",
+   "espn_event": "401878732",
+   "espn_league": "eng.1",
+   "player": "Marc Guéhi",
+   "pid": "265907",
+   "stat": "fouled",
+   "line": 0.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 1.6,
+   "p": 0.6849,
+   "ev": 0.0958,
+   "cov5": [
+    5,
+    5
+   ],
+   "cov10": [
+    8,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221526|323110|fouls|0.5|o",
+   "created": "2026-12-25T21:56:32Z",
+   "kickoff": "2026-12-26T17:30:00Z",
+   "league": "Premier League",
+   "match": "Hull City - Liverpool FC",
+   "match_id": "72221526",
+   "espn_event": "401878733",
+   "espn_league": "eng.1",
+   "player": "Milos Kerkez",
+   "pid": "323110",
+   "stat": "fouls",
+   "line": 0.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 1.53,
+   "p": 0.7064,
+   "ev": 0.0808,
+   "cov5": [
+    5,
+    5
+   ],
+   "cov10": [
+    9,
+    10
+   ],
+   "status": "open"
   }
  ],
  "summary": {
-  "total": 172,
-  "open": 18,
+  "total": 175,
+  "open": 21,
   "settled": 143,
   "won": 33,
   "void": 11,
@@ -5158,5 +5242,5 @@
   }
  },
  "tax": 0.12,
- "updated": "2026-12-25T18:39:02Z"
+ "updated": "2026-12-25T21:56:32Z"
 }
