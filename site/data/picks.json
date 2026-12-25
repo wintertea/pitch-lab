@@ -4888,11 +4888,235 @@
     10
    ],
    "status": "open"
+  },
+  {
+   "key": "72221526|328238|fouls|1.5|o",
+   "created": "2026-12-25T18:39:02Z",
+   "kickoff": "2026-12-26T17:30:00Z",
+   "league": "Premier League",
+   "match": "Hull City - Liverpool FC",
+   "match_id": "72221526",
+   "espn_event": "401878733",
+   "espn_league": "eng.1",
+   "player": "Bradley Barcola",
+   "pid": "328238",
+   "stat": "fouls",
+   "line": 1.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 3.8,
+   "p": 0.343,
+   "ev": 0.3034,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    5,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221526|323110|fouls|1.5|o",
+   "created": "2026-12-25T18:39:02Z",
+   "kickoff": "2026-12-26T17:30:00Z",
+   "league": "Premier League",
+   "match": "Hull City - Liverpool FC",
+   "match_id": "72221526",
+   "espn_event": "401878733",
+   "espn_league": "eng.1",
+   "player": "Milos Kerkez",
+   "pid": "323110",
+   "stat": "fouls",
+   "line": 1.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 3.5,
+   "p": 0.3446,
+   "ev": 0.2061,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    5,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221532|325564|fouled|1.5|o",
+   "created": "2026-12-25T18:39:02Z",
+   "kickoff": "2026-12-26T20:00:00Z",
+   "league": "Premier League",
+   "match": "Newcastle United - Manchester City",
+   "match_id": "72221532",
+   "espn_event": "401878732",
+   "espn_league": "eng.1",
+   "player": "Rico Lewis",
+   "pid": "325564",
+   "stat": "fouled",
+   "line": 1.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 2.3,
+   "p": 0.5053,
+   "ev": 0.1622,
+   "cov5": [
+    4,
+    4
+   ],
+   "cov10": [
+    4,
+    4
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221534|243364|shots|2.5|o",
+   "created": "2026-12-25T18:39:02Z",
+   "kickoff": "2026-12-26T15:00:00Z",
+   "league": "Premier League",
+   "match": "Tottenham Hotspur - AFC Bournemouth",
+   "match_id": "72221534",
+   "espn_event": "401878731",
+   "espn_league": "eng.1",
+   "player": "Marcus Tavernier",
+   "pid": "243364",
+   "stat": "shots",
+   "line": 2.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 3.05,
+   "p": 0.3665,
+   "ev": 0.1178,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    4,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221524|132659|sot|0.5|o",
+   "created": "2026-12-25T18:39:02Z",
+   "kickoff": "2026-12-26T15:00:00Z",
+   "league": "Premier League",
+   "match": "Fulham FC - Brighton & Hove Albion",
+   "match_id": "72221524",
+   "espn_event": "401878734",
+   "espn_league": "eng.1",
+   "player": "Pascal Gross",
+   "pid": "132659",
+   "stat": "sot",
+   "line": 0.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 2.27,
+   "p": 0.4894,
+   "ev": 0.1109,
+   "cov5": [
+    4,
+    5
+   ],
+   "cov10": [
+    6,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221522|410687|sot|0.5|o",
+   "created": "2026-12-25T18:39:02Z",
+   "kickoff": "2026-12-26T15:00:00Z",
+   "league": "Premier League",
+   "match": "Everton FC - Sunderland AFC",
+   "match_id": "72221522",
+   "espn_event": "401879197",
+   "espn_league": "eng.1",
+   "player": "Jules Ahoka",
+   "pid": "410687",
+   "stat": "sot",
+   "line": 0.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 3.15,
+   "p": 0.3513,
+   "ev": 0.1066,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    3,
+    7
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221532|243386|shots|3.5|o",
+   "created": "2026-12-25T18:39:02Z",
+   "kickoff": "2026-12-26T20:00:00Z",
+   "league": "Premier League",
+   "match": "Newcastle United - Manchester City",
+   "match_id": "72221532",
+   "espn_event": "401878732",
+   "espn_league": "eng.1",
+   "player": "Harvey Barnes",
+   "pid": "243386",
+   "stat": "shots",
+   "line": 3.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 3.65,
+   "p": 0.3026,
+   "ev": 0.1045,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    4,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221534|282583|shots|0.5|o",
+   "created": "2026-12-25T18:39:02Z",
+   "kickoff": "2026-12-26T15:00:00Z",
+   "league": "Premier League",
+   "match": "Tottenham Hotspur - AFC Bournemouth",
+   "match_id": "72221534",
+   "espn_event": "401878731",
+   "espn_league": "eng.1",
+   "player": "Jan Paul van Hecke",
+   "pid": "282583",
+   "stat": "shots",
+   "line": 0.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 2.02,
+   "p": 0.5409,
+   "ev": 0.0926,
+   "cov5": [
+    4,
+    5
+   ],
+   "cov10": [
+    6,
+    10
+   ],
+   "status": "open"
   }
  ],
  "summary": {
-  "total": 164,
-  "open": 10,
+  "total": 172,
+  "open": 18,
   "settled": 143,
   "won": 33,
   "void": 11,
@@ -4934,5 +5158,5 @@
   }
  },
  "tax": 0.12,
- "updated": "2026-12-25T13:32:42Z"
+ "updated": "2026-12-25T18:39:02Z"
 }
