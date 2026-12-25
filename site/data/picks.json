@@ -4608,11 +4608,291 @@
    "status": "won",
    "result": 1.0,
    "settled": "2026-12-21T23:32:58Z"
+  },
+  {
+   "key": "72221534|346588|shots|1.5|o",
+   "created": "2026-12-25T13:32:42Z",
+   "kickoff": "2026-12-26T15:00:00Z",
+   "league": "Premier League",
+   "match": "Tottenham Hotspur - AFC Bournemouth",
+   "match_id": "72221534",
+   "espn_event": "401878731",
+   "espn_league": "eng.1",
+   "player": "António Silva",
+   "pid": "346588",
+   "stat": "shots",
+   "line": 1.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 4.9,
+   "p": 0.2619,
+   "ev": 0.2833,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    3,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221534|346588|sot|0.5|o",
+   "created": "2026-12-25T13:32:42Z",
+   "kickoff": "2026-12-26T15:00:00Z",
+   "league": "Premier League",
+   "match": "Tottenham Hotspur - AFC Bournemouth",
+   "match_id": "72221534",
+   "espn_event": "401878731",
+   "espn_league": "eng.1",
+   "player": "António Silva",
+   "pid": "346588",
+   "stat": "sot",
+   "line": 0.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 4.3,
+   "p": 0.2787,
+   "ev": 0.1984,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    3,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221528|168746|saves|4.5|o",
+   "created": "2026-12-25T13:32:42Z",
+   "kickoff": "2026-12-26T15:00:00Z",
+   "league": "Premier League",
+   "match": "Ipswich Town - Brentford FC",
+   "match_id": "72221528",
+   "espn_event": "401879196",
+   "espn_league": "eng.1",
+   "player": "Christian Walton",
+   "pid": "168746",
+   "stat": "saves",
+   "line": 4.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 3.8,
+   "p": 0.314,
+   "ev": 0.1932,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    4,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221526|250478|fouls|1.5|o",
+   "created": "2026-12-25T13:32:42Z",
+   "kickoff": "2026-12-26T17:30:00Z",
+   "league": "Premier League",
+   "match": "Hull City - Liverpool FC",
+   "match_id": "72221526",
+   "espn_event": "401878733",
+   "espn_league": "eng.1",
+   "player": "Sorba Thomas",
+   "pid": "250478",
+   "stat": "fouls",
+   "line": 1.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 4.05,
+   "p": 0.2944,
+   "ev": 0.1923,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    3,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221522|410687|fouls|1.5|o",
+   "created": "2026-12-25T13:32:42Z",
+   "kickoff": "2026-12-26T15:00:00Z",
+   "league": "Premier League",
+   "match": "Everton FC - Sunderland AFC",
+   "match_id": "72221522",
+   "espn_event": "401879197",
+   "espn_league": "eng.1",
+   "player": "Jules Ahoka",
+   "pid": "410687",
+   "stat": "fouls",
+   "line": 1.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 1.98,
+   "p": 0.5938,
+   "ev": 0.1757,
+   "cov5": [
+    5,
+    5
+   ],
+   "cov10": [
+    6,
+    7
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221524|313230|fouls|1.5|o",
+   "created": "2026-12-25T13:32:42Z",
+   "kickoff": "2026-12-26T15:00:00Z",
+   "league": "Premier League",
+   "match": "Fulham FC - Brighton & Hove Albion",
+   "match_id": "72221524",
+   "espn_event": "401878734",
+   "espn_league": "eng.1",
+   "player": "David Affengruber",
+   "pid": "313230",
+   "stat": "fouls",
+   "line": 1.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 2.65,
+   "p": 0.4362,
+   "ev": 0.1559,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    6,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221522|283586|sot|0.5|o",
+   "created": "2026-12-25T13:32:42Z",
+   "kickoff": "2026-12-26T15:00:00Z",
+   "league": "Premier League",
+   "match": "Everton FC - Sunderland AFC",
+   "match_id": "72221522",
+   "espn_event": "401879197",
+   "espn_league": "eng.1",
+   "player": "Jake O'Brien",
+   "pid": "283586",
+   "stat": "sot",
+   "line": 0.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 3.35,
+   "p": 0.3433,
+   "ev": 0.1501,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    5,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221524|218998|shots|1.5|o",
+   "created": "2026-12-25T13:32:42Z",
+   "kickoff": "2026-12-26T15:00:00Z",
+   "league": "Premier League",
+   "match": "Fulham FC - Brighton & Hove Albion",
+   "match_id": "72221524",
+   "espn_event": "401878734",
+   "espn_league": "eng.1",
+   "player": "Sander Berge",
+   "pid": "218998",
+   "stat": "shots",
+   "line": 1.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 3.75,
+   "p": 0.3007,
+   "ev": 0.1276,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    4,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221526|249524|fouls|1.5|o",
+   "created": "2026-12-25T13:32:42Z",
+   "kickoff": "2026-12-26T17:30:00Z",
+   "league": "Premier League",
+   "match": "Hull City - Liverpool FC",
+   "match_id": "72221526",
+   "espn_event": "401878733",
+   "espn_league": "eng.1",
+   "player": "Cody Gakpo",
+   "pid": "249524",
+   "stat": "fouls",
+   "line": 1.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 2.9,
+   "p": 0.3819,
+   "ev": 0.1075,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    5,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221528|206173|fouled|0.5|o",
+   "created": "2026-12-25T13:32:42Z",
+   "kickoff": "2026-12-26T15:00:00Z",
+   "league": "Premier League",
+   "match": "Ipswich Town - Brentford FC",
+   "match_id": "72221528",
+   "espn_event": "401879196",
+   "espn_league": "eng.1",
+   "player": "Kristoffer Ajer",
+   "pid": "206173",
+   "stat": "fouled",
+   "line": 0.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 2.92,
+   "p": 0.372,
+   "ev": 0.0862,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    5,
+    10
+   ],
+   "status": "open"
   }
  ],
  "summary": {
-  "total": 154,
-  "open": 0,
+  "total": 164,
+  "open": 10,
   "settled": 143,
   "won": 33,
   "void": 11,
@@ -4654,5 +4934,5 @@
   }
  },
  "tax": 0.12,
- "updated": "2026-12-24T21:57:37Z"
+ "updated": "2026-12-25T13:32:42Z"
 }
