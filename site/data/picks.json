@@ -4635,7 +4635,9 @@
     3,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 0.0,
+   "settled": "2026-12-26T17:37:15Z"
   },
   {
    "key": "72221534|346588|sot|0.5|o",
@@ -4663,7 +4665,9 @@
     3,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 0.0,
+   "settled": "2026-12-26T17:37:15Z"
   },
   {
    "key": "72221528|168746|saves|4.5|o",
@@ -4691,7 +4695,9 @@
     4,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 1.0,
+   "settled": "2026-12-26T17:37:15Z"
   },
   {
    "key": "72221526|250478|fouls|1.5|o",
@@ -4747,7 +4753,9 @@
     6,
     7
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 0.0,
+   "settled": "2026-12-26T17:37:15Z"
   },
   {
    "key": "72221524|313230|fouls|1.5|o",
@@ -4775,7 +4783,9 @@
     6,
     10
    ],
-   "status": "open"
+   "status": "won",
+   "result": 2.0,
+   "settled": "2026-12-26T17:37:15Z"
   },
   {
    "key": "72221522|283586|sot|0.5|o",
@@ -4803,7 +4813,9 @@
     5,
     10
    ],
-   "status": "open"
+   "status": "won",
+   "result": 1.0,
+   "settled": "2026-12-26T17:37:15Z"
   },
   {
    "key": "72221524|218998|shots|1.5|o",
@@ -4831,7 +4843,9 @@
     4,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 1.0,
+   "settled": "2026-12-26T17:37:15Z"
   },
   {
    "key": "72221526|249524|fouls|1.5|o",
@@ -4887,7 +4901,9 @@
     5,
     10
    ],
-   "status": "open"
+   "status": "won",
+   "result": 1.0,
+   "settled": "2026-12-26T17:37:15Z"
   },
   {
    "key": "72221526|328238|fouls|1.5|o",
@@ -4999,7 +5015,9 @@
     4,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 0.0,
+   "settled": "2026-12-26T17:37:15Z"
   },
   {
    "key": "72221524|132659|sot|0.5|o",
@@ -5027,7 +5045,9 @@
     6,
     10
    ],
-   "status": "open"
+   "status": "won",
+   "result": 1.0,
+   "settled": "2026-12-26T17:37:15Z"
   },
   {
    "key": "72221522|410687|sot|0.5|o",
@@ -5055,7 +5075,9 @@
     3,
     7
    ],
-   "status": "open"
+   "status": "won",
+   "result": 1.0,
+   "settled": "2026-12-26T17:37:15Z"
   },
   {
    "key": "72221532|243386|shots|3.5|o",
@@ -5111,7 +5133,9 @@
     6,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 0.0,
+   "settled": "2026-12-26T17:37:15Z"
   },
   {
    "key": "72221532|106139|fouled|1.5|o",
@@ -5308,38 +5332,206 @@
     8
    ],
    "status": "open"
+  },
+  {
+   "key": "72221518|265653|fouled|1.5|o",
+   "created": "2026-12-26T17:37:15Z",
+   "kickoff": "2026-12-27T14:00:00Z",
+   "league": "Premier League",
+   "match": "Coventry City - Chelsea FC",
+   "match_id": "72221518",
+   "espn_event": "401878736",
+   "espn_league": "eng.1",
+   "player": "Morgan Rogers",
+   "pid": "265653",
+   "stat": "fouled",
+   "line": 1.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 2.12,
+   "p": 0.5526,
+   "ev": 0.1715,
+   "cov5": [
+    4,
+    5
+   ],
+   "cov10": [
+    8,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221530|307114|fouls|2.5|o",
+   "created": "2026-12-26T17:37:15Z",
+   "kickoff": "2026-12-27T16:30:00Z",
+   "league": "Premier League",
+   "match": "Manchester United - Nottingham Forest",
+   "match_id": "72221530",
+   "espn_event": "401879195",
+   "espn_league": "eng.1",
+   "player": "Liam Delap",
+   "pid": "307114",
+   "stat": "fouls",
+   "line": 2.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 2.5,
+   "p": 0.46,
+   "ev": 0.15,
+   "cov5": [
+    4,
+    5
+   ],
+   "cov10": [
+    6,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221518|281139|fouled|0.5|o",
+   "created": "2026-12-26T17:37:15Z",
+   "kickoff": "2026-12-27T14:00:00Z",
+   "league": "Premier League",
+   "match": "Coventry City - Chelsea FC",
+   "match_id": "72221518",
+   "espn_event": "401878736",
+   "espn_league": "eng.1",
+   "player": "Milan van Ewijk",
+   "pid": "281139",
+   "stat": "fouled",
+   "line": 0.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 2.18,
+   "p": 0.5266,
+   "ev": 0.148,
+   "cov5": [
+    4,
+    5
+   ],
+   "cov10": [
+    7,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221530|124091|shots|4.5|o",
+   "created": "2026-12-26T17:37:15Z",
+   "kickoff": "2026-12-27T16:30:00Z",
+   "league": "Premier League",
+   "match": "Manchester United - Nottingham Forest",
+   "match_id": "72221530",
+   "espn_event": "401879195",
+   "espn_league": "eng.1",
+   "player": "Bruno Fernandes",
+   "pid": "124091",
+   "stat": "shots",
+   "line": 4.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 3.45,
+   "p": 0.3198,
+   "ev": 0.1033,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    4,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221520|219362|fouled|1.5|o",
+   "created": "2026-12-26T17:37:15Z",
+   "kickoff": "2026-12-27T19:00:00Z",
+   "league": "Premier League",
+   "match": "Crystal Palace - Arsenal FC",
+   "match_id": "72221520",
+   "espn_event": "401878735",
+   "espn_league": "eng.1",
+   "player": "Daichi Kamada",
+   "pid": "219362",
+   "stat": "fouled",
+   "line": 1.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 2.27,
+   "p": 0.4802,
+   "ev": 0.0901,
+   "cov5": [
+    4,
+    5
+   ],
+   "cov10": [
+    6,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221520|297370|sot|0.5|o",
+   "created": "2026-12-26T17:37:15Z",
+   "kickoff": "2026-12-27T19:00:00Z",
+   "league": "Premier League",
+   "match": "Crystal Palace - Arsenal FC",
+   "match_id": "72221520",
+   "espn_event": "401878735",
+   "espn_league": "eng.1",
+   "player": "Yéremy Pino",
+   "pid": "297370",
+   "stat": "sot",
+   "line": 0.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 2.35,
+   "p": 0.4632,
+   "ev": 0.0885,
+   "cov5": [
+    4,
+    5
+   ],
+   "cov10": [
+    6,
+    10
+   ],
+   "status": "open"
   }
  ],
  "summary": {
-  "total": 179,
-  "open": 25,
-  "settled": 143,
-  "won": 33,
+  "total": 185,
+  "open": 19,
+  "settled": 155,
+  "won": 38,
   "void": 11,
-  "hit": 0.2308,
-  "profit": -49.78,
-  "roi": -0.3481,
-  "avg_odds": 3.636,
+  "hit": 0.2452,
+  "profit": -49.16,
+  "roi": -0.3172,
+  "avg_odds": 3.6,
   "by_stat": {
    "sot": {
-    "n": 35,
-    "won": 4,
-    "profit": -25.43
+    "n": 39,
+    "won": 7,
+    "profit": -21.72
    },
    "shots": {
-    "n": 56,
+    "n": 60,
     "won": 18,
-    "profit": 0.5
+    "profit": -3.5
    },
    "fouls": {
-    "n": 9,
-    "won": 3,
-    "profit": -3.94
+    "n": 11,
+    "won": 4,
+    "profit": -3.61
    },
    "saves": {
-    "n": 28,
+    "n": 29,
     "won": 8,
-    "profit": -5.91
+    "profit": -6.91
    },
    "offsides": {
     "n": 6,
@@ -5347,12 +5539,12 @@
     "profit": -6.0
    },
    "fouled": {
-    "n": 9,
-    "won": 0,
-    "profit": -9.0
+    "n": 10,
+    "won": 1,
+    "profit": -7.43
    }
   }
  },
  "tax": 0.12,
- "updated": "2026-12-26T12:50:35Z"
+ "updated": "2026-12-26T17:37:15Z"
 }

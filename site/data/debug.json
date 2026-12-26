@@ -1,281 +1,281 @@
 {
- "generated": "2026-12-26T12:50:35Z",
+ "generated": "2026-12-26T17:37:15Z",
  "samples": {
-  "Stoiximan | Player Shots on Target HT": [
+  "Stoiximan | Player To Assist": [
    {
-    "label": "Ainsley Maitland-Niles",
+    "label": "Aladji Bamba",
     "hdp": 0.5,
     "over": "5.700"
    },
    {
-    "label": "Ainsley Maitland-Niles",
+    "label": "Aladji Bamba",
     "hdp": 1.5,
     "over": "21.000"
    },
    {
-    "label": "Brennan Johnson",
+    "label": "Allan Andrade Elias",
     "hdp": 0.5,
-    "over": "3.650"
-   }
-  ],
-  "Stoiximan | Player Offsides": [
-   {
-    "label": "Braiden Graham",
-    "hdp": 0.5,
-    "over": "3.300"
-   },
-   {
-    "label": "Braiden Graham",
-    "hdp": 1.5,
-    "over": "13.500"
-   },
-   {
-    "label": "Braiden Graham",
-    "hdp": 2.5,
-    "over": "23.000"
+    "over": "4.500"
    }
   ],
   "Stoiximan | Player to be Sent Off": [
    {
-    "label": "Ainsley Maitland-Niles",
+    "label": "Abdukodir Khusanov",
+    "hdp": 0.5,
+    "over": "30.000"
+   },
+   {
+    "label": "Aladji Bamba",
+    "hdp": 0.5,
+    "over": "16.500"
+   },
+   {
+    "label": "Allan Andrade Elias",
     "hdp": 0.5,
     "over": "29.000"
-   },
-   {
-    "label": "Brennan Johnson",
-    "hdp": 0.5,
-    "over": "29.000"
-   },
-   {
-    "label": "Carlos Jonas Alcaraz",
-    "hdp": 0.5,
-    "over": "23.000"
-   }
-  ],
-  "Stoiximan | Player To Score or Assist": [
-   {
-    "label": "Ainsley Maitland-Niles",
-    "hdp": 0.5,
-    "over": "4.100"
-   },
-   {
-    "label": "Brennan Johnson",
-    "hdp": 0.5,
-    "over": "2.600"
-   },
-   {
-    "label": "Carlos Jonas Alcaraz",
-    "hdp": 0.5,
-    "over": "2.500"
-   }
-  ],
-  "Stoiximan | Player Fouls": [
-   {
-    "label": "Ainsley Maitland-Niles",
-    "hdp": 0.5,
-    "over": "1.400"
-   },
-   {
-    "label": "Ainsley Maitland-Niles",
-    "hdp": 1.5,
-    "over": "2.770"
-   },
-   {
-    "label": "Ainsley Maitland-Niles",
-    "hdp": 2.5,
-    "over": "6.800"
-   }
-  ],
-  "Stoiximan | Player Shots": [
-   {
-    "label": "Ainsley Maitland-Niles",
-    "hdp": 0.5,
-    "over": "1.620"
-   },
-   {
-    "label": "Ainsley Maitland-Niles",
-    "hdp": 1.5,
-    "over": "3.900"
-   },
-   {
-    "label": "Ainsley Maitland-Niles",
-    "hdp": 2.5,
-    "over": "10.250"
-   }
-  ],
-  "Stoiximan | Player Passes": [
-   {
-    "label": "Ainsley Maitland-Niles",
-    "hdp": 34.5,
-    "over": "1.670"
-   },
-   {
-    "label": "Ainsley Maitland-Niles",
-    "hdp": 37.5,
-    "over": "1.880"
-   },
-   {
-    "label": "Ainsley Maitland-Niles",
-    "hdp": 40.5,
-    "over": "2.120"
-   }
-  ],
-  "Stoiximan | Player to be Booked": [
-   {
-    "label": "Ainsley Maitland-Niles",
-    "hdp": 0.5,
-    "over": "3.850"
-   },
-   {
-    "label": "Brennan Johnson",
-    "hdp": 0.5,
-    "over": "3.900"
-   },
-   {
-    "label": "Carlos Jonas Alcaraz",
-    "hdp": 0.5,
-    "over": "3.050"
-   }
-  ],
-  "Stoiximan | Player To Assist": [
-   {
-    "label": "Ainsley Maitland-Niles",
-    "hdp": 0.5,
-    "over": "5.300"
-   },
-   {
-    "label": "Ainsley Maitland-Niles",
-    "hdp": 1.5,
-    "over": "20.000"
-   },
-   {
-    "label": "Brennan Johnson",
-    "hdp": 0.5,
-    "over": "4.450"
    }
   ],
   "Stoiximan | Player Tackles": [
    {
-    "label": "Ainsley Maitland-Niles",
+    "label": "Abdukodir Khusanov",
     "hdp": 0.5,
-    "over": "1.100"
+    "over": "1.090"
    },
    {
-    "label": "Ainsley Maitland-Niles",
+    "label": "Abdukodir Khusanov",
     "hdp": 1.5,
-    "over": "1.570"
+    "over": "1.530"
    },
    {
-    "label": "Ainsley Maitland-Niles",
+    "label": "Abdukodir Khusanov",
     "hdp": 2.5,
-    "over": "2.650"
+    "over": "2.550"
    }
   ],
-  "Stoiximan | Player Shots on Target": [
+  "Stoiximan | Player Passes": [
    {
-    "label": "Ainsley Maitland-Niles",
-    "hdp": 0.5,
-    "over": "3.450"
+    "label": "Abdukodir Khusanov",
+    "hdp": 68.5,
+    "over": "1.670"
    },
    {
-    "label": "Ainsley Maitland-Niles",
-    "hdp": 1.5,
-    "over": "14.000"
+    "label": "Abdukodir Khusanov",
+    "hdp": 73.5,
+    "over": "1.870"
    },
    {
-    "label": "Ainsley Maitland-Niles",
-    "hdp": 2.5,
-    "over": "23.000"
+    "label": "Abdukodir Khusanov",
+    "hdp": 78.5,
+    "over": "2.100"
    }
   ],
-  "Stoiximan | Player To Be Fouled": [
+  "Stoiximan | Player Shots on Target HT": [
    {
-    "label": "Ainsley Maitland-Niles",
+    "label": "Abdukodir Khusanov",
     "hdp": 0.5,
-    "over": "2.000"
+    "over": "9.250"
    },
    {
-    "label": "Ainsley Maitland-Niles",
+    "label": "Abdukodir Khusanov",
     "hdp": 1.5,
-    "over": "5.900"
+    "over": "24.000"
    },
    {
-    "label": "Ainsley Maitland-Niles",
-    "hdp": 2.5,
-    "over": "15.500"
+    "label": "Aladji Bamba",
+    "hdp": 0.5,
+    "over": "6.500"
    }
   ],
   "Stoiximan | Player Shots HT": [
    {
-    "label": "Ainsley Maitland-Niles",
+    "label": "Abdukodir Khusanov",
     "hdp": 0.5,
-    "over": "2.650"
+    "over": "4.300"
    },
    {
-    "label": "Ainsley Maitland-Niles",
+    "label": "Abdukodir Khusanov",
     "hdp": 1.5,
-    "over": "9.750"
+    "over": "17.500"
    },
    {
-    "label": "Ainsley Maitland-Niles",
+    "label": "Abdukodir Khusanov",
     "hdp": 2.5,
-    "over": "21.000"
+    "over": "24.000"
+   }
+  ],
+  "Stoiximan | Player Shots": [
+   {
+    "label": "Abdukodir Khusanov",
+    "hdp": 0.5,
+    "over": "2.570"
+   },
+   {
+    "label": "Abdukodir Khusanov",
+    "hdp": 1.5,
+    "over": "9.250"
+   },
+   {
+    "label": "Abdukodir Khusanov",
+    "hdp": 2.5,
+    "over": "20.000"
+   }
+  ],
+  "Stoiximan | Player Fouls": [
+   {
+    "label": "Abdukodir Khusanov",
+    "hdp": 0.5,
+    "over": "1.600"
+   },
+   {
+    "label": "Abdukodir Khusanov",
+    "hdp": 1.5,
+    "over": "3.750"
+   },
+   {
+    "label": "Abdukodir Khusanov",
+    "hdp": 2.5,
+    "over": "9.750"
+   }
+  ],
+  "Stoiximan | Player To Score or Assist": [
+   {
+    "label": "Aladji Bamba",
+    "hdp": 0.5,
+    "over": "4.250"
+   },
+   {
+    "label": "Allan Andrade Elias",
+    "hdp": 0.5,
+    "over": "2.700"
+   },
+   {
+    "label": "Anthony Elanga",
+    "hdp": 0.5,
+    "over": "2.520"
+   }
+  ],
+  "Stoiximan | Player Offsides": [
+   {
+    "label": "Afner Ca",
+    "hdp": 0.5,
+    "over": "2.070"
+   },
+   {
+    "label": "Afner Ca",
+    "hdp": 1.5,
+    "over": "6.400"
+   },
+   {
+    "label": "Afner Ca",
+    "hdp": 2.5,
+    "over": "16.000"
+   }
+  ],
+  "Stoiximan | Player Shots on Target": [
+   {
+    "label": "Abdukodir Khusanov",
+    "hdp": 0.5,
+    "over": "6.600"
+   },
+   {
+    "label": "Abdukodir Khusanov",
+    "hdp": 1.5,
+    "over": "23.000"
+   },
+   {
+    "label": "Aladji Bamba",
+    "hdp": 0.5,
+    "over": "4.050"
+   }
+  ],
+  "Stoiximan | Player to be Booked": [
+   {
+    "label": "Abdukodir Khusanov",
+    "hdp": 0.5,
+    "over": "4.500"
+   },
+   {
+    "label": "Aladji Bamba",
+    "hdp": 0.5,
+    "over": "2.370"
+   },
+   {
+    "label": "Allan Andrade Elias",
+    "hdp": 0.5,
+    "over": "4.150"
    }
   ],
   "Stoiximan | Goalkeeper Saves": [
    {
-    "label": "Jordan Pickford",
+    "label": "Gianluigi Donnarumma",
     "hdp": 1.5,
-    "over": "1.420"
+    "over": "1.330"
    },
    {
-    "label": "Jordan Pickford",
+    "label": "Gianluigi Donnarumma",
     "hdp": 2.5,
-    "over": "2.250"
+    "over": "2.020"
    },
    {
-    "label": "Jordan Pickford",
+    "label": "Gianluigi Donnarumma",
     "hdp": 3.5,
-    "over": "4.150"
+    "over": "3.550"
+   }
+  ],
+  "Stoiximan | Player To Be Fouled": [
+   {
+    "label": "Abdukodir Khusanov",
+    "hdp": 0.5,
+    "over": "2.320"
+   },
+   {
+    "label": "Abdukodir Khusanov",
+    "hdp": 1.5,
+    "over": "7.900"
+   },
+   {
+    "label": "Abdukodir Khusanov",
+    "hdp": 2.5,
+    "over": "19.000"
    }
   ],
   "Superbet | Player to be Booked": [
    {
-    "label": "Ainsley Maitland-Niles",
-    "hdp": 0.5,
-    "over": "4.10"
-   },
-   {
-    "label": "Brennan Johnson",
-    "hdp": 0.5,
-    "over": "4.00"
-   },
-   {
-    "label": "Carlos Jonas Alcaraz",
-    "hdp": 0.5,
-    "over": "3.65"
-   }
-  ],
-  "Superbet | Player To Score or Assist": [
-   {
-    "label": "Ainsley Maitland-Niles",
+    "label": "Abdukodir Khusanov",
     "hdp": 0.5,
     "over": "3.60"
    },
    {
-    "label": "Brennan Johnson",
+    "label": "Aladji Bamba",
     "hdp": 0.5,
-    "over": "2.50"
+    "over": "2.72"
    },
    {
-    "label": "Carlos Jonas Alcaraz",
+    "label": "Allan Andrade Elias",
     "hdp": 0.5,
-    "over": "2.57"
+    "over": "3.60"
+   }
+  ],
+  "Superbet | Player To Score or Assist": [
+   {
+    "label": "Abdukodir Khusanov",
+    "hdp": 0.5,
+    "over": "6.20"
+   },
+   {
+    "label": "Aladji Bamba",
+    "hdp": 0.5,
+    "over": "3.65"
+   },
+   {
+    "label": "Allan Andrade Elias",
+    "hdp": 0.5,
+    "over": "2.40"
    }
   ]
  },
  "diag": {
-  "generated": "2026-12-26T12:50:35Z",
+  "generated": "2026-12-26T17:37:15Z",
   "errors": [],
   "warnings": [],
   "leagues": [
@@ -283,7 +283,7 @@
     "name": "Premier League",
     "slug": "england-premier-league",
     "found": true,
-    "events_in_api": 140
+    "events_in_api": 135
    },
    {
     "name": "LaLiga",
@@ -318,92 +318,66 @@
   ],
   "bookmakers": {
    "Stoiximan": {
-    "events": 9,
-    "events_with_props": 9,
-    "entries": 10775,
+    "events": 4,
+    "events_with_props": 4,
+    "entries": 4734,
     "unparsed": 0,
     "markets": {
-     "Player Shots on Target HT": 845,
-     "Player Offsides": 564,
-     "Player to be Sent Off": 336,
-     "Player To Score or Assist": 265,
-     "Player Fouls": 1695,
-     "Player Shots": 1752,
-     "Player Passes": 2317,
-     "Player to be Booked": 333,
-     "Player To Assist": 579,
-     "Player Tackles": 1567,
-     "Player Shots on Target": 1132,
-     "Player To Be Fouled": 1658,
-     "Player Shots HT": 1290,
-     "Goalkeeper Saves": 90
+     "Player To Assist": 261,
+     "Player to be Sent Off": 148,
+     "Player Tackles": 688,
+     "Player Passes": 1029,
+     "Player Shots on Target HT": 374,
+     "Player Shots HT": 559,
+     "Player Shots": 754,
+     "Player Fouls": 743,
+     "Player To Score or Assist": 117,
+     "Player Offsides": 255,
+     "Player Shots on Target": 493,
+     "Player to be Booked": 147,
+     "Goalkeeper Saves": 40,
+     "Player To Be Fouled": 732
     }
    },
    "Superbet": {
-    "events": 9,
+    "events": 4,
     "events_with_props": 0,
     "entries": 0,
     "unparsed": 0,
     "markets": {
-     "Player to be Booked": 359,
-     "Player To Score or Assist": 341
+     "Player to be Booked": 158,
+     "Player To Score or Assist": 150
     }
    }
   },
   "unmatched_events": [],
   "unmatched_players": [
-   "Abdul Fatawu Issahaku (Ipswich Town - Brentford FC)",
    "Allan Andrade Elias (Newcastle United - Manchester City)",
    "Bendito Mantato (Manchester United - Nottingham Forest)",
-   "Bradley Slade (Fulham FC - Brighton & Hove Albion)",
    "Calvin Diakite (Coventry City - Chelsea FC)",
-   "Carlos Jonas Alcaraz (Everton FC - Sunderland AFC)",
-   "Chibuzo Nwoko (Fulham FC - Brighton & Hove Albion)",
    "Denner (Coventry City - Chelsea FC)",
-   "Diarra Mouhamadou (Everton FC - Sunderland AFC)",
    "Dylan Charlton (Newcastle United - Manchester City)",
-   "Emersonn Correia da Silva (Ipswich Town - Brentford FC)",
    "Ephron Jardell Mason-Clark (Coventry City - Chelsea FC)",
-   "Evanilson Barbosa (Tottenham Hotspur - AFC Bournemouth)",
-   "Finn Geragusyan (Everton FC - Sunderland AFC)",
-   "Florentino Luis (Ipswich Town - Brentford FC)",
-   "G. Leoni (Hull City - Liverpool FC)",
    "Geovany Tcherno Quenda (Coventry City - Chelsea FC)",
-   "Gustavo Fernandes (Ipswich Town - Brentford FC)",
-   "Harry Byrne (Tottenham Hotspur - AFC Bournemouth)",
    "JJ Gabriel (Manchester United - Nottingham Forest)",
-   "Jack Taylor (Ipswich Town - Brentford FC)",
-   "Joseph Paul Gelhardt (Hull City - Liverpool FC)",
-   "Joshua Abe (Hull City - Liverpool FC)",
-   "Juan Riquelme Angulo Caicedo (Everton FC - Sunderland AFC)",
-   "Kaye Furo (Ipswich Town - Brentford FC)",
-   "Miracle Adewole (Tottenham Hotspur - AFC Bournemouth)",
-   "Mohamed Bachir Belloumi (Hull City - Liverpool FC)",
    "Nico Gonzalez (Newcastle United - Manchester City)",
-   "Oscar Steven Zambrano Preciado (Hull City - Liverpool FC)",
-   "Rayan Vitor (Tottenham Hotspur - AFC Bournemouth)",
-   "Reiss Elliott-Parris (Tottenham Hotspur - AFC Bournemouth)",
    "Trevan Sanusi (Newcastle United - Manchester City)",
-   "Treymaurice Nyoni (Hull City - Liverpool FC)",
-   "Tudor Mendel-Idowu (Ipswich Town - Brentford FC)",
-   "Tyrone Samba (Newcastle United - Manchester City)",
-   "Will Wright (Hull City - Liverpool FC)",
-   "Xavier Parker (Newcastle United - Manchester City)"
+   "Tyrone Samba (Newcastle United - Manchester City)"
   ],
   "espn": {
-   "calls": 41,
-   "cached": 648,
+   "calls": 21,
+   "cached": 296,
    "skipped_budget": 0,
    "history_games": 40,
-   "teams": 18,
-   "prev_season_games": 360
+   "teams": 8,
+   "prev_season_games": 224
   },
   "odds_api": {
    "bookmakers_source": "wybór na koncie odds-api.io",
    "calls": 9,
    "remaining": "92",
-   "events": 9
+   "events": 4
   },
-  "picks_added": 4
+  "picks_added": 6
  }
 }
