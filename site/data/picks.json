@@ -4725,7 +4725,9 @@
     3,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 0.0,
+   "settled": "2026-12-26T20:49:45Z"
   },
   {
    "key": "72221522|410687|fouls|1.5|o",
@@ -4873,7 +4875,8 @@
     5,
     10
    ],
-   "status": "open"
+   "status": "void",
+   "note": "nie zagrał"
   },
   {
    "key": "72221528|206173|fouled|0.5|o",
@@ -4931,7 +4934,8 @@
     5,
     10
    ],
-   "status": "open"
+   "status": "void",
+   "note": "nie zagrał"
   },
   {
    "key": "72221526|323110|fouls|1.5|o",
@@ -4959,7 +4963,9 @@
     5,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 1.0,
+   "settled": "2026-12-26T20:49:45Z"
   },
   {
    "key": "72221532|325564|fouled|1.5|o",
@@ -5219,7 +5225,9 @@
     9,
     10
    ],
-   "status": "open"
+   "status": "won",
+   "result": 1.0,
+   "settled": "2026-12-26T20:49:45Z"
   },
   {
    "key": "72221518|270190|fouled|1.5|o",
@@ -5500,18 +5508,74 @@
     10
    ],
    "status": "open"
+  },
+  {
+   "key": "72221518|302002|fouls|1.5|o",
+   "created": "2026-12-26T20:49:45Z",
+   "kickoff": "2026-12-27T14:00:00Z",
+   "league": "Premier League",
+   "match": "Coventry City - Chelsea FC",
+   "match_id": "72221518",
+   "espn_event": "401878736",
+   "espn_league": "eng.1",
+   "player": "Tatsuhiro Sakamoto",
+   "pid": "302002",
+   "stat": "fouls",
+   "line": 1.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 2.42,
+   "p": 0.4626,
+   "ev": 0.1195,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    6,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221518|303931|fouled|0.5|o",
+   "created": "2026-12-26T20:49:45Z",
+   "kickoff": "2026-12-27T14:00:00Z",
+   "league": "Premier League",
+   "match": "Coventry City - Chelsea FC",
+   "match_id": "72221518",
+   "espn_event": "401878736",
+   "espn_league": "eng.1",
+   "player": "Bobby Thomas",
+   "pid": "303931",
+   "stat": "fouled",
+   "line": 0.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 2.05,
+   "p": 0.5421,
+   "ev": 0.1113,
+   "cov5": [
+    4,
+    5
+   ],
+   "cov10": [
+    6,
+    10
+   ],
+   "status": "open"
   }
  ],
  "summary": {
-  "total": 185,
-  "open": 19,
-  "settled": 155,
-  "won": 38,
-  "void": 11,
-  "hit": 0.2452,
-  "profit": -49.16,
-  "roi": -0.3172,
-  "avg_odds": 3.6,
+  "total": 187,
+  "open": 16,
+  "settled": 158,
+  "won": 39,
+  "void": 13,
+  "hit": 0.2468,
+  "profit": -50.82,
+  "roi": -0.3216,
+  "avg_odds": 3.589,
   "by_stat": {
    "sot": {
     "n": 39,
@@ -5524,9 +5588,9 @@
     "profit": -3.5
    },
    "fouls": {
-    "n": 11,
-    "won": 4,
-    "profit": -3.61
+    "n": 14,
+    "won": 5,
+    "profit": -5.26
    },
    "saves": {
     "n": 29,
@@ -5546,5 +5610,5 @@
   }
  },
  "tax": 0.12,
- "updated": "2026-12-26T17:37:15Z"
+ "updated": "2026-12-26T20:49:45Z"
 }
