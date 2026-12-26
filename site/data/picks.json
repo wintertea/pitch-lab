@@ -5196,11 +5196,123 @@
     10
    ],
    "status": "open"
+  },
+  {
+   "key": "72221518|270190|fouled|1.5|o",
+   "created": "2026-12-26T12:50:35Z",
+   "kickoff": "2026-12-27T14:00:00Z",
+   "league": "Premier League",
+   "match": "Coventry City - Chelsea FC",
+   "match_id": "72221518",
+   "espn_event": "401878736",
+   "espn_league": "eng.1",
+   "player": "Wesley Fofana",
+   "pid": "270190",
+   "stat": "fouled",
+   "line": 1.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 5.6,
+   "p": 0.2688,
+   "ev": 0.5053,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    5,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221518|308217|fouled|2.5|o",
+   "created": "2026-12-26T12:50:35Z",
+   "kickoff": "2026-12-27T14:00:00Z",
+   "league": "Premier League",
+   "match": "Coventry City - Chelsea FC",
+   "match_id": "72221518",
+   "espn_event": "401878736",
+   "espn_league": "eng.1",
+   "player": "Romeo Lavia",
+   "pid": "308217",
+   "stat": "fouled",
+   "line": 2.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 4.0,
+   "p": 0.3217,
+   "ev": 0.2868,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    5,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221530|230945|offsides|0.5|o",
+   "created": "2026-12-26T12:50:35Z",
+   "kickoff": "2026-12-27T16:30:00Z",
+   "league": "Premier League",
+   "match": "Manchester United - Nottingham Forest",
+   "match_id": "72221530",
+   "espn_event": "401879195",
+   "espn_league": "eng.1",
+   "player": "Marcus Rashford",
+   "pid": "230945",
+   "stat": "offsides",
+   "line": 0.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 2.52,
+   "p": 0.4751,
+   "ev": 0.1973,
+   "cov5": [
+    4,
+    5
+   ],
+   "cov10": [
+    5,
+    7
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221530|343964|shots|0.5|o",
+   "created": "2026-12-26T12:50:35Z",
+   "kickoff": "2026-12-27T16:30:00Z",
+   "league": "Premier League",
+   "match": "Manchester United - Nottingham Forest",
+   "match_id": "72221530",
+   "espn_event": "401879195",
+   "espn_league": "eng.1",
+   "player": "Ousmane Diomande",
+   "pid": "343964",
+   "stat": "shots",
+   "line": 0.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 2.37,
+   "p": 0.4861,
+   "ev": 0.1521,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    6,
+    8
+   ],
+   "status": "open"
   }
  ],
  "summary": {
-  "total": 175,
-  "open": 21,
+  "total": 179,
+  "open": 25,
   "settled": 143,
   "won": 33,
   "void": 11,
@@ -5242,5 +5354,5 @@
   }
  },
  "tax": 0.12,
- "updated": "2026-12-25T21:56:32Z"
+ "updated": "2026-12-26T12:50:35Z"
 }
