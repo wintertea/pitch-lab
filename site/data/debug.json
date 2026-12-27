@@ -1,281 +1,281 @@
 {
- "generated": "2026-12-27T13:00:27Z",
+ "generated": "2026-12-27T17:58:38Z",
  "samples": {
-  "Stoiximan | Player Shots": [
+  "Stoiximan | Player Shots HT": [
    {
-    "label": "Aurele Amenda",
+    "label": "Adam Wharton",
     "hdp": 0.5,
-    "over": "2.320"
+    "over": "2.820"
    },
    {
-    "label": "Aurele Amenda",
+    "label": "Adam Wharton",
     "hdp": 1.5,
-    "over": "8.000"
+    "over": "10.750"
    },
    {
-    "label": "Aurele Amenda",
+    "label": "Adam Wharton",
     "hdp": 2.5,
-    "over": "19.000"
-   }
-  ],
-  "Stoiximan | Player to be Booked": [
-   {
-    "label": "Aurele Amenda",
-    "hdp": 0.5,
-    "over": "3.550"
-   },
-   {
-    "label": "Bobby Thomas",
-    "hdp": 0.5,
-    "over": "5.200"
-   },
-   {
-    "label": "Brandon Thomas-Asante",
-    "hdp": 0.5,
-    "over": "5.300"
-   }
-  ],
-  "Stoiximan | Player to be Sent Off": [
-   {
-    "label": "Aurele Amenda",
-    "hdp": 0.5,
-    "over": "27.000"
-   },
-   {
-    "label": "Bobby Thomas",
-    "hdp": 0.5,
-    "over": "37.000"
-   },
-   {
-    "label": "Brandon Thomas-Asante",
-    "hdp": 0.5,
-    "over": "37.000"
-   }
-  ],
-  "Stoiximan | Player To Assist": [
-   {
-    "label": "Brandon Thomas-Asante",
-    "hdp": 0.5,
-    "over": "5.900"
-   },
-   {
-    "label": "Brandon Thomas-Asante",
-    "hdp": 1.5,
     "over": "22.000"
-   },
-   {
-    "label": "Caleb Yirenkyi",
-    "hdp": 0.5,
-    "over": "6.800"
    }
   ],
-  "Stoiximan | Player Offsides": [
+  "Stoiximan | Player Fouls": [
    {
-    "label": "Bobby Thomas",
+    "label": "Adam Wharton",
     "hdp": 0.5,
-    "over": "5.700"
+    "over": "1.350"
    },
    {
-    "label": "Bobby Thomas",
+    "label": "Adam Wharton",
     "hdp": 1.5,
-    "over": "21.000"
+    "over": "2.600"
    },
    {
-    "label": "Brandon Thomas-Asante",
-    "hdp": 0.5,
-    "over": "1.820"
-   }
-  ],
-  "Stoiximan | Player Passes": [
-   {
-    "label": "Aurele Amenda",
-    "hdp": 40.5,
-    "over": "1.700"
-   },
-   {
-    "label": "Aurele Amenda",
-    "hdp": 43.5,
-    "over": "1.850"
-   },
-   {
-    "label": "Aurele Amenda",
-    "hdp": 46.5,
-    "over": "2.070"
-   }
-  ],
-  "Stoiximan | Player To Be Fouled": [
-   {
-    "label": "Aurele Amenda",
-    "hdp": 0.5,
-    "over": "2.180"
-   },
-   {
-    "label": "Aurele Amenda",
-    "hdp": 1.5,
-    "over": "7.100"
-   },
-   {
-    "label": "Aurele Amenda",
+    "label": "Adam Wharton",
     "hdp": 2.5,
-    "over": "17.500"
-   }
-  ],
-  "Stoiximan | Player Tackles": [
-   {
-    "label": "Aurele Amenda",
-    "hdp": 0.5,
-    "over": "1.230"
-   },
-   {
-    "label": "Aurele Amenda",
-    "hdp": 1.5,
-    "over": "2.050"
-   },
-   {
-    "label": "Aurele Amenda",
-    "hdp": 2.5,
-    "over": "4.250"
+    "over": "6.200"
    }
   ],
   "Stoiximan | Player Shots on Target HT": [
    {
-    "label": "Aurele Amenda",
+    "label": "Adam Wharton",
     "hdp": 0.5,
-    "over": "8.000"
+    "over": "6.400"
    },
    {
-    "label": "Aurele Amenda",
+    "label": "Adam Wharton",
     "hdp": 1.5,
-    "over": "24.000"
+    "over": "22.000"
    },
    {
-    "label": "Bobby Thomas",
+    "label": "Anan Khalaili",
     "hdp": 0.5,
-    "over": "7.500"
+    "over": "5.600"
+   }
+  ],
+  "Stoiximan | Player to be Sent Off": [
+   {
+    "label": "Adam Wharton",
+    "hdp": 0.5,
+    "over": "30.000"
+   },
+   {
+    "label": "Anan Khalaili",
+    "hdp": 0.5,
+    "over": "35.000"
+   },
+   {
+    "label": "Axel Disasi",
+    "hdp": 0.5,
+    "over": "35.000"
+   }
+  ],
+  "Stoiximan | Player To Assist": [
+   {
+    "label": "Adam Wharton",
+    "hdp": 0.5,
+    "over": "6.900"
+   },
+   {
+    "label": "Adam Wharton",
+    "hdp": 1.5,
+    "over": "23.000"
+   },
+   {
+    "label": "Anan Khalaili",
+    "hdp": 0.5,
+    "over": "5.200"
+   }
+  ],
+  "Stoiximan | Player Shots on Target": [
+   {
+    "label": "Adam Wharton",
+    "hdp": 0.5,
+    "over": "4.050"
+   },
+   {
+    "label": "Adam Wharton",
+    "hdp": 1.5,
+    "over": "16.500"
+   },
+   {
+    "label": "Adam Wharton",
+    "hdp": 2.5,
+    "over": "24.000"
+   }
+  ],
+  "Stoiximan | Player Shots": [
+   {
+    "label": "Adam Wharton",
+    "hdp": 0.5,
+    "over": "1.700"
+   },
+   {
+    "label": "Adam Wharton",
+    "hdp": 1.5,
+    "over": "4.350"
+   },
+   {
+    "label": "Adam Wharton",
+    "hdp": 2.5,
+    "over": "11.500"
    }
   ],
   "Stoiximan | Goalkeeper Saves": [
    {
-    "label": "Carl Rushworth",
+    "label": "David Raya",
+    "hdp": 1.5,
+    "over": "1.450"
+   },
+   {
+    "label": "David Raya",
     "hdp": 2.5,
-    "over": "1.240"
+    "over": "2.270"
    },
    {
-    "label": "Carl Rushworth",
+    "label": "David Raya",
     "hdp": 3.5,
-    "over": "1.650"
-   },
-   {
-    "label": "Carl Rushworth",
-    "hdp": 4.5,
-    "over": "2.370"
+    "over": "4.300"
    }
   ],
-  "Stoiximan | Player Shots HT": [
+  "Stoiximan | Player To Be Fouled": [
    {
-    "label": "Aurele Amenda",
+    "label": "Adam Wharton",
     "hdp": 0.5,
-    "over": "3.950"
+    "over": "1.550"
    },
    {
-    "label": "Aurele Amenda",
+    "label": "Adam Wharton",
     "hdp": 1.5,
-    "over": "16.000"
+    "over": "3.550"
    },
    {
-    "label": "Aurele Amenda",
+    "label": "Adam Wharton",
+    "hdp": 2.5,
+    "over": "9.000"
+   }
+  ],
+  "Stoiximan | Player Tackles": [
+   {
+    "label": "Adam Wharton",
+    "hdp": 1.5,
+    "over": "1.390"
+   },
+   {
+    "label": "Adam Wharton",
+    "hdp": 2.5,
+    "over": "2.150"
+   },
+   {
+    "label": "Adam Wharton",
+    "hdp": 3.5,
+    "over": "3.900"
+   }
+  ],
+  "Stoiximan | Player Offsides": [
+   {
+    "label": "Anan Khalaili",
+    "hdp": 0.5,
+    "over": "3.550"
+   },
+   {
+    "label": "Anan Khalaili",
+    "hdp": 1.5,
+    "over": "14.500"
+   },
+   {
+    "label": "Anan Khalaili",
     "hdp": 2.5,
     "over": "24.000"
    }
   ],
   "Stoiximan | Player To Score or Assist": [
    {
-    "label": "Brandon Thomas-Asante",
+    "label": "Adam Wharton",
     "hdp": 0.5,
-    "over": "2.650"
+    "over": "5.400"
    },
    {
-    "label": "Caleb Yirenkyi",
+    "label": "Anan Khalaili",
     "hdp": 0.5,
-    "over": "5.200"
+    "over": "3.850"
    },
    {
-    "label": "Cole Palmer",
+    "label": "Ben White",
     "hdp": 0.5,
-    "over": "1.870"
+    "over": "4.350"
    }
   ],
-  "Stoiximan | Player Shots on Target": [
+  "Stoiximan | Player to be Booked": [
    {
-    "label": "Aurele Amenda",
+    "label": "Adam Wharton",
     "hdp": 0.5,
-    "over": "5.500"
+    "over": "4.100"
    },
    {
-    "label": "Aurele Amenda",
-    "hdp": 1.5,
-    "over": "21.000"
-   },
-   {
-    "label": "Bobby Thomas",
+    "label": "Anan Khalaili",
     "hdp": 0.5,
     "over": "4.850"
+   },
+   {
+    "label": "Axel Disasi",
+    "hdp": 0.5,
+    "over": "4.900"
    }
   ],
-  "Stoiximan | Player Fouls": [
+  "Stoiximan | Player Passes": [
    {
-    "label": "Aurele Amenda",
-    "hdp": 0.5,
-    "over": "1.130"
+    "label": "Adam Wharton",
+    "hdp": 37.5,
+    "over": "1.670"
    },
    {
-    "label": "Aurele Amenda",
-    "hdp": 1.5,
-    "over": "1.700"
+    "label": "Adam Wharton",
+    "hdp": 40.5,
+    "over": "1.870"
    },
    {
-    "label": "Aurele Amenda",
-    "hdp": 2.5,
-    "over": "3.100"
-   }
-  ],
-  "Superbet | Player To Score or Assist": [
-   {
-    "label": "Aurele Amenda",
-    "hdp": 0.5,
-    "over": "6.30"
-   },
-   {
-    "label": "Bobby Thomas",
-    "hdp": 0.5,
-    "over": "7.70"
-   },
-   {
-    "label": "Cole Palmer",
-    "hdp": 0.5,
-    "over": "1.85"
+    "label": "Adam Wharton",
+    "hdp": 43.5,
+    "over": "2.100"
    }
   ],
   "Superbet | Player to be Booked": [
    {
-    "label": "Aurele Amenda",
+    "label": "Adam Wharton",
     "hdp": 0.5,
-    "over": "3.30"
+    "over": "3.65"
    },
    {
-    "label": "Bobby Thomas",
+    "label": "Anan Khalaili",
     "hdp": 0.5,
-    "over": "3.85"
+    "over": "2.95"
    },
    {
-    "label": "Carl Rushworth",
+    "label": "Axel Disasi",
     "hdp": 0.5,
-    "over": "8.80"
+    "over": "4.35"
+   }
+  ],
+  "Superbet | Player To Score or Assist": [
+   {
+    "label": "Adam Wharton",
+    "hdp": 0.5,
+    "over": "6.50"
+   },
+   {
+    "label": "Anan Khalaili",
+    "hdp": 0.5,
+    "over": "4.60"
+   },
+   {
+    "label": "Axel Disasi",
+    "hdp": 0.5,
+    "over": "9.80"
    }
   ]
  },
  "diag": {
-  "generated": "2026-12-27T13:00:27Z",
+  "generated": "2026-12-27T17:58:38Z",
   "errors": [],
   "warnings": [],
   "leagues": [
@@ -283,7 +283,7 @@
     "name": "Premier League",
     "slug": "england-premier-league",
     "found": true,
-    "events_in_api": 133
+    "events_in_api": 132
    },
    {
     "name": "LaLiga",
@@ -318,61 +318,54 @@
   ],
   "bookmakers": {
    "Stoiximan": {
-    "events": 3,
-    "events_with_props": 3,
-    "entries": 3529,
+    "events": 1,
+    "events_with_props": 1,
+    "entries": 1160,
     "unparsed": 0,
     "markets": {
-     "Player Shots": 570,
-     "Player to be Booked": 109,
-     "Player to be Sent Off": 111,
-     "Player To Assist": 195,
-     "Player Offsides": 182,
-     "Player Passes": 770,
-     "Player To Be Fouled": 545,
-     "Player Tackles": 511,
-     "Player Shots on Target HT": 283,
-     "Goalkeeper Saves": 30,
-     "Player Shots HT": 420,
-     "Player To Score or Assist": 88,
-     "Player Shots on Target": 372,
-     "Player Fouls": 549
+     "Player Shots HT": 137,
+     "Player Fouls": 182,
+     "Player Shots on Target HT": 93,
+     "Player to be Sent Off": 38,
+     "Player To Assist": 64,
+     "Player Shots on Target": 124,
+     "Player Shots": 186,
+     "Goalkeeper Saves": 10,
+     "Player To Be Fouled": 174,
+     "Player Tackles": 170,
+     "Player Offsides": 55,
+     "Player To Score or Assist": 29,
+     "Player to be Booked": 38,
+     "Player Passes": 259
     }
    },
    "Superbet": {
-    "events": 3,
+    "events": 1,
     "events_with_props": 0,
     "entries": 0,
     "unparsed": 0,
     "markets": {
-     "Player To Score or Assist": 75,
-     "Player to be Booked": 99
+     "Player to be Booked": 22,
+     "Player To Score or Assist": 20
     }
    }
   },
   "unmatched_events": [],
-  "unmatched_players": [
-   "Bendito Mantato (Manchester United - Nottingham Forest)",
-   "Calvin Diakite (Coventry City - Chelsea FC)",
-   "Denner (Coventry City - Chelsea FC)",
-   "Ephron Jardell Mason-Clark (Coventry City - Chelsea FC)",
-   "Geovany Tcherno Quenda (Coventry City - Chelsea FC)",
-   "JJ Gabriel (Manchester United - Nottingham Forest)"
-  ],
+  "unmatched_players": [],
   "espn": {
-   "calls": 17,
-   "cached": 216,
+   "calls": 9,
+   "cached": 80,
    "skipped_budget": 0,
    "history_games": 40,
-   "teams": 6,
-   "prev_season_games": 170
+   "teams": 2,
+   "prev_season_games": 74
   },
   "odds_api": {
    "bookmakers_source": "wybór na koncie odds-api.io",
    "calls": 9,
    "remaining": "92",
-   "events": 3
+   "events": 1
   },
-  "picks_added": 2
+  "picks_added": 0
  }
 }

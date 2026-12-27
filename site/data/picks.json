@@ -5262,7 +5262,9 @@
     5,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 0.0,
+   "settled": "2026-12-27T17:58:38Z"
   },
   {
    "key": "72221518|308217|fouled|2.5|o",
@@ -5290,7 +5292,9 @@
     5,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 0.0,
+   "settled": "2026-12-27T17:58:38Z"
   },
   {
    "key": "72221530|230945|offsides|0.5|o",
@@ -5374,7 +5378,9 @@
     8,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 1.0,
+   "settled": "2026-12-27T17:58:38Z"
   },
   {
    "key": "72221530|307114|fouls|2.5|o",
@@ -5430,7 +5436,9 @@
     7,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 0.0,
+   "settled": "2026-12-27T17:58:38Z"
   },
   {
    "key": "72221530|124091|shots|4.5|o",
@@ -5542,7 +5550,9 @@
     6,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 0.0,
+   "settled": "2026-12-27T17:58:38Z"
   },
   {
    "key": "72221518|303931|fouled|0.5|o",
@@ -5570,7 +5580,9 @@
     6,
     10
    ],
-   "status": "open"
+   "status": "won",
+   "result": 1.0,
+   "settled": "2026-12-27T17:58:38Z"
   },
   {
    "key": "72221518|374220|fouled|1.5|o",
@@ -5598,7 +5610,9 @@
     3,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 0.0,
+   "settled": "2026-12-27T17:58:38Z"
   },
   {
    "key": "72221518|300331|fouled|1.5|o",
@@ -5626,19 +5640,21 @@
     3,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 1.0,
+   "settled": "2026-12-27T17:58:38Z"
   }
  ],
  "summary": {
   "total": 189,
-  "open": 14,
-  "settled": 161,
-  "won": 40,
+  "open": 6,
+  "settled": 169,
+  "won": 41,
   "void": 14,
-  "hit": 0.2484,
-  "profit": -52.19,
-  "roi": -0.3241,
-  "avg_odds": 3.567,
+  "hit": 0.2426,
+  "profit": -58.38,
+  "roi": -0.3455,
+  "avg_odds": 3.564,
   "by_stat": {
    "sot": {
     "n": 39,
@@ -5651,9 +5667,9 @@
     "profit": -4.5
    },
    "fouls": {
-    "n": 14,
+    "n": 15,
     "won": 5,
-    "profit": -5.26
+    "profit": -6.26
    },
    "saves": {
     "n": 29,
@@ -5666,12 +5682,12 @@
     "profit": -6.0
    },
    "fouled": {
-    "n": 12,
-    "won": 2,
-    "profit": -7.8
+    "n": 19,
+    "won": 3,
+    "profit": -13.0
    }
   }
  },
  "tax": 0.12,
- "updated": "2026-12-27T13:00:27Z"
+ "updated": "2026-12-27T17:58:38Z"
 }
