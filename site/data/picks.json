@@ -4993,7 +4993,8 @@
     4,
     4
    ],
-   "status": "open"
+   "status": "void",
+   "note": "nie zagrał"
   },
   {
    "key": "72221534|243364|shots|2.5|o",
@@ -5111,7 +5112,9 @@
     4,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 2.0,
+   "settled": "2026-12-27T13:00:27Z"
   },
   {
    "key": "72221534|282583|shots|0.5|o",
@@ -5169,7 +5172,9 @@
     8,
     10
    ],
-   "status": "open"
+   "status": "won",
+   "result": 2.0,
+   "settled": "2026-12-27T13:00:27Z"
   },
   {
    "key": "72221532|265907|fouled|0.5|o",
@@ -5197,7 +5202,9 @@
     8,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 0.0,
+   "settled": "2026-12-27T13:00:27Z"
   },
   {
    "key": "72221526|323110|fouls|0.5|o",
@@ -5564,18 +5571,74 @@
     10
    ],
    "status": "open"
+  },
+  {
+   "key": "72221518|374220|fouled|1.5|o",
+   "created": "2026-12-27T13:00:27Z",
+   "kickoff": "2026-12-27T14:00:00Z",
+   "league": "Premier League",
+   "match": "Coventry City - Chelsea FC",
+   "match_id": "72221518",
+   "espn_event": "401878736",
+   "espn_league": "eng.1",
+   "player": "Stephen Mfuni",
+   "pid": "374220",
+   "stat": "fouled",
+   "line": 1.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 5.9,
+   "p": 0.2479,
+   "ev": 0.4626,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    3,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221518|300331|fouled|1.5|o",
+   "created": "2026-12-27T13:00:27Z",
+   "kickoff": "2026-12-27T14:00:00Z",
+   "league": "Premier League",
+   "match": "Coventry City - Chelsea FC",
+   "match_id": "72221518",
+   "espn_event": "401878736",
+   "espn_league": "eng.1",
+   "player": "Pep Chavarría",
+   "pid": "300331",
+   "stat": "fouled",
+   "line": 1.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 3.75,
+   "p": 0.2938,
+   "ev": 0.1018,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    3,
+    10
+   ],
+   "status": "open"
   }
  ],
  "summary": {
-  "total": 187,
-  "open": 16,
-  "settled": 158,
-  "won": 39,
-  "void": 13,
-  "hit": 0.2468,
-  "profit": -50.82,
-  "roi": -0.3216,
-  "avg_odds": 3.589,
+  "total": 189,
+  "open": 14,
+  "settled": 161,
+  "won": 40,
+  "void": 14,
+  "hit": 0.2484,
+  "profit": -52.19,
+  "roi": -0.3241,
+  "avg_odds": 3.567,
   "by_stat": {
    "sot": {
     "n": 39,
@@ -5583,9 +5646,9 @@
     "profit": -21.72
    },
    "shots": {
-    "n": 60,
+    "n": 61,
     "won": 18,
-    "profit": -3.5
+    "profit": -4.5
    },
    "fouls": {
     "n": 14,
@@ -5603,12 +5666,12 @@
     "profit": -6.0
    },
    "fouled": {
-    "n": 10,
-    "won": 1,
-    "profit": -7.43
+    "n": 12,
+    "won": 2,
+    "profit": -7.8
    }
   }
  },
  "tax": 0.12,
- "updated": "2026-12-26T20:49:45Z"
+ "updated": "2026-12-27T13:00:27Z"
 }

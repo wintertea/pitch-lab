@@ -1,225 +1,55 @@
 {
- "generated": "2026-12-26T20:49:45Z",
+ "generated": "2026-12-27T13:00:27Z",
  "samples": {
-  "Stoiximan | Player to be Booked": [
-   {
-    "label": "Aurele Amenda",
-    "hdp": 0.5,
-    "over": "3.400"
-   },
-   {
-    "label": "Bobby Thomas",
-    "hdp": 0.5,
-    "over": "5.600"
-   },
-   {
-    "label": "Brandon Thomas-Asante",
-    "hdp": 0.5,
-    "over": "7.300"
-   }
-  ],
-  "Stoiximan | Player Shots on Target HT": [
-   {
-    "label": "Aurele Amenda",
-    "hdp": 0.5,
-    "over": "8.000"
-   },
-   {
-    "label": "Aurele Amenda",
-    "hdp": 1.5,
-    "over": "24.000"
-   },
-   {
-    "label": "Bobby Thomas",
-    "hdp": 0.5,
-    "over": "7.300"
-   }
-  ],
-  "Stoiximan | Player To Score or Assist": [
-   {
-    "label": "Brandon Thomas-Asante",
-    "hdp": 0.5,
-    "over": "2.550"
-   },
-   {
-    "label": "Caleb Yirenkyi",
-    "hdp": 0.5,
-    "over": "5.100"
-   },
-   {
-    "label": "Cole Palmer",
-    "hdp": 0.5,
-    "over": "1.850"
-   }
-  ],
-  "Stoiximan | Player Fouls": [
-   {
-    "label": "Aurele Amenda",
-    "hdp": 0.5,
-    "over": "1.130"
-   },
-   {
-    "label": "Aurele Amenda",
-    "hdp": 1.5,
-    "over": "1.670"
-   },
-   {
-    "label": "Aurele Amenda",
-    "hdp": 2.5,
-    "over": "3.000"
-   }
-  ],
   "Stoiximan | Player Shots": [
    {
     "label": "Aurele Amenda",
     "hdp": 0.5,
-    "over": "2.400"
+    "over": "2.320"
    },
    {
     "label": "Aurele Amenda",
     "hdp": 1.5,
-    "over": "8.500"
+    "over": "8.000"
    },
    {
     "label": "Aurele Amenda",
     "hdp": 2.5,
-    "over": "19.500"
+    "over": "19.000"
    }
   ],
-  "Stoiximan | Player To Be Fouled": [
+  "Stoiximan | Player to be Booked": [
    {
     "label": "Aurele Amenda",
     "hdp": 0.5,
-    "over": "2.220"
-   },
-   {
-    "label": "Aurele Amenda",
-    "hdp": 1.5,
-    "over": "7.300"
-   },
-   {
-    "label": "Aurele Amenda",
-    "hdp": 2.5,
-    "over": "18.000"
-   }
-  ],
-  "Stoiximan | Player Shots HT": [
-   {
-    "label": "Aurele Amenda",
-    "hdp": 0.5,
-    "over": "4.050"
-   },
-   {
-    "label": "Aurele Amenda",
-    "hdp": 1.5,
-    "over": "16.500"
-   },
-   {
-    "label": "Aurele Amenda",
-    "hdp": 2.5,
-    "over": "24.000"
-   }
-  ],
-  "Stoiximan | Player Offsides": [
-   {
-    "label": "Brandon Thomas-Asante",
-    "hdp": 0.5,
-    "over": "1.950"
-   },
-   {
-    "label": "Brandon Thomas-Asante",
-    "hdp": 1.5,
-    "over": "5.800"
-   },
-   {
-    "label": "Brandon Thomas-Asante",
-    "hdp": 2.5,
-    "over": "15.000"
-   }
-  ],
-  "Stoiximan | Goalkeeper Saves": [
-   {
-    "label": "Carl Rushworth",
-    "hdp": 2.5,
-    "over": "1.290"
-   },
-   {
-    "label": "Carl Rushworth",
-    "hdp": 3.5,
-    "over": "1.750"
-   },
-   {
-    "label": "Carl Rushworth",
-    "hdp": 4.5,
-    "over": "2.650"
-   }
-  ],
-  "Stoiximan | Player Tackles": [
-   {
-    "label": "Aurele Amenda",
-    "hdp": 0.5,
-    "over": "1.230"
-   },
-   {
-    "label": "Aurele Amenda",
-    "hdp": 1.5,
-    "over": "2.050"
-   },
-   {
-    "label": "Aurele Amenda",
-    "hdp": 2.5,
-    "over": "4.250"
-   }
-  ],
-  "Stoiximan | Player Shots on Target": [
-   {
-    "label": "Aurele Amenda",
-    "hdp": 0.5,
-    "over": "5.400"
-   },
-   {
-    "label": "Aurele Amenda",
-    "hdp": 1.5,
-    "over": "21.000"
+    "over": "3.550"
    },
    {
     "label": "Bobby Thomas",
     "hdp": 0.5,
-    "over": "4.750"
-   }
-  ],
-  "Stoiximan | Player Passes": [
-   {
-    "label": "Aurele Amenda",
-    "hdp": 40.5,
-    "over": "1.700"
+    "over": "5.200"
    },
    {
-    "label": "Aurele Amenda",
-    "hdp": 43.5,
-    "over": "1.850"
-   },
-   {
-    "label": "Aurele Amenda",
-    "hdp": 46.5,
-    "over": "2.070"
+    "label": "Brandon Thomas-Asante",
+    "hdp": 0.5,
+    "over": "5.300"
    }
   ],
   "Stoiximan | Player to be Sent Off": [
    {
     "label": "Aurele Amenda",
     "hdp": 0.5,
-    "over": "26.000"
+    "over": "27.000"
    },
    {
     "label": "Bobby Thomas",
     "hdp": 0.5,
-    "over": "40.000"
+    "over": "37.000"
    },
    {
     "label": "Brandon Thomas-Asante",
     "hdp": 0.5,
-    "over": "50.000"
+    "over": "37.000"
    }
   ],
   "Stoiximan | Player To Assist": [
@@ -239,43 +69,213 @@
     "over": "6.800"
    }
   ],
-  "Superbet | Player to be Booked": [
-   {
-    "label": "Aurele Amenda",
-    "hdp": 0.5,
-    "over": "3.55"
-   },
+  "Stoiximan | Player Offsides": [
    {
     "label": "Bobby Thomas",
     "hdp": 0.5,
-    "over": "4.45"
+    "over": "5.700"
+   },
+   {
+    "label": "Bobby Thomas",
+    "hdp": 1.5,
+    "over": "21.000"
    },
    {
     "label": "Brandon Thomas-Asante",
     "hdp": 0.5,
-    "over": "4.70"
+    "over": "1.820"
+   }
+  ],
+  "Stoiximan | Player Passes": [
+   {
+    "label": "Aurele Amenda",
+    "hdp": 40.5,
+    "over": "1.700"
+   },
+   {
+    "label": "Aurele Amenda",
+    "hdp": 43.5,
+    "over": "1.850"
+   },
+   {
+    "label": "Aurele Amenda",
+    "hdp": 46.5,
+    "over": "2.070"
+   }
+  ],
+  "Stoiximan | Player To Be Fouled": [
+   {
+    "label": "Aurele Amenda",
+    "hdp": 0.5,
+    "over": "2.180"
+   },
+   {
+    "label": "Aurele Amenda",
+    "hdp": 1.5,
+    "over": "7.100"
+   },
+   {
+    "label": "Aurele Amenda",
+    "hdp": 2.5,
+    "over": "17.500"
+   }
+  ],
+  "Stoiximan | Player Tackles": [
+   {
+    "label": "Aurele Amenda",
+    "hdp": 0.5,
+    "over": "1.230"
+   },
+   {
+    "label": "Aurele Amenda",
+    "hdp": 1.5,
+    "over": "2.050"
+   },
+   {
+    "label": "Aurele Amenda",
+    "hdp": 2.5,
+    "over": "4.250"
+   }
+  ],
+  "Stoiximan | Player Shots on Target HT": [
+   {
+    "label": "Aurele Amenda",
+    "hdp": 0.5,
+    "over": "8.000"
+   },
+   {
+    "label": "Aurele Amenda",
+    "hdp": 1.5,
+    "over": "24.000"
+   },
+   {
+    "label": "Bobby Thomas",
+    "hdp": 0.5,
+    "over": "7.500"
+   }
+  ],
+  "Stoiximan | Goalkeeper Saves": [
+   {
+    "label": "Carl Rushworth",
+    "hdp": 2.5,
+    "over": "1.240"
+   },
+   {
+    "label": "Carl Rushworth",
+    "hdp": 3.5,
+    "over": "1.650"
+   },
+   {
+    "label": "Carl Rushworth",
+    "hdp": 4.5,
+    "over": "2.370"
+   }
+  ],
+  "Stoiximan | Player Shots HT": [
+   {
+    "label": "Aurele Amenda",
+    "hdp": 0.5,
+    "over": "3.950"
+   },
+   {
+    "label": "Aurele Amenda",
+    "hdp": 1.5,
+    "over": "16.000"
+   },
+   {
+    "label": "Aurele Amenda",
+    "hdp": 2.5,
+    "over": "24.000"
+   }
+  ],
+  "Stoiximan | Player To Score or Assist": [
+   {
+    "label": "Brandon Thomas-Asante",
+    "hdp": 0.5,
+    "over": "2.650"
+   },
+   {
+    "label": "Caleb Yirenkyi",
+    "hdp": 0.5,
+    "over": "5.200"
+   },
+   {
+    "label": "Cole Palmer",
+    "hdp": 0.5,
+    "over": "1.870"
+   }
+  ],
+  "Stoiximan | Player Shots on Target": [
+   {
+    "label": "Aurele Amenda",
+    "hdp": 0.5,
+    "over": "5.500"
+   },
+   {
+    "label": "Aurele Amenda",
+    "hdp": 1.5,
+    "over": "21.000"
+   },
+   {
+    "label": "Bobby Thomas",
+    "hdp": 0.5,
+    "over": "4.850"
+   }
+  ],
+  "Stoiximan | Player Fouls": [
+   {
+    "label": "Aurele Amenda",
+    "hdp": 0.5,
+    "over": "1.130"
+   },
+   {
+    "label": "Aurele Amenda",
+    "hdp": 1.5,
+    "over": "1.700"
+   },
+   {
+    "label": "Aurele Amenda",
+    "hdp": 2.5,
+    "over": "3.100"
    }
   ],
   "Superbet | Player To Score or Assist": [
    {
     "label": "Aurele Amenda",
     "hdp": 0.5,
-    "over": "6.20"
+    "over": "6.30"
    },
    {
     "label": "Bobby Thomas",
     "hdp": 0.5,
-    "over": "7.90"
+    "over": "7.70"
    },
    {
-    "label": "Brandon Thomas-Asante",
+    "label": "Cole Palmer",
     "hdp": 0.5,
-    "over": "2.67"
+    "over": "1.85"
+   }
+  ],
+  "Superbet | Player to be Booked": [
+   {
+    "label": "Aurele Amenda",
+    "hdp": 0.5,
+    "over": "3.30"
+   },
+   {
+    "label": "Bobby Thomas",
+    "hdp": 0.5,
+    "over": "3.85"
+   },
+   {
+    "label": "Carl Rushworth",
+    "hdp": 0.5,
+    "over": "8.80"
    }
   ]
  },
  "diag": {
-  "generated": "2026-12-26T20:49:45Z",
+  "generated": "2026-12-27T13:00:27Z",
   "errors": [],
   "warnings": [],
   "leagues": [
@@ -283,7 +283,7 @@
     "name": "Premier League",
     "slug": "england-premier-league",
     "found": true,
-    "events_in_api": 134
+    "events_in_api": 133
    },
    {
     "name": "LaLiga",
@@ -320,23 +320,23 @@
    "Stoiximan": {
     "events": 3,
     "events_with_props": 3,
-    "entries": 3517,
+    "entries": 3529,
     "unparsed": 0,
     "markets": {
+     "Player Shots": 570,
      "Player to be Booked": 109,
-     "Player Shots on Target HT": 284,
-     "Player To Score or Assist": 87,
-     "Player Fouls": 549,
-     "Player Shots": 561,
-     "Player To Be Fouled": 543,
-     "Player Shots HT": 416,
-     "Player Offsides": 183,
-     "Goalkeeper Saves": 30,
-     "Player Tackles": 512,
-     "Player Shots on Target": 369,
+     "Player to be Sent Off": 111,
+     "Player To Assist": 195,
+     "Player Offsides": 182,
      "Player Passes": 770,
-     "Player to be Sent Off": 110,
-     "Player To Assist": 195
+     "Player To Be Fouled": 545,
+     "Player Tackles": 511,
+     "Player Shots on Target HT": 283,
+     "Goalkeeper Saves": 30,
+     "Player Shots HT": 420,
+     "Player To Score or Assist": 88,
+     "Player Shots on Target": 372,
+     "Player Fouls": 549
     }
    },
    "Superbet": {
@@ -345,8 +345,8 @@
     "entries": 0,
     "unparsed": 0,
     "markets": {
-     "Player to be Booked": 118,
-     "Player To Score or Assist": 112
+     "Player To Score or Assist": 75,
+     "Player to be Booked": 99
     }
    }
   },
