@@ -5823,11 +5823,151 @@
     10
    ],
    "status": "open"
+  },
+  {
+   "key": "72221542|286965|shots|0.5|o",
+   "created": "2026-12-28T22:18:40Z",
+   "kickoff": "2026-12-29T20:15:00Z",
+   "league": "Premier League",
+   "match": "Everton FC - Manchester City",
+   "match_id": "72221542",
+   "espn_event": "401879192",
+   "espn_league": "eng.1",
+   "player": "Jarrad Branthwaite",
+   "pid": "286965",
+   "stat": "shots",
+   "line": 0.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 2.42,
+   "p": 0.4642,
+   "ev": 0.1234,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    6,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221554|387655|sot|0.5|o",
+   "created": "2026-12-28T22:18:40Z",
+   "kickoff": "2026-12-29T19:30:00Z",
+   "league": "Premier League",
+   "match": "Tottenham Hotspur - Brighton & Hove Albion",
+   "match_id": "72221554",
+   "espn_event": "401879186",
+   "espn_league": "eng.1",
+   "player": "Charalambos Kostoulas",
+   "pid": "387655",
+   "stat": "sot",
+   "line": 0.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 1.67,
+   "p": 0.6696,
+   "ev": 0.1182,
+   "cov5": [
+    5,
+    5
+   ],
+   "cov10": [
+    8,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221542|238472|fouled|1.5|o",
+   "created": "2026-12-28T22:18:40Z",
+   "kickoff": "2026-12-29T20:15:00Z",
+   "league": "Premier League",
+   "match": "Everton FC - Manchester City",
+   "match_id": "72221542",
+   "espn_event": "401879192",
+   "espn_league": "eng.1",
+   "player": "Elliot Anderson",
+   "pid": "238472",
+   "stat": "fouled",
+   "line": 1.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 1.88,
+   "p": 0.5913,
+   "ev": 0.1116,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    8,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221554|132659|sot|0.5|o",
+   "created": "2026-12-28T22:18:40Z",
+   "kickoff": "2026-12-29T19:30:00Z",
+   "league": "Premier League",
+   "match": "Tottenham Hotspur - Brighton & Hove Albion",
+   "match_id": "72221554",
+   "espn_event": "401879186",
+   "espn_league": "eng.1",
+   "player": "Pascal Gross",
+   "pid": "132659",
+   "stat": "sot",
+   "line": 0.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 2.07,
+   "p": 0.5312,
+   "ev": 0.0996,
+   "cov5": [
+    4,
+    5
+   ],
+   "cov10": [
+    7,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221546|320417|shots|2.5|o",
+   "created": "2026-12-28T22:18:40Z",
+   "kickoff": "2026-12-29T19:30:00Z",
+   "league": "Premier League",
+   "match": "Hull City - Leeds United",
+   "match_id": "72221546",
+   "espn_event": "401879190",
+   "espn_league": "eng.1",
+   "player": "Mohamed Belloumi",
+   "pid": "320417",
+   "stat": "shots",
+   "line": 2.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 2.15,
+   "p": 0.5033,
+   "ev": 0.0821,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    7,
+    10
+   ],
+   "status": "open"
   }
  ],
  "summary": {
-  "total": 195,
-  "open": 6,
+  "total": 200,
+  "open": 11,
   "settled": 175,
   "won": 42,
   "void": 14,
@@ -5869,5 +6009,5 @@
   }
  },
  "tax": 0.12,
- "updated": "2026-12-28T16:19:53Z"
+ "updated": "2026-12-28T22:18:40Z"
 }
