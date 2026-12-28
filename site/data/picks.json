@@ -5502,7 +5502,9 @@
     6,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 1.0,
+   "settled": "2026-12-28T16:19:53Z"
   },
   {
    "key": "72221520|297370|sot|0.5|o",
@@ -5530,7 +5532,9 @@
     6,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 0.0,
+   "settled": "2026-12-28T16:19:53Z"
   },
   {
    "key": "72221518|302002|fouls|1.5|o",
@@ -5651,23 +5655,191 @@
    "status": "lost",
    "result": 1.0,
    "settled": "2026-12-27T17:58:38Z"
+  },
+  {
+   "key": "72221546|284199|saves|4.5|o",
+   "created": "2026-12-28T16:19:53Z",
+   "kickoff": "2026-12-29T19:30:00Z",
+   "league": "Premier League",
+   "match": "Hull City - Leeds United",
+   "match_id": "72221546",
+   "espn_event": "401879190",
+   "espn_league": "eng.1",
+   "player": "Konstantinos Tzolakis",
+   "pid": "284199",
+   "stat": "saves",
+   "line": 4.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 3.4,
+   "p": 0.3869,
+   "ev": 0.3155,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    6,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221554|194450|sot|1.5|o",
+   "created": "2026-12-28T16:19:53Z",
+   "kickoff": "2026-12-29T19:30:00Z",
+   "league": "Premier League",
+   "match": "Tottenham Hotspur - Brighton & Hove Albion",
+   "match_id": "72221554",
+   "espn_event": "401879186",
+   "espn_league": "eng.1",
+   "player": "James Maddison",
+   "pid": "194450",
+   "stat": "sot",
+   "line": 1.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 4.6,
+   "p": 0.2815,
+   "ev": 0.2949,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    3,
+    8
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221542|283586|sot|0.5|o",
+   "created": "2026-12-28T16:19:53Z",
+   "kickoff": "2026-12-29T20:15:00Z",
+   "league": "Premier League",
+   "match": "Everton FC - Manchester City",
+   "match_id": "72221542",
+   "espn_event": "401879192",
+   "espn_league": "eng.1",
+   "player": "Jake O'Brien",
+   "pid": "283586",
+   "stat": "sot",
+   "line": 0.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 4.05,
+   "p": 0.3177,
+   "ev": 0.2867,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    5,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221554|268533|shots|1.5|o",
+   "created": "2026-12-28T16:19:53Z",
+   "kickoff": "2026-12-29T19:30:00Z",
+   "league": "Premier League",
+   "match": "Tottenham Hotspur - Brighton & Hove Albion",
+   "match_id": "72221554",
+   "espn_event": "401879186",
+   "espn_league": "eng.1",
+   "player": "Pedro Porro",
+   "pid": "268533",
+   "stat": "shots",
+   "line": 1.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 2.95,
+   "p": 0.4129,
+   "ev": 0.2181,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    6,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221542|325564|fouled|1.5|o",
+   "created": "2026-12-28T16:19:53Z",
+   "kickoff": "2026-12-29T20:15:00Z",
+   "league": "Premier League",
+   "match": "Everton FC - Manchester City",
+   "match_id": "72221542",
+   "espn_event": "401879192",
+   "espn_league": "eng.1",
+   "player": "Rico Lewis",
+   "pid": "325564",
+   "stat": "fouled",
+   "line": 1.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 2.6,
+   "p": 0.4662,
+   "ev": 0.2121,
+   "cov5": [
+    4,
+    4
+   ],
+   "cov10": [
+    4,
+    4
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221546|243408|fouls|1.5|o",
+   "created": "2026-12-28T16:19:53Z",
+   "kickoff": "2026-12-29T19:30:00Z",
+   "league": "Premier League",
+   "match": "Hull City - Leeds United",
+   "match_id": "72221546",
+   "espn_event": "401879190",
+   "espn_league": "eng.1",
+   "player": "Jayden Bogle",
+   "pid": "243408",
+   "stat": "fouls",
+   "line": 1.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 2.15,
+   "p": 0.5265,
+   "ev": 0.132,
+   "cov5": [
+    4,
+    5
+   ],
+   "cov10": [
+    8,
+    10
+   ],
+   "status": "open"
   }
  ],
  "summary": {
-  "total": 189,
-  "open": 2,
-  "settled": 173,
+  "total": 195,
+  "open": 6,
+  "settled": 175,
   "won": 42,
   "void": 14,
-  "hit": 0.2428,
-  "profit": -60.17,
-  "roi": -0.3478,
-  "avg_odds": 3.544,
+  "hit": 0.24,
+  "profit": -62.17,
+  "roi": -0.3552,
+  "avg_odds": 3.53,
   "by_stat": {
    "sot": {
-    "n": 39,
+    "n": 40,
     "won": 7,
-    "profit": -21.72
+    "profit": -22.72
    },
    "shots": {
     "n": 63,
@@ -5690,12 +5862,12 @@
     "profit": -4.78
    },
    "fouled": {
-    "n": 19,
+    "n": 20,
     "won": 3,
-    "profit": -13.0
+    "profit": -14.0
    }
   }
  },
  "tax": 0.12,
- "updated": "2026-12-27T21:26:21Z"
+ "updated": "2026-12-28T16:19:53Z"
 }
