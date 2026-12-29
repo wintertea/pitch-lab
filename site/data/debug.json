@@ -1,281 +1,281 @@
 {
- "generated": "2026-12-29T19:52:07Z",
+ "generated": "2026-12-29T22:41:20Z",
  "samples": {
-  "Stoiximan | Player Shots": [
-   {
-    "label": "Abdukodir Khusanov",
-    "hdp": 0.5,
-    "over": "2.500"
-   },
-   {
-    "label": "Abdukodir Khusanov",
-    "hdp": 1.5,
-    "over": "9.000"
-   },
-   {
-    "label": "Abdukodir Khusanov",
-    "hdp": 2.5,
-    "over": "20.000"
-   }
-  ],
-  "Stoiximan | Player To Score or Assist": [
-   {
-    "label": "Abdukodir Khusanov",
-    "hdp": 0.5,
-    "over": "5.500"
-   },
-   {
-    "label": "Ainsley Maitland-Niles",
-    "hdp": 0.5,
-    "over": "5.000"
-   },
-   {
-    "label": "Allan",
-    "hdp": 0.5,
-    "over": "2.570"
-   }
-  ],
-  "Stoiximan | Player to be Sent Off": [
-   {
-    "label": "Abdukodir Khusanov",
-    "hdp": 0.5,
-    "over": "40.000"
-   },
-   {
-    "label": "Ainsley Maitland-Niles",
-    "hdp": 0.5,
-    "over": "26.000"
-   },
-   {
-    "label": "Allan",
-    "hdp": 0.5,
-    "over": "40.000"
-   }
-  ],
   "Stoiximan | Player To Assist": [
    {
-    "label": "Abdukodir Khusanov",
+    "label": "Brandon Thomas-Asante",
     "hdp": 0.5,
-    "over": "7.100"
+    "over": "5.400"
    },
    {
-    "label": "Abdukodir Khusanov",
+    "label": "Brandon Thomas-Asante",
     "hdp": 1.5,
-    "over": "23.000"
+    "over": "21.000"
    },
    {
-    "label": "Ainsley Maitland-Niles",
+    "label": "Dango Ouattara",
     "hdp": 0.5,
-    "over": "6.100"
-   }
-  ],
-  "Stoiximan | Player Passes": [
-   {
-    "label": "Abdukodir Khusanov",
-    "hdp": 66.5,
-    "over": "1.650"
-   },
-   {
-    "label": "Abdukodir Khusanov",
-    "hdp": 71.5,
-    "over": "1.850"
-   },
-   {
-    "label": "Abdukodir Khusanov",
-    "hdp": 76.5,
-    "over": "2.070"
-   }
-  ],
-  "Stoiximan | Goalkeeper Saves": [
-   {
-    "label": "Geronimo Rulli",
-    "hdp": 1.5,
-    "over": "1.240"
-   },
-   {
-    "label": "Geronimo Rulli",
-    "hdp": 2.5,
-    "over": "1.750"
-   },
-   {
-    "label": "Geronimo Rulli",
-    "hdp": 3.5,
-    "over": "2.870"
-   }
-  ],
-  "Stoiximan | Player Tackles": [
-   {
-    "label": "Abdukodir Khusanov",
-    "hdp": 1.5,
-    "over": "1.400"
-   },
-   {
-    "label": "Abdukodir Khusanov",
-    "hdp": 2.5,
-    "over": "2.150"
-   },
-   {
-    "label": "Abdukodir Khusanov",
-    "hdp": 3.5,
-    "over": "3.900"
+    "over": "4.050"
    }
   ],
   "Stoiximan | Player to be Booked": [
    {
-    "label": "Abdukodir Khusanov",
+    "label": "Aurele Amenda",
     "hdp": 0.5,
-    "over": "5.300"
+    "over": "3.700"
    },
    {
-    "label": "Ainsley Maitland-Niles",
+    "label": "Bobby Thomas",
     "hdp": 0.5,
-    "over": "3.350"
+    "over": "5.400"
    },
    {
-    "label": "Allan",
+    "label": "Brandon Thomas-Asante",
     "hdp": 0.5,
-    "over": "5.100"
+    "over": "7.700"
    }
   ],
-  "Stoiximan | Player Shots on Target": [
+  "Stoiximan | Player Passes": [
    {
-    "label": "Abdukodir Khusanov",
-    "hdp": 0.5,
-    "over": "5.100"
+    "label": "Aurele Amenda",
+    "hdp": 42.5,
+    "over": "1.720"
    },
    {
-    "label": "Abdukodir Khusanov",
-    "hdp": 1.5,
-    "over": "20.000"
+    "label": "Aurele Amenda",
+    "hdp": 45.5,
+    "over": "1.880"
    },
    {
-    "label": "Abdukodir Khusanov",
-    "hdp": 2.5,
-    "over": "25.000"
-   }
-  ],
-  "Stoiximan | Player Offsides": [
-   {
-    "label": "Ainsley Maitland-Niles",
-    "hdp": 0.5,
-    "over": "4.650"
-   },
-   {
-    "label": "Ainsley Maitland-Niles",
-    "hdp": 1.5,
-    "over": "18.500"
-   },
-   {
-    "label": "Ainsley Maitland-Niles",
-    "hdp": 2.5,
-    "over": "25.000"
+    "label": "Aurele Amenda",
+    "hdp": 48.5,
+    "over": "2.070"
    }
   ],
   "Stoiximan | Player Shots on Target HT": [
    {
-    "label": "Abdukodir Khusanov",
+    "label": "Aurele Amenda",
     "hdp": 0.5,
-    "over": "7.600"
+    "over": "7.700"
    },
    {
-    "label": "Abdukodir Khusanov",
+    "label": "Aurele Amenda",
     "hdp": 1.5,
     "over": "24.000"
    },
    {
-    "label": "Ainsley Maitland-Niles",
+    "label": "Bobby Thomas",
     "hdp": 0.5,
-    "over": "6.400"
+    "over": "7.100"
    }
   ],
-  "Stoiximan | Player To Be Fouled": [
+  "Stoiximan | Player Tackles": [
    {
-    "label": "Abdukodir Khusanov",
+    "label": "Aurele Amenda",
     "hdp": 0.5,
-    "over": "2.350"
+    "over": "1.440"
    },
    {
-    "label": "Abdukodir Khusanov",
+    "label": "Aurele Amenda",
     "hdp": 1.5,
-    "over": "8.000"
+    "over": "2.770"
    },
    {
-    "label": "Abdukodir Khusanov",
+    "label": "Aurele Amenda",
     "hdp": 2.5,
-    "over": "19.000"
-   }
-  ],
-  "Stoiximan | Player Fouls": [
-   {
-    "label": "Abdukodir Khusanov",
-    "hdp": 0.5,
-    "over": "1.600"
-   },
-   {
-    "label": "Abdukodir Khusanov",
-    "hdp": 1.5,
-    "over": "3.750"
-   },
-   {
-    "label": "Abdukodir Khusanov",
-    "hdp": 2.5,
-    "over": "9.750"
+    "over": "7.000"
    }
   ],
   "Stoiximan | Player Shots HT": [
    {
-    "label": "Abdukodir Khusanov",
+    "label": "Aurele Amenda",
     "hdp": 0.5,
-    "over": "4.200"
+    "over": "3.750"
    },
    {
-    "label": "Abdukodir Khusanov",
+    "label": "Aurele Amenda",
     "hdp": 1.5,
-    "over": "17.500"
+    "over": "15.500"
    },
    {
-    "label": "Abdukodir Khusanov",
+    "label": "Aurele Amenda",
     "hdp": 2.5,
     "over": "24.000"
    }
   ],
+  "Stoiximan | Player to be Sent Off": [
+   {
+    "label": "Aurele Amenda",
+    "hdp": 0.5,
+    "over": "23.000"
+   },
+   {
+    "label": "Bobby Thomas",
+    "hdp": 0.5,
+    "over": "32.000"
+   },
+   {
+    "label": "Brandon Thomas-Asante",
+    "hdp": 0.5,
+    "over": "45.000"
+   }
+  ],
+  "Stoiximan | Player To Be Fouled": [
+   {
+    "label": "Aurele Amenda",
+    "hdp": 0.5,
+    "over": "2.250"
+   },
+   {
+    "label": "Aurele Amenda",
+    "hdp": 1.5,
+    "over": "7.500"
+   },
+   {
+    "label": "Aurele Amenda",
+    "hdp": 2.5,
+    "over": "18.000"
+   }
+  ],
+  "Stoiximan | Player To Score or Assist": [
+   {
+    "label": "Brandon Thomas-Asante",
+    "hdp": 0.5,
+    "over": "2.400"
+   },
+   {
+    "label": "Dango Ouattara",
+    "hdp": 0.5,
+    "over": "2.120"
+   },
+   {
+    "label": "El Hadji Malick Diouf",
+    "hdp": 0.5,
+    "over": "3.950"
+   }
+  ],
+  "Stoiximan | Player Offsides": [
+   {
+    "label": "Brandon Thomas-Asante",
+    "hdp": 0.5,
+    "over": "2.100"
+   },
+   {
+    "label": "Brandon Thomas-Asante",
+    "hdp": 1.5,
+    "over": "6.600"
+   },
+   {
+    "label": "Brandon Thomas-Asante",
+    "hdp": 2.5,
+    "over": "16.500"
+   }
+  ],
+  "Stoiximan | Player Fouls": [
+   {
+    "label": "Aurele Amenda",
+    "hdp": 0.5,
+    "over": "1.320"
+   },
+   {
+    "label": "Aurele Amenda",
+    "hdp": 1.5,
+    "over": "2.420"
+   },
+   {
+    "label": "Aurele Amenda",
+    "hdp": 2.5,
+    "over": "5.700"
+   }
+  ],
+  "Stoiximan | Player Shots on Target": [
+   {
+    "label": "Aurele Amenda",
+    "hdp": 0.5,
+    "over": "5.100"
+   },
+   {
+    "label": "Aurele Amenda",
+    "hdp": 1.5,
+    "over": "20.000"
+   },
+   {
+    "label": "Aurele Amenda",
+    "hdp": 2.5,
+    "over": "25.000"
+   }
+  ],
+  "Stoiximan | Player Shots": [
+   {
+    "label": "Aurele Amenda",
+    "hdp": 0.5,
+    "over": "2.220"
+   },
+   {
+    "label": "Aurele Amenda",
+    "hdp": 1.5,
+    "over": "7.300"
+   },
+   {
+    "label": "Aurele Amenda",
+    "hdp": 2.5,
+    "over": "18.000"
+   }
+  ],
+  "Stoiximan | Goalkeeper Saves": [
+   {
+    "label": "Caoimhin Kelleher",
+    "hdp": 1.5,
+    "over": "1.260"
+   },
+   {
+    "label": "Caoimhin Kelleher",
+    "hdp": 2.5,
+    "over": "1.830"
+   },
+   {
+    "label": "Caoimhin Kelleher",
+    "hdp": 3.5,
+    "over": "3.050"
+   }
+  ],
   "Superbet | Player To Score or Assist": [
    {
-    "label": "Antoine Semenyo",
+    "label": "Antoni Milambo",
     "hdp": 0.5,
-    "over": "1.97"
+    "over": "2.15"
    },
    {
-    "label": "Ayyoub Bouaddi",
+    "label": "Aurele Amenda",
     "hdp": 0.5,
-    "over": "3.90"
+    "over": "6.40"
    },
    {
-    "label": "Brennan Johnson",
+    "label": "Bobby Thomas",
     "hdp": 0.5,
-    "over": "3.05"
+    "over": "7.40"
    }
   ],
   "Superbet | Player to be Booked": [
    {
-    "label": "Antoine Semenyo",
+    "label": "Antoni Milambo",
     "hdp": 0.5,
-    "over": "4.00"
+    "over": "4.55"
    },
    {
-    "label": "Ayyoub Bouaddi",
+    "label": "Aurele Amenda",
     "hdp": 0.5,
-    "over": "4.00"
+    "over": "3.50"
    },
    {
-    "label": "Brennan Johnson",
+    "label": "Bobby Thomas",
     "hdp": 0.5,
-    "over": "3.40"
+    "over": "4.00"
    }
   ]
  },
  "diag": {
-  "generated": "2026-12-29T19:52:07Z",
+  "generated": "2026-12-29T22:41:20Z",
   "errors": [],
   "warnings": [],
   "leagues": [
@@ -283,7 +283,7 @@
     "name": "Premier League",
     "slug": "england-premier-league",
     "found": true,
-    "events_in_api": 130
+    "events_in_api": 127
    },
    {
     "name": "LaLiga",
@@ -318,35 +318,35 @@
   ],
   "bookmakers": {
    "Stoiximan": {
-    "events": 8,
-    "events_with_props": 8,
-    "entries": 9272,
+    "events": 7,
+    "events_with_props": 7,
+    "entries": 8099,
     "unparsed": 0,
     "markets": {
-     "Player Shots": 1489,
-     "Player To Score or Assist": 227,
-     "Player to be Sent Off": 310,
-     "Player To Assist": 459,
-     "Player Passes": 2023,
-     "Goalkeeper Saves": 80,
-     "Player Tackles": 1337,
-     "Player to be Booked": 309,
-     "Player Shots on Target": 974,
-     "Player Offsides": 536,
-     "Player Shots on Target HT": 724,
-     "Player To Be Fouled": 1399,
-     "Player Fouls": 1434,
-     "Player Shots HT": 1083
+     "Player To Assist": 430,
+     "Player to be Booked": 272,
+     "Player Passes": 1771,
+     "Player Shots on Target HT": 634,
+     "Player Tackles": 1170,
+     "Player Shots HT": 945,
+     "Player to be Sent Off": 273,
+     "Player To Be Fouled": 1233,
+     "Player To Score or Assist": 197,
+     "Player Offsides": 431,
+     "Player Fouls": 1260,
+     "Player Shots on Target": 855,
+     "Player Shots": 1309,
+     "Goalkeeper Saves": 70
     }
    },
    "Superbet": {
-    "events": 8,
+    "events": 7,
     "events_with_props": 0,
     "entries": 0,
     "unparsed": 0,
     "markets": {
-     "Player To Score or Assist": 294,
-     "Player to be Booked": 310
+     "Player To Score or Assist": 274,
+     "Player to be Booked": 288
     }
    }
   },
@@ -354,14 +354,17 @@
   "unmatched_players": [
    "Abdul Fatawu Issahaku (Ipswich Town - Chelsea FC)",
    "Ben Broggio (Aston Villa - Liverpool FC)",
-   "Carlos Alcaraz (Everton FC - Manchester City)",
+   "Bendito Mantato (Manchester United - Sunderland AFC)",
+   "Charlie Dinsdale (Manchester United - Sunderland AFC)",
    "Daniel Ballard (Manchester United - Sunderland AFC)",
    "Ellis Reco Simms (Coventry City - Brentford FC)",
+   "Emerson Nwaneri (Fulham FC - Arsenal FC)",
    "Ethan Pinnock (Coventry City - Brentford FC)",
    "Evanilson Barbosa (Crystal Palace - AFC Bournemouth)",
+   "Finn Geragusyan (Manchester United - Sunderland AFC)",
    "Florentino Luis (Ipswich Town - Chelsea FC)",
    "Gustavo Fernandes (Coventry City - Brentford FC)",
-   "Iliman Ndiaye (Everton FC - Manchester City)",
+   "JJ Gabriel (Manchester United - Sunderland AFC)",
    "Jaden Philogene-Bidace (Ipswich Town - Chelsea FC)",
    "Joshua Abe (Aston Villa - Liverpool FC)",
    "Juan Riquelme Angulo Caicedo (Manchester United - Sunderland AFC)",
@@ -370,22 +373,21 @@
    "Luka John Lynch (Aston Villa - Liverpool FC)",
    "Rayan Vitor (Crystal Palace - AFC Bournemouth)",
    "Trevan Sanusi (Newcastle United - Nottingham Forest)",
-   "Tudor Mendel-Idowu (Ipswich Town - Chelsea FC)",
-   "Tyrone Samba (Everton FC - Manchester City)"
+   "Tudor Mendel-Idowu (Ipswich Town - Chelsea FC)"
   ],
   "espn": {
-   "calls": 37,
-   "cached": 594,
+   "calls": 33,
+   "cached": 514,
    "skipped_budget": 0,
    "history_games": 40,
-   "teams": 16,
-   "prev_season_games": 350
+   "teams": 14,
+   "prev_season_games": 324
   },
   "odds_api": {
    "bookmakers_source": "wybór na koncie odds-api.io",
    "calls": 9,
    "remaining": "92",
-   "events": 8
+   "events": 7
   },
   "picks_added": 10
  }
