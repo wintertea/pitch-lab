@@ -5963,11 +5963,67 @@
     10
    ],
    "status": "open"
+  },
+  {
+   "key": "72221554|266599|shots|2.5|o",
+   "created": "2026-12-29T01:03:23Z",
+   "kickoff": "2026-12-29T19:30:00Z",
+   "league": "Premier League",
+   "match": "Tottenham Hotspur - Brighton & Hove Albion",
+   "match_id": "72221554",
+   "espn_event": "401879186",
+   "espn_league": "eng.1",
+   "player": "Mohammed Kudus",
+   "pid": "266599",
+   "stat": "shots",
+   "line": 2.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 3.25,
+   "p": 0.3358,
+   "ev": 0.0914,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    4,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221542|252389|shots|1.5|o",
+   "created": "2026-12-29T01:03:23Z",
+   "kickoff": "2026-12-29T20:15:00Z",
+   "league": "Premier League",
+   "match": "Everton FC - Manchester City",
+   "match_id": "72221542",
+   "espn_event": "401879192",
+   "espn_league": "eng.1",
+   "player": "Kiernan Dewsbury-Hall",
+   "pid": "252389",
+   "stat": "shots",
+   "line": 1.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 2.0,
+   "p": 0.5411,
+   "ev": 0.0822,
+   "cov5": [
+    4,
+    5
+   ],
+   "cov10": [
+    7,
+    10
+   ],
+   "status": "open"
   }
  ],
  "summary": {
-  "total": 200,
-  "open": 11,
+  "total": 202,
+  "open": 13,
   "settled": 175,
   "won": 42,
   "void": 14,
@@ -6009,5 +6065,5 @@
   }
  },
  "tax": 0.12,
- "updated": "2026-12-28T22:18:40Z"
+ "updated": "2026-12-29T01:03:23Z"
 }

@@ -1,6 +1,210 @@
 {
- "generated": "2026-12-28T22:18:40Z",
+ "generated": "2026-12-29T01:03:23Z",
  "samples": {
+  "Stoiximan | Player Shots HT": [
+   {
+    "label": "Alfie Cresswell",
+    "hdp": 0.5,
+    "over": "2.000"
+   },
+   {
+    "label": "Alfie Cresswell",
+    "hdp": 1.5,
+    "over": "6.000"
+   },
+   {
+    "label": "Alfie Cresswell",
+    "hdp": 2.5,
+    "over": "15.500"
+   }
+  ],
+  "Stoiximan | Player to be Sent Off": [
+   {
+    "label": "Alfie Cresswell",
+    "hdp": 0.5,
+    "over": "35.000"
+   },
+   {
+    "label": "Ao Tanaka",
+    "hdp": 0.5,
+    "over": "45.000"
+   },
+   {
+    "label": "Charlie Hughes",
+    "hdp": 0.5,
+    "over": "24.000"
+   }
+  ],
+  "Stoiximan | Player Offsides": [
+   {
+    "label": "Daniel James",
+    "hdp": 0.5,
+    "over": "2.700"
+   },
+   {
+    "label": "Daniel James",
+    "hdp": 1.5,
+    "over": "10.250"
+   },
+   {
+    "label": "Daniel James",
+    "hdp": 2.5,
+    "over": "21.000"
+   }
+  ],
+  "Stoiximan | Player Passes": [
+   {
+    "label": "Alfie Cresswell",
+    "hdp": 69.5,
+    "over": "1.650"
+   },
+   {
+    "label": "Alfie Cresswell",
+    "hdp": 74.5,
+    "over": "1.850"
+   },
+   {
+    "label": "Alfie Cresswell",
+    "hdp": 79.5,
+    "over": "2.070"
+   }
+  ],
+  "Stoiximan | Player To Score or Assist": [
+   {
+    "label": "Alfie Cresswell",
+    "hdp": 0.5,
+    "over": "3.950"
+   },
+   {
+    "label": "Ao Tanaka",
+    "hdp": 0.5,
+    "over": "4.000"
+   },
+   {
+    "label": "Daniel James",
+    "hdp": 0.5,
+    "over": "2.420"
+   }
+  ],
+  "Stoiximan | Player Fouls": [
+   {
+    "label": "Alfie Cresswell",
+    "hdp": 0.5,
+    "over": "1.180"
+   },
+   {
+    "label": "Alfie Cresswell",
+    "hdp": 1.5,
+    "over": "1.900"
+   },
+   {
+    "label": "Alfie Cresswell",
+    "hdp": 2.5,
+    "over": "3.750"
+   }
+  ],
+  "Stoiximan | Player Shots on Target HT": [
+   {
+    "label": "Alfie Cresswell",
+    "hdp": 0.5,
+    "over": "4.500"
+   },
+   {
+    "label": "Alfie Cresswell",
+    "hdp": 1.5,
+    "over": "18.500"
+   },
+   {
+    "label": "Alfie Cresswell",
+    "hdp": 2.5,
+    "over": "24.000"
+   }
+  ],
+  "Stoiximan | Player Tackles": [
+   {
+    "label": "Alfie Cresswell",
+    "hdp": 1.5,
+    "over": "1.420"
+   },
+   {
+    "label": "Alfie Cresswell",
+    "hdp": 2.5,
+    "over": "2.200"
+   },
+   {
+    "label": "Alfie Cresswell",
+    "hdp": 3.5,
+    "over": "4.050"
+   }
+  ],
+  "Stoiximan | Goalkeeper Saves": [
+   {
+    "label": "James Trafford",
+    "hdp": 1.5,
+    "over": "1.340"
+   },
+   {
+    "label": "James Trafford",
+    "hdp": 2.5,
+    "over": "2.020"
+   },
+   {
+    "label": "James Trafford",
+    "hdp": 3.5,
+    "over": "3.600"
+   }
+  ],
+  "Stoiximan | Player To Assist": [
+   {
+    "label": "Alfie Cresswell",
+    "hdp": 0.5,
+    "over": "5.600"
+   },
+   {
+    "label": "Alfie Cresswell",
+    "hdp": 1.5,
+    "over": "21.000"
+   },
+   {
+    "label": "Ao Tanaka",
+    "hdp": 0.5,
+    "over": "5.500"
+   }
+  ],
+  "Stoiximan | Player Shots": [
+   {
+    "label": "Alfie Cresswell",
+    "hdp": 0.5,
+    "over": "1.290"
+   },
+   {
+    "label": "Alfie Cresswell",
+    "hdp": 1.5,
+    "over": "2.320"
+   },
+   {
+    "label": "Alfie Cresswell",
+    "hdp": 2.5,
+    "over": "5.300"
+   }
+  ],
+  "Stoiximan | Player to be Booked": [
+   {
+    "label": "Alfie Cresswell",
+    "hdp": 0.5,
+    "over": "4.100"
+   },
+   {
+    "label": "Ao Tanaka",
+    "hdp": 0.5,
+    "over": "5.800"
+   },
+   {
+    "label": "Charlie Hughes",
+    "hdp": 0.5,
+    "over": "3.100"
+   }
+  ],
   "Stoiximan | Player To Be Fouled": [
    {
     "label": "Alfie Cresswell",
@@ -35,208 +239,21 @@
     "over": "21.000"
    }
   ],
-  "Stoiximan | Player Shots on Target HT": [
+  "Superbet | Player to be Booked": [
    {
-    "label": "Alfie Cresswell",
+    "label": "Abdulkadir Omur",
     "hdp": 0.5,
-    "over": "4.500"
+    "over": "3.50"
    },
    {
-    "label": "Alfie Cresswell",
-    "hdp": 1.5,
-    "over": "18.500"
-   },
-   {
-    "label": "Alfie Cresswell",
-    "hdp": 2.5,
-    "over": "24.000"
-   }
-  ],
-  "Stoiximan | Player Passes": [
-   {
-    "label": "Alfie Cresswell",
-    "hdp": 69.5,
-    "over": "1.650"
-   },
-   {
-    "label": "Alfie Cresswell",
-    "hdp": 74.5,
-    "over": "1.850"
-   },
-   {
-    "label": "Alfie Cresswell",
-    "hdp": 79.5,
-    "over": "2.070"
-   }
-  ],
-  "Stoiximan | Player Shots HT": [
-   {
-    "label": "Alfie Cresswell",
+    "label": "Anton Stach",
     "hdp": 0.5,
-    "over": "2.000"
-   },
-   {
-    "label": "Alfie Cresswell",
-    "hdp": 1.5,
-    "over": "6.000"
-   },
-   {
-    "label": "Alfie Cresswell",
-    "hdp": 2.5,
-    "over": "15.500"
-   }
-  ],
-  "Stoiximan | Player Offsides": [
-   {
-    "label": "Daniel James",
-    "hdp": 0.5,
-    "over": "2.700"
-   },
-   {
-    "label": "Daniel James",
-    "hdp": 1.5,
-    "over": "10.250"
-   },
-   {
-    "label": "Daniel James",
-    "hdp": 2.5,
-    "over": "21.000"
-   }
-  ],
-  "Stoiximan | Player To Assist": [
-   {
-    "label": "Alfie Cresswell",
-    "hdp": 0.5,
-    "over": "5.600"
-   },
-   {
-    "label": "Alfie Cresswell",
-    "hdp": 1.5,
-    "over": "21.000"
+    "over": "4.80"
    },
    {
     "label": "Ao Tanaka",
     "hdp": 0.5,
-    "over": "5.500"
-   }
-  ],
-  "Stoiximan | Player To Score or Assist": [
-   {
-    "label": "Alfie Cresswell",
-    "hdp": 0.5,
-    "over": "3.950"
-   },
-   {
-    "label": "Ao Tanaka",
-    "hdp": 0.5,
-    "over": "4.000"
-   },
-   {
-    "label": "Daniel James",
-    "hdp": 0.5,
-    "over": "2.420"
-   }
-  ],
-  "Stoiximan | Player to be Sent Off": [
-   {
-    "label": "Alfie Cresswell",
-    "hdp": 0.5,
-    "over": "35.000"
-   },
-   {
-    "label": "Ao Tanaka",
-    "hdp": 0.5,
-    "over": "45.000"
-   },
-   {
-    "label": "Charlie Hughes",
-    "hdp": 0.5,
-    "over": "24.000"
-   }
-  ],
-  "Stoiximan | Player to be Booked": [
-   {
-    "label": "Alfie Cresswell",
-    "hdp": 0.5,
-    "over": "4.050"
-   },
-   {
-    "label": "Ao Tanaka",
-    "hdp": 0.5,
-    "over": "5.800"
-   },
-   {
-    "label": "Charlie Hughes",
-    "hdp": 0.5,
-    "over": "3.150"
-   }
-  ],
-  "Stoiximan | Player Fouls": [
-   {
-    "label": "Alfie Cresswell",
-    "hdp": 0.5,
-    "over": "1.180"
-   },
-   {
-    "label": "Alfie Cresswell",
-    "hdp": 1.5,
-    "over": "1.900"
-   },
-   {
-    "label": "Alfie Cresswell",
-    "hdp": 2.5,
-    "over": "3.750"
-   }
-  ],
-  "Stoiximan | Player Tackles": [
-   {
-    "label": "Alfie Cresswell",
-    "hdp": 1.5,
-    "over": "1.420"
-   },
-   {
-    "label": "Alfie Cresswell",
-    "hdp": 2.5,
-    "over": "2.200"
-   },
-   {
-    "label": "Alfie Cresswell",
-    "hdp": 3.5,
-    "over": "4.050"
-   }
-  ],
-  "Stoiximan | Goalkeeper Saves": [
-   {
-    "label": "James Trafford",
-    "hdp": 1.5,
-    "over": "1.340"
-   },
-   {
-    "label": "James Trafford",
-    "hdp": 2.5,
-    "over": "2.050"
-   },
-   {
-    "label": "James Trafford",
-    "hdp": 3.5,
-    "over": "3.600"
-   }
-  ],
-  "Stoiximan | Player Shots": [
-   {
-    "label": "Alfie Cresswell",
-    "hdp": 0.5,
-    "over": "1.290"
-   },
-   {
-    "label": "Alfie Cresswell",
-    "hdp": 1.5,
-    "over": "2.320"
-   },
-   {
-    "label": "Alfie Cresswell",
-    "hdp": 2.5,
-    "over": "5.300"
+    "over": "4.45"
    }
   ],
   "Superbet | Player To Score or Assist": [
@@ -255,27 +272,10 @@
     "hdp": 0.5,
     "over": "3.45"
    }
-  ],
-  "Superbet | Player to be Booked": [
-   {
-    "label": "Abdulkadir Omur",
-    "hdp": 0.5,
-    "over": "3.45"
-   },
-   {
-    "label": "Anton Stach",
-    "hdp": 0.5,
-    "over": "4.80"
-   },
-   {
-    "label": "Ao Tanaka",
-    "hdp": 0.5,
-    "over": "4.45"
-   }
   ]
  },
  "diag": {
-  "generated": "2026-12-28T22:18:40Z",
+  "generated": "2026-12-29T01:03:23Z",
   "errors": [],
   "warnings": [],
   "leagues": [
@@ -320,23 +320,23 @@
    "Stoiximan": {
     "events": 10,
     "events_with_props": 10,
-    "entries": 11815,
+    "entries": 11594,
     "unparsed": 0,
     "markets": {
-     "Player To Be Fouled": 1806,
-     "Player Shots on Target": 1246,
-     "Player Shots on Target HT": 919,
-     "Player Passes": 2583,
-     "Player Shots HT": 1389,
-     "Player Offsides": 615,
-     "Player To Assist": 620,
-     "Player To Score or Assist": 282,
-     "Player to be Sent Off": 389,
-     "Player to be Booked": 389,
-     "Player Fouls": 1841,
-     "Player Tackles": 1713,
-     "Goalkeeper Saves": 95,
-     "Player Shots": 1916
+     "Player Shots HT": 1363,
+     "Player to be Sent Off": 383,
+     "Player Offsides": 604,
+     "Player Passes": 2541,
+     "Player To Score or Assist": 277,
+     "Player Fouls": 1804,
+     "Player Shots on Target HT": 900,
+     "Player Tackles": 1678,
+     "Goalkeeper Saves": 100,
+     "Player To Assist": 609,
+     "Player Shots": 1878,
+     "Player to be Booked": 383,
+     "Player To Be Fouled": 1768,
+     "Player Shots on Target": 1221
     }
    },
    "Superbet": {
@@ -345,8 +345,8 @@
     "entries": 0,
     "unparsed": 0,
     "markets": {
-     "Player To Score or Assist": 393,
-     "Player to be Booked": 413
+     "Player to be Booked": 413,
+     "Player To Score or Assist": 393
     }
    }
   },
@@ -369,7 +369,6 @@
    "Harry Byrne (Tottenham Hotspur - Brighton & Hove Albion)",
    "Iliman Ndiaye (Everton FC - Manchester City)",
    "JJ Gabriel (Manchester United - Sunderland AFC)",
-   "Jack Grealish (Everton FC - Manchester City)",
    "Jaden Philogene-Bidace (Ipswich Town - Chelsea FC)",
    "Joshua Abe (Aston Villa - Liverpool FC)",
    "Juan Riquelme Angulo Caicedo (Manchester United - Sunderland AFC)",
@@ -397,6 +396,6 @@
    "remaining": "92",
    "events": 10
   },
-  "picks_added": 5
+  "picks_added": 2
  }
 }
