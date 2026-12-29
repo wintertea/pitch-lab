@@ -6299,11 +6299,291 @@
     7
    ],
    "status": "open"
+  },
+  {
+   "key": "72221552|307114|fouls|2.5|o",
+   "created": "2026-12-29T19:52:07Z",
+   "kickoff": "2026-12-30T19:30:00Z",
+   "league": "Premier League",
+   "match": "Newcastle United - Nottingham Forest",
+   "match_id": "72221552",
+   "espn_event": "401879187",
+   "espn_league": "eng.1",
+   "player": "Liam Delap",
+   "pid": "307114",
+   "stat": "fouls",
+   "line": 2.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 3.45,
+   "p": 0.3716,
+   "ev": 0.282,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    6,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221552|198138|offsides|0.5|o",
+   "created": "2026-12-29T19:52:07Z",
+   "kickoff": "2026-12-30T19:30:00Z",
+   "league": "Premier League",
+   "match": "Newcastle United - Nottingham Forest",
+   "match_id": "72221552",
+   "espn_event": "401879187",
+   "espn_league": "eng.1",
+   "player": "Dan Burn",
+   "pid": "198138",
+   "stat": "offsides",
+   "line": 0.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 4.3,
+   "p": 0.2967,
+   "ev": 0.2758,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    4,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221538|275599|saves|3.5|o",
+   "created": "2026-12-29T19:52:07Z",
+   "kickoff": "2026-12-30T19:30:00Z",
+   "league": "Premier League",
+   "match": "Coventry City - Brentford FC",
+   "match_id": "72221538",
+   "espn_event": "401878730",
+   "espn_league": "eng.1",
+   "player": "Caoimhín Kelleher",
+   "pid": "275599",
+   "stat": "saves",
+   "line": 3.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 3.05,
+   "p": 0.4021,
+   "ev": 0.2264,
+   "cov5": [
+    4,
+    5
+   ],
+   "cov10": [
+    5,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221544|263110|fouled|2.5|o",
+   "created": "2026-12-29T19:52:07Z",
+   "kickoff": "2026-12-30T19:30:00Z",
+   "league": "Premier League",
+   "match": "Fulham FC - Arsenal FC",
+   "match_id": "72221544",
+   "espn_event": "401879191",
+   "espn_league": "eng.1",
+   "player": "Calvin Bassey",
+   "pid": "263110",
+   "stat": "fouled",
+   "line": 2.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 3.5,
+   "p": 0.3432,
+   "ev": 0.2012,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    5,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221538|256015|fouled|2.5|o",
+   "created": "2026-12-29T19:52:07Z",
+   "kickoff": "2026-12-30T19:30:00Z",
+   "league": "Premier League",
+   "match": "Coventry City - Brentford FC",
+   "match_id": "72221538",
+   "espn_event": "401878730",
+   "espn_league": "eng.1",
+   "player": "Victor Torp",
+   "pid": "256015",
+   "stat": "fouled",
+   "line": 2.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 3.85,
+   "p": 0.309,
+   "ev": 0.1897,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    3,
+    8
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221540|234172|saves|4.5|o",
+   "created": "2026-12-29T19:52:07Z",
+   "kickoff": "2026-12-30T19:30:00Z",
+   "league": "Premier League",
+   "match": "Crystal Palace - AFC Bournemouth",
+   "match_id": "72221540",
+   "espn_event": "401879193",
+   "espn_league": "eng.1",
+   "player": "Dean Henderson",
+   "pid": "234172",
+   "stat": "saves",
+   "line": 4.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 3.05,
+   "p": 0.3855,
+   "ev": 0.1758,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    6,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221550|410687|sot|0.5|o",
+   "created": "2026-12-29T19:52:07Z",
+   "kickoff": "2026-12-30T19:30:00Z",
+   "league": "Premier League",
+   "match": "Manchester United - Sunderland AFC",
+   "match_id": "72221550",
+   "espn_event": "401879188",
+   "espn_league": "eng.1",
+   "player": "Jules Ahoka",
+   "pid": "410687",
+   "stat": "sot",
+   "line": 0.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 3.1,
+   "p": 0.3737,
+   "ev": 0.1585,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    4,
+    8
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221550|328466|fouled|1.5|o",
+   "created": "2026-12-29T19:52:07Z",
+   "kickoff": "2026-12-30T19:30:00Z",
+   "league": "Premier League",
+   "match": "Manchester United - Sunderland AFC",
+   "match_id": "72221550",
+   "espn_event": "401879188",
+   "espn_league": "eng.1",
+   "player": "Kobbie Mainoo",
+   "pid": "328466",
+   "stat": "fouled",
+   "line": 1.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 3.5,
+   "p": 0.3296,
+   "ev": 0.1536,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    3,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221544|263110|fouled|1.5|o",
+   "created": "2026-12-29T19:52:07Z",
+   "kickoff": "2026-12-30T19:30:00Z",
+   "league": "Premier League",
+   "match": "Fulham FC - Arsenal FC",
+   "match_id": "72221544",
+   "espn_event": "401879191",
+   "espn_league": "eng.1",
+   "player": "Calvin Bassey",
+   "pid": "263110",
+   "stat": "fouled",
+   "line": 1.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 1.82,
+   "p": 0.6262,
+   "ev": 0.1397,
+   "cov5": [
+    5,
+    5
+   ],
+   "cov10": [
+    9,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221548|283086|fouled|1.5|o",
+   "created": "2026-12-29T19:52:07Z",
+   "kickoff": "2026-12-30T20:15:00Z",
+   "league": "Premier League",
+   "match": "Ipswich Town - Chelsea FC",
+   "match_id": "72221548",
+   "espn_event": "401879189",
+   "espn_league": "eng.1",
+   "player": "Leif Davis",
+   "pid": "283086",
+   "stat": "fouled",
+   "line": 1.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 3.65,
+   "p": 0.3106,
+   "ev": 0.1337,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    4,
+    10
+   ],
+   "status": "open"
   }
  ],
  "summary": {
-  "total": 212,
-  "open": 23,
+  "total": 222,
+  "open": 33,
   "settled": 175,
   "won": 42,
   "void": 14,
@@ -6345,5 +6625,5 @@
   }
  },
  "tax": 0.12,
- "updated": "2026-12-29T14:53:45Z"
+ "updated": "2026-12-29T19:52:07Z"
 }

@@ -1,281 +1,281 @@
 {
- "generated": "2026-12-29T14:53:45Z",
+ "generated": "2026-12-29T19:52:07Z",
  "samples": {
-  "Stoiximan | Player To Assist": [
-   {
-    "label": "Alfie Cresswell",
-    "hdp": 0.5,
-    "over": "5.600"
-   },
-   {
-    "label": "Alfie Cresswell",
-    "hdp": 1.5,
-    "over": "21.000"
-   },
-   {
-    "label": "Ao Tanaka",
-    "hdp": 0.5,
-    "over": "5.500"
-   }
-  ],
-  "Stoiximan | Player To Be Fouled": [
-   {
-    "label": "Alfie Cresswell",
-    "hdp": 0.5,
-    "over": "1.290"
-   },
-   {
-    "label": "Alfie Cresswell",
-    "hdp": 1.5,
-    "over": "2.350"
-   },
-   {
-    "label": "Alfie Cresswell",
-    "hdp": 2.5,
-    "over": "5.300"
-   }
-  ],
-  "Stoiximan | Player Shots on Target HT": [
-   {
-    "label": "Alfie Cresswell",
-    "hdp": 0.5,
-    "over": "4.600"
-   },
-   {
-    "label": "Alfie Cresswell",
-    "hdp": 1.5,
-    "over": "18.500"
-   },
-   {
-    "label": "Alfie Cresswell",
-    "hdp": 2.5,
-    "over": "25.000"
-   }
-  ],
-  "Stoiximan | Player Shots HT": [
-   {
-    "label": "Alfie Cresswell",
-    "hdp": 0.5,
-    "over": "1.980"
-   },
-   {
-    "label": "Alfie Cresswell",
-    "hdp": 1.5,
-    "over": "5.800"
-   },
-   {
-    "label": "Alfie Cresswell",
-    "hdp": 2.5,
-    "over": "15.000"
-   }
-  ],
-  "Stoiximan | Player Shots on Target": [
-   {
-    "label": "Alfie Cresswell",
-    "hdp": 0.5,
-    "over": "2.670"
-   },
-   {
-    "label": "Alfie Cresswell",
-    "hdp": 1.5,
-    "over": "10.000"
-   },
-   {
-    "label": "Alfie Cresswell",
-    "hdp": 2.5,
-    "over": "21.000"
-   }
-  ],
-  "Stoiximan | Goalkeeper Saves": [
-   {
-    "label": "James Trafford",
-    "hdp": 1.5,
-    "over": "1.220"
-   },
-   {
-    "label": "James Trafford",
-    "hdp": 2.5,
-    "over": "1.700"
-   },
-   {
-    "label": "James Trafford",
-    "hdp": 3.5,
-    "over": "2.720"
-   }
-  ],
-  "Stoiximan | Player Passes": [
-   {
-    "label": "Alfie Cresswell",
-    "hdp": 69.5,
-    "over": "1.650"
-   },
-   {
-    "label": "Alfie Cresswell",
-    "hdp": 74.5,
-    "over": "1.850"
-   },
-   {
-    "label": "Alfie Cresswell",
-    "hdp": 79.5,
-    "over": "2.070"
-   }
-  ],
-  "Stoiximan | Player to be Booked": [
-   {
-    "label": "Alfie Cresswell",
-    "hdp": 0.5,
-    "over": "4.050"
-   },
-   {
-    "label": "Ao Tanaka",
-    "hdp": 0.5,
-    "over": "5.600"
-   },
-   {
-    "label": "Charlie Hughes",
-    "hdp": 0.5,
-    "over": "3.750"
-   }
-  ],
-  "Stoiximan | Player Offsides": [
-   {
-    "label": "Daniel James",
-    "hdp": 0.5,
-    "over": "2.700"
-   },
-   {
-    "label": "Daniel James",
-    "hdp": 1.5,
-    "over": "10.250"
-   },
-   {
-    "label": "Daniel James",
-    "hdp": 2.5,
-    "over": "21.000"
-   }
-  ],
   "Stoiximan | Player Shots": [
    {
-    "label": "Alfie Cresswell",
+    "label": "Abdukodir Khusanov",
     "hdp": 0.5,
-    "over": "1.280"
+    "over": "2.500"
    },
    {
-    "label": "Alfie Cresswell",
+    "label": "Abdukodir Khusanov",
     "hdp": 1.5,
-    "over": "2.270"
+    "over": "9.000"
    },
    {
-    "label": "Alfie Cresswell",
+    "label": "Abdukodir Khusanov",
     "hdp": 2.5,
-    "over": "5.100"
-   }
-  ],
-  "Stoiximan | Player Fouls": [
-   {
-    "label": "Alfie Cresswell",
-    "hdp": 0.5,
-    "over": "1.180"
-   },
-   {
-    "label": "Alfie Cresswell",
-    "hdp": 1.5,
-    "over": "1.900"
-   },
-   {
-    "label": "Alfie Cresswell",
-    "hdp": 2.5,
-    "over": "3.750"
-   }
-  ],
-  "Stoiximan | Player to be Sent Off": [
-   {
-    "label": "Alfie Cresswell",
-    "hdp": 0.5,
-    "over": "35.000"
-   },
-   {
-    "label": "Ao Tanaka",
-    "hdp": 0.5,
-    "over": "45.000"
-   },
-   {
-    "label": "Charlie Hughes",
-    "hdp": 0.5,
-    "over": "28.000"
+    "over": "20.000"
    }
   ],
   "Stoiximan | Player To Score or Assist": [
    {
-    "label": "Alfie Cresswell",
+    "label": "Abdukodir Khusanov",
     "hdp": 0.5,
-    "over": "3.950"
+    "over": "5.500"
    },
    {
-    "label": "Ao Tanaka",
+    "label": "Ainsley Maitland-Niles",
     "hdp": 0.5,
-    "over": "4.150"
+    "over": "5.000"
    },
    {
-    "label": "Daniel James",
+    "label": "Allan",
     "hdp": 0.5,
-    "over": "2.420"
+    "over": "2.570"
+   }
+  ],
+  "Stoiximan | Player to be Sent Off": [
+   {
+    "label": "Abdukodir Khusanov",
+    "hdp": 0.5,
+    "over": "40.000"
+   },
+   {
+    "label": "Ainsley Maitland-Niles",
+    "hdp": 0.5,
+    "over": "26.000"
+   },
+   {
+    "label": "Allan",
+    "hdp": 0.5,
+    "over": "40.000"
+   }
+  ],
+  "Stoiximan | Player To Assist": [
+   {
+    "label": "Abdukodir Khusanov",
+    "hdp": 0.5,
+    "over": "7.100"
+   },
+   {
+    "label": "Abdukodir Khusanov",
+    "hdp": 1.5,
+    "over": "23.000"
+   },
+   {
+    "label": "Ainsley Maitland-Niles",
+    "hdp": 0.5,
+    "over": "6.100"
+   }
+  ],
+  "Stoiximan | Player Passes": [
+   {
+    "label": "Abdukodir Khusanov",
+    "hdp": 66.5,
+    "over": "1.650"
+   },
+   {
+    "label": "Abdukodir Khusanov",
+    "hdp": 71.5,
+    "over": "1.850"
+   },
+   {
+    "label": "Abdukodir Khusanov",
+    "hdp": 76.5,
+    "over": "2.070"
+   }
+  ],
+  "Stoiximan | Goalkeeper Saves": [
+   {
+    "label": "Geronimo Rulli",
+    "hdp": 1.5,
+    "over": "1.240"
+   },
+   {
+    "label": "Geronimo Rulli",
+    "hdp": 2.5,
+    "over": "1.750"
+   },
+   {
+    "label": "Geronimo Rulli",
+    "hdp": 3.5,
+    "over": "2.870"
    }
   ],
   "Stoiximan | Player Tackles": [
    {
-    "label": "Alfie Cresswell",
+    "label": "Abdukodir Khusanov",
     "hdp": 1.5,
-    "over": "1.420"
+    "over": "1.400"
    },
    {
-    "label": "Alfie Cresswell",
+    "label": "Abdukodir Khusanov",
     "hdp": 2.5,
-    "over": "2.200"
+    "over": "2.150"
    },
    {
-    "label": "Alfie Cresswell",
+    "label": "Abdukodir Khusanov",
     "hdp": 3.5,
-    "over": "4.050"
+    "over": "3.900"
    }
   ],
-  "Superbet | Player to be Booked": [
+  "Stoiximan | Player to be Booked": [
    {
-    "label": "Abdulkadir Omur",
+    "label": "Abdukodir Khusanov",
     "hdp": 0.5,
-    "over": "3.45"
+    "over": "5.300"
    },
    {
-    "label": "Anton Stach",
+    "label": "Ainsley Maitland-Niles",
     "hdp": 0.5,
-    "over": "4.40"
+    "over": "3.350"
    },
    {
-    "label": "Ao Tanaka",
+    "label": "Allan",
     "hdp": 0.5,
-    "over": "4.20"
+    "over": "5.100"
+   }
+  ],
+  "Stoiximan | Player Shots on Target": [
+   {
+    "label": "Abdukodir Khusanov",
+    "hdp": 0.5,
+    "over": "5.100"
+   },
+   {
+    "label": "Abdukodir Khusanov",
+    "hdp": 1.5,
+    "over": "20.000"
+   },
+   {
+    "label": "Abdukodir Khusanov",
+    "hdp": 2.5,
+    "over": "25.000"
+   }
+  ],
+  "Stoiximan | Player Offsides": [
+   {
+    "label": "Ainsley Maitland-Niles",
+    "hdp": 0.5,
+    "over": "4.650"
+   },
+   {
+    "label": "Ainsley Maitland-Niles",
+    "hdp": 1.5,
+    "over": "18.500"
+   },
+   {
+    "label": "Ainsley Maitland-Niles",
+    "hdp": 2.5,
+    "over": "25.000"
+   }
+  ],
+  "Stoiximan | Player Shots on Target HT": [
+   {
+    "label": "Abdukodir Khusanov",
+    "hdp": 0.5,
+    "over": "7.600"
+   },
+   {
+    "label": "Abdukodir Khusanov",
+    "hdp": 1.5,
+    "over": "24.000"
+   },
+   {
+    "label": "Ainsley Maitland-Niles",
+    "hdp": 0.5,
+    "over": "6.400"
+   }
+  ],
+  "Stoiximan | Player To Be Fouled": [
+   {
+    "label": "Abdukodir Khusanov",
+    "hdp": 0.5,
+    "over": "2.350"
+   },
+   {
+    "label": "Abdukodir Khusanov",
+    "hdp": 1.5,
+    "over": "8.000"
+   },
+   {
+    "label": "Abdukodir Khusanov",
+    "hdp": 2.5,
+    "over": "19.000"
+   }
+  ],
+  "Stoiximan | Player Fouls": [
+   {
+    "label": "Abdukodir Khusanov",
+    "hdp": 0.5,
+    "over": "1.600"
+   },
+   {
+    "label": "Abdukodir Khusanov",
+    "hdp": 1.5,
+    "over": "3.750"
+   },
+   {
+    "label": "Abdukodir Khusanov",
+    "hdp": 2.5,
+    "over": "9.750"
+   }
+  ],
+  "Stoiximan | Player Shots HT": [
+   {
+    "label": "Abdukodir Khusanov",
+    "hdp": 0.5,
+    "over": "4.200"
+   },
+   {
+    "label": "Abdukodir Khusanov",
+    "hdp": 1.5,
+    "over": "17.500"
+   },
+   {
+    "label": "Abdukodir Khusanov",
+    "hdp": 2.5,
+    "over": "24.000"
    }
   ],
   "Superbet | Player To Score or Assist": [
    {
-    "label": "Abdulkadir Omur",
+    "label": "Antoine Semenyo",
     "hdp": 0.5,
-    "over": "4.30"
+    "over": "1.97"
    },
    {
-    "label": "Anton Stach",
+    "label": "Ayyoub Bouaddi",
     "hdp": 0.5,
-    "over": "2.87"
+    "over": "3.90"
    },
    {
-    "label": "Ao Tanaka",
+    "label": "Brennan Johnson",
     "hdp": 0.5,
-    "over": "3.50"
+    "over": "3.05"
+   }
+  ],
+  "Superbet | Player to be Booked": [
+   {
+    "label": "Antoine Semenyo",
+    "hdp": 0.5,
+    "over": "4.00"
+   },
+   {
+    "label": "Ayyoub Bouaddi",
+    "hdp": 0.5,
+    "over": "4.00"
+   },
+   {
+    "label": "Brennan Johnson",
+    "hdp": 0.5,
+    "over": "3.40"
    }
   ]
  },
  "diag": {
-  "generated": "2026-12-29T14:53:45Z",
+  "generated": "2026-12-29T19:52:07Z",
   "errors": [],
   "warnings": [],
   "leagues": [
@@ -318,74 +318,74 @@
   ],
   "bookmakers": {
    "Stoiximan": {
-    "events": 10,
-    "events_with_props": 10,
-    "entries": 10023,
+    "events": 8,
+    "events_with_props": 8,
+    "entries": 9272,
     "unparsed": 0,
     "markets": {
-     "Player To Assist": 531,
-     "Player To Be Fouled": 1434,
-     "Player Shots on Target HT": 909,
-     "Player Shots HT": 1374,
-     "Player Shots on Target": 1199,
-     "Goalkeeper Saves": 95,
-     "Player Passes": 2541,
-     "Player to be Booked": 382,
-     "Player Offsides": 512,
-     "Player Shots": 1705,
-     "Player Fouls": 1231,
-     "Player to be Sent Off": 383,
-     "Player To Score or Assist": 278,
-     "Player Tackles": 1306
+     "Player Shots": 1489,
+     "Player To Score or Assist": 227,
+     "Player to be Sent Off": 310,
+     "Player To Assist": 459,
+     "Player Passes": 2023,
+     "Goalkeeper Saves": 80,
+     "Player Tackles": 1337,
+     "Player to be Booked": 309,
+     "Player Shots on Target": 974,
+     "Player Offsides": 536,
+     "Player Shots on Target HT": 724,
+     "Player To Be Fouled": 1399,
+     "Player Fouls": 1434,
+     "Player Shots HT": 1083
     }
    },
    "Superbet": {
-    "events": 10,
+    "events": 8,
     "events_with_props": 0,
     "entries": 0,
     "unparsed": 0,
     "markets": {
-     "Player to be Booked": 412,
-     "Player To Score or Assist": 392
+     "Player To Score or Assist": 294,
+     "Player to be Booked": 310
     }
    }
   },
   "unmatched_events": [],
   "unmatched_players": [
    "Abdul Fatawu Issahaku (Ipswich Town - Chelsea FC)",
+   "Ben Broggio (Aston Villa - Liverpool FC)",
    "Carlos Alcaraz (Everton FC - Manchester City)",
    "Daniel Ballard (Manchester United - Sunderland AFC)",
    "Ellis Reco Simms (Coventry City - Brentford FC)",
    "Ethan Pinnock (Coventry City - Brentford FC)",
    "Evanilson Barbosa (Crystal Palace - AFC Bournemouth)",
    "Florentino Luis (Ipswich Town - Chelsea FC)",
-   "Freddie Lane (Hull City - Leeds United)",
    "Gustavo Fernandes (Coventry City - Brentford FC)",
-   "Harry Byrne (Tottenham Hotspur - Brighton & Hove Albion)",
    "Iliman Ndiaye (Everton FC - Manchester City)",
    "Jaden Philogene-Bidace (Ipswich Town - Chelsea FC)",
+   "Joshua Abe (Aston Villa - Liverpool FC)",
    "Juan Riquelme Angulo Caicedo (Manchester United - Sunderland AFC)",
    "Julian Araujo (Crystal Palace - AFC Bournemouth)",
    "Kaye Furo (Coventry City - Brentford FC)",
-   "Miracle Adewole (Tottenham Hotspur - Brighton & Hove Albion)",
+   "Luka John Lynch (Aston Villa - Liverpool FC)",
    "Rayan Vitor (Crystal Palace - AFC Bournemouth)",
-   "Reiss Elliott-Parris (Tottenham Hotspur - Brighton & Hove Albion)",
+   "Trevan Sanusi (Newcastle United - Nottingham Forest)",
    "Tudor Mendel-Idowu (Ipswich Town - Chelsea FC)",
    "Tyrone Samba (Everton FC - Manchester City)"
   ],
   "espn": {
-   "calls": 45,
-   "cached": 731,
+   "calls": 37,
+   "cached": 594,
    "skipped_budget": 0,
    "history_games": 40,
-   "teams": 20,
-   "prev_season_games": 374
+   "teams": 16,
+   "prev_season_games": 350
   },
   "odds_api": {
    "bookmakers_source": "wybór na koncie odds-api.io",
    "calls": 9,
    "remaining": "92",
-   "events": 10
+   "events": 8
   },
   "picks_added": 10
  }
