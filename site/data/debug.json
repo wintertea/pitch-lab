@@ -1,6 +1,40 @@
 {
- "generated": "2026-12-29T22:41:20Z",
+ "generated": "2026-12-30T14:04:00Z",
  "samples": {
+  "Stoiximan | Player Shots": [
+   {
+    "label": "Aurele Amenda",
+    "hdp": 0.5,
+    "over": "2.220"
+   },
+   {
+    "label": "Aurele Amenda",
+    "hdp": 1.5,
+    "over": "7.300"
+   },
+   {
+    "label": "Aurele Amenda",
+    "hdp": 2.5,
+    "over": "18.000"
+   }
+  ],
+  "Stoiximan | Player Shots on Target HT": [
+   {
+    "label": "Aurele Amenda",
+    "hdp": 0.5,
+    "over": "7.700"
+   },
+   {
+    "label": "Aurele Amenda",
+    "hdp": 1.5,
+    "over": "24.000"
+   },
+   {
+    "label": "Bobby Thomas",
+    "hdp": 0.5,
+    "over": "7.200"
+   }
+  ],
   "Stoiximan | Player To Assist": [
    {
     "label": "Brandon Thomas-Asante",
@@ -16,23 +50,6 @@
     "label": "Dango Ouattara",
     "hdp": 0.5,
     "over": "4.050"
-   }
-  ],
-  "Stoiximan | Player to be Booked": [
-   {
-    "label": "Aurele Amenda",
-    "hdp": 0.5,
-    "over": "3.700"
-   },
-   {
-    "label": "Bobby Thomas",
-    "hdp": 0.5,
-    "over": "5.400"
-   },
-   {
-    "label": "Brandon Thomas-Asante",
-    "hdp": 0.5,
-    "over": "7.700"
    }
   ],
   "Stoiximan | Player Passes": [
@@ -52,21 +69,21 @@
     "over": "2.070"
    }
   ],
-  "Stoiximan | Player Shots on Target HT": [
+  "Stoiximan | Player to be Sent Off": [
    {
     "label": "Aurele Amenda",
     "hdp": 0.5,
-    "over": "7.700"
-   },
-   {
-    "label": "Aurele Amenda",
-    "hdp": 1.5,
-    "over": "24.000"
+    "over": "26.000"
    },
    {
     "label": "Bobby Thomas",
     "hdp": 0.5,
-    "over": "7.100"
+    "over": "35.000"
+   },
+   {
+    "label": "Brandon Thomas-Asante",
+    "hdp": 0.5,
+    "over": "45.000"
    }
   ],
   "Stoiximan | Player Tackles": [
@@ -86,6 +103,23 @@
     "over": "7.000"
    }
   ],
+  "Stoiximan | Player Fouls": [
+   {
+    "label": "Aurele Amenda",
+    "hdp": 0.5,
+    "over": "1.320"
+   },
+   {
+    "label": "Aurele Amenda",
+    "hdp": 1.5,
+    "over": "2.500"
+   },
+   {
+    "label": "Aurele Amenda",
+    "hdp": 2.5,
+    "over": "5.800"
+   }
+  ],
   "Stoiximan | Player Shots HT": [
    {
     "label": "Aurele Amenda",
@@ -103,23 +137,6 @@
     "over": "24.000"
    }
   ],
-  "Stoiximan | Player to be Sent Off": [
-   {
-    "label": "Aurele Amenda",
-    "hdp": 0.5,
-    "over": "23.000"
-   },
-   {
-    "label": "Bobby Thomas",
-    "hdp": 0.5,
-    "over": "32.000"
-   },
-   {
-    "label": "Brandon Thomas-Asante",
-    "hdp": 0.5,
-    "over": "45.000"
-   }
-  ],
   "Stoiximan | Player To Be Fouled": [
    {
     "label": "Aurele Amenda",
@@ -129,7 +146,7 @@
    {
     "label": "Aurele Amenda",
     "hdp": 1.5,
-    "over": "7.500"
+    "over": "7.400"
    },
    {
     "label": "Aurele Amenda",
@@ -141,7 +158,7 @@
    {
     "label": "Brandon Thomas-Asante",
     "hdp": 0.5,
-    "over": "2.400"
+    "over": "2.470"
    },
    {
     "label": "Dango Ouattara",
@@ -151,7 +168,24 @@
    {
     "label": "El Hadji Malick Diouf",
     "hdp": 0.5,
-    "over": "3.950"
+    "over": "3.800"
+   }
+  ],
+  "Stoiximan | Player to be Booked": [
+   {
+    "label": "Aurele Amenda",
+    "hdp": 0.5,
+    "over": "4.200"
+   },
+   {
+    "label": "Bobby Thomas",
+    "hdp": 0.5,
+    "over": "6.100"
+   },
+   {
+    "label": "Brandon Thomas-Asante",
+    "hdp": 0.5,
+    "over": "8.250"
    }
   ],
   "Stoiximan | Player Offsides": [
@@ -171,23 +205,6 @@
     "over": "16.500"
    }
   ],
-  "Stoiximan | Player Fouls": [
-   {
-    "label": "Aurele Amenda",
-    "hdp": 0.5,
-    "over": "1.320"
-   },
-   {
-    "label": "Aurele Amenda",
-    "hdp": 1.5,
-    "over": "2.420"
-   },
-   {
-    "label": "Aurele Amenda",
-    "hdp": 2.5,
-    "over": "5.700"
-   }
-  ],
   "Stoiximan | Player Shots on Target": [
    {
     "label": "Aurele Amenda",
@@ -205,23 +222,6 @@
     "over": "25.000"
    }
   ],
-  "Stoiximan | Player Shots": [
-   {
-    "label": "Aurele Amenda",
-    "hdp": 0.5,
-    "over": "2.220"
-   },
-   {
-    "label": "Aurele Amenda",
-    "hdp": 1.5,
-    "over": "7.300"
-   },
-   {
-    "label": "Aurele Amenda",
-    "hdp": 2.5,
-    "over": "18.000"
-   }
-  ],
   "Stoiximan | Goalkeeper Saves": [
    {
     "label": "Caoimhin Kelleher",
@@ -231,29 +231,12 @@
    {
     "label": "Caoimhin Kelleher",
     "hdp": 2.5,
-    "over": "1.830"
+    "over": "1.820"
    },
    {
     "label": "Caoimhin Kelleher",
     "hdp": 3.5,
     "over": "3.050"
-   }
-  ],
-  "Superbet | Player To Score or Assist": [
-   {
-    "label": "Antoni Milambo",
-    "hdp": 0.5,
-    "over": "2.15"
-   },
-   {
-    "label": "Aurele Amenda",
-    "hdp": 0.5,
-    "over": "6.40"
-   },
-   {
-    "label": "Bobby Thomas",
-    "hdp": 0.5,
-    "over": "7.40"
    }
   ],
   "Superbet | Player to be Booked": [
@@ -265,17 +248,34 @@
    {
     "label": "Aurele Amenda",
     "hdp": 0.5,
-    "over": "3.50"
+    "over": "3.70"
    },
    {
     "label": "Bobby Thomas",
     "hdp": 0.5,
-    "over": "4.00"
+    "over": "4.20"
+   }
+  ],
+  "Superbet | Player To Score or Assist": [
+   {
+    "label": "Antoni Milambo",
+    "hdp": 0.5,
+    "over": "2.17"
+   },
+   {
+    "label": "Aurele Amenda",
+    "hdp": 0.5,
+    "over": "6.40"
+   },
+   {
+    "label": "Bobby Thomas",
+    "hdp": 0.5,
+    "over": "7.40"
    }
   ]
  },
  "diag": {
-  "generated": "2026-12-29T22:41:20Z",
+  "generated": "2026-12-30T14:04:00Z",
   "errors": [],
   "warnings": [],
   "leagues": [
@@ -320,22 +320,22 @@
    "Stoiximan": {
     "events": 7,
     "events_with_props": 7,
-    "entries": 8099,
+    "entries": 8546,
     "unparsed": 0,
     "markets": {
-     "Player To Assist": 430,
-     "Player to be Booked": 272,
-     "Player Passes": 1771,
-     "Player Shots on Target HT": 634,
-     "Player Tackles": 1170,
-     "Player Shots HT": 945,
-     "Player to be Sent Off": 273,
-     "Player To Be Fouled": 1233,
-     "Player To Score or Assist": 197,
-     "Player Offsides": 431,
-     "Player Fouls": 1260,
-     "Player Shots on Target": 855,
-     "Player Shots": 1309,
+     "Player Shots": 1383,
+     "Player Shots on Target HT": 668,
+     "Player To Assist": 456,
+     "Player Passes": 1869,
+     "Player to be Sent Off": 283,
+     "Player Tackles": 1240,
+     "Player Fouls": 1333,
+     "Player Shots HT": 1012,
+     "Player To Be Fouled": 1309,
+     "Player To Score or Assist": 210,
+     "Player to be Booked": 277,
+     "Player Offsides": 440,
+     "Player Shots on Target": 902,
      "Goalkeeper Saves": 70
     }
    },
@@ -345,8 +345,8 @@
     "entries": 0,
     "unparsed": 0,
     "markets": {
-     "Player To Score or Assist": 274,
-     "Player to be Booked": 288
+     "Player to be Booked": 284,
+     "Player To Score or Assist": 264
     }
    }
   },
@@ -356,9 +356,11 @@
    "Ben Broggio (Aston Villa - Liverpool FC)",
    "Bendito Mantato (Manchester United - Sunderland AFC)",
    "Charlie Dinsdale (Manchester United - Sunderland AFC)",
+   "Charlie Walker-Smith (Crystal Palace - AFC Bournemouth)",
    "Daniel Ballard (Manchester United - Sunderland AFC)",
    "Ellis Reco Simms (Coventry City - Brentford FC)",
    "Emerson Nwaneri (Fulham FC - Arsenal FC)",
+   "Ephron Jardell Mason-Clark (Coventry City - Brentford FC)",
    "Ethan Pinnock (Coventry City - Brentford FC)",
    "Evanilson Barbosa (Crystal Palace - AFC Bournemouth)",
    "Finn Geragusyan (Manchester United - Sunderland AFC)",
@@ -371,6 +373,8 @@
    "Julian Araujo (Crystal Palace - AFC Bournemouth)",
    "Kaye Furo (Coventry City - Brentford FC)",
    "Luka John Lynch (Aston Villa - Liverpool FC)",
+   "Modou Keba Cisse (Aston Villa - Liverpool FC)",
+   "Mor Talla Ndiaye (Aston Villa - Liverpool FC)",
    "Rayan Vitor (Crystal Palace - AFC Bournemouth)",
    "Trevan Sanusi (Newcastle United - Nottingham Forest)",
    "Tudor Mendel-Idowu (Ipswich Town - Chelsea FC)"

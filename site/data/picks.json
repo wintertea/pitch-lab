@@ -5742,7 +5742,9 @@
     5,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 0.0,
+   "settled": "2026-12-30T14:04:00Z"
   },
   {
    "key": "72221554|268533|shots|1.5|o",
@@ -5800,7 +5802,8 @@
     4,
     4
    ],
-   "status": "open"
+   "status": "void",
+   "note": "nie zagrał"
   },
   {
    "key": "72221546|243408|fouls|1.5|o",
@@ -5858,7 +5861,9 @@
     6,
     10
    ],
-   "status": "open"
+   "status": "won",
+   "result": 1.0,
+   "settled": "2026-12-30T14:04:00Z"
   },
   {
    "key": "72221554|387655|sot|0.5|o",
@@ -5916,7 +5921,9 @@
     8,
     10
    ],
-   "status": "open"
+   "status": "won",
+   "result": 4.0,
+   "settled": "2026-12-30T14:04:00Z"
   },
   {
    "key": "72221554|132659|sot|0.5|o",
@@ -6033,7 +6040,9 @@
     7,
     10
    ],
-   "status": "open"
+   "status": "won",
+   "result": 3.0,
+   "settled": "2026-12-30T14:04:00Z"
   },
   {
    "key": "72221538|275599|saves|4.5|o",
@@ -6874,28 +6883,308 @@
     10
    ],
    "status": "open"
+  },
+  {
+   "key": "72221548|308217|fouled|2.5|o",
+   "created": "2026-12-30T14:04:00Z",
+   "kickoff": "2026-12-30T20:15:00Z",
+   "league": "Premier League",
+   "match": "Ipswich Town - Chelsea FC",
+   "match_id": "72221548",
+   "espn_event": "401879189",
+   "espn_league": "eng.1",
+   "player": "Romeo Lavia",
+   "pid": "308217",
+   "stat": "fouled",
+   "line": 2.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 4.05,
+   "p": 0.3199,
+   "ev": 0.2956,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    5,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221536|249299|shots|3.5|o",
+   "created": "2026-12-30T14:04:00Z",
+   "kickoff": "2026-12-30T20:15:00Z",
+   "league": "Premier League",
+   "match": "Aston Villa - Liverpool FC",
+   "match_id": "72221536",
+   "espn_event": "401879194",
+   "espn_league": "eng.1",
+   "player": "Alexis Mac Allister",
+   "pid": "249299",
+   "stat": "shots",
+   "line": 3.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 4.15,
+   "p": 0.2978,
+   "ev": 0.2359,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    5,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221544|222396|fouls|1.5|o",
+   "created": "2026-12-30T14:04:00Z",
+   "kickoff": "2026-12-30T19:30:00Z",
+   "league": "Premier League",
+   "match": "Fulham FC - Arsenal FC",
+   "match_id": "72221544",
+   "espn_event": "401879191",
+   "espn_league": "eng.1",
+   "player": "Antonee Robinson",
+   "pid": "222396",
+   "stat": "fouls",
+   "line": 1.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 3.5,
+   "p": 0.3267,
+   "ev": 0.1435,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    4,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221552|243396|sot|0.5|o",
+   "created": "2026-12-30T14:04:00Z",
+   "kickoff": "2026-12-30T19:30:00Z",
+   "league": "Premier League",
+   "match": "Newcastle United - Nottingham Forest",
+   "match_id": "72221552",
+   "espn_event": "401879187",
+   "espn_league": "eng.1",
+   "player": "Morgan Gibbs-White",
+   "pid": "243396",
+   "stat": "sot",
+   "line": 0.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 1.83,
+   "p": 0.6119,
+   "ev": 0.1198,
+   "cov5": [
+    5,
+    5
+   ],
+   "cov10": [
+    7,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221550|410687|fouls|1.5|o",
+   "created": "2026-12-30T14:04:00Z",
+   "kickoff": "2026-12-30T19:30:00Z",
+   "league": "Premier League",
+   "match": "Manchester United - Sunderland AFC",
+   "match_id": "72221550",
+   "espn_event": "401879188",
+   "espn_league": "eng.1",
+   "player": "Jules Ahoka",
+   "pid": "410687",
+   "stat": "fouls",
+   "line": 1.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 1.91,
+   "p": 0.5749,
+   "ev": 0.0981,
+   "cov5": [
+    4,
+    5
+   ],
+   "cov10": [
+    6,
+    8
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221544|231859|fouled|0.5|o",
+   "created": "2026-12-30T14:04:00Z",
+   "kickoff": "2026-12-30T19:30:00Z",
+   "league": "Premier League",
+   "match": "Fulham FC - Arsenal FC",
+   "match_id": "72221544",
+   "espn_event": "401879191",
+   "espn_league": "eng.1",
+   "player": "Ezri Konsa",
+   "pid": "231859",
+   "stat": "fouled",
+   "line": 0.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 1.35,
+   "p": 0.8048,
+   "ev": 0.0865,
+   "cov5": [
+    5,
+    5
+   ],
+   "cov10": [
+    10,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221536|251100|shots|0.5|o",
+   "created": "2026-12-30T14:04:00Z",
+   "kickoff": "2026-12-30T20:15:00Z",
+   "league": "Premier League",
+   "match": "Aston Villa - Liverpool FC",
+   "match_id": "72221536",
+   "espn_event": "401879194",
+   "espn_league": "eng.1",
+   "player": "Pau Torres",
+   "pid": "251100",
+   "stat": "shots",
+   "line": 0.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 2.1,
+   "p": 0.5167,
+   "ev": 0.0851,
+   "cov5": [
+    4,
+    5
+   ],
+   "cov10": [
+    6,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221538|303931|fouls|0.5|o",
+   "created": "2026-12-30T14:04:00Z",
+   "kickoff": "2026-12-30T19:30:00Z",
+   "league": "Premier League",
+   "match": "Coventry City - Brentford FC",
+   "match_id": "72221538",
+   "espn_event": "401878730",
+   "espn_league": "eng.1",
+   "player": "Bobby Thomas",
+   "pid": "303931",
+   "stat": "fouls",
+   "line": 0.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 1.82,
+   "p": 0.5961,
+   "ev": 0.0849,
+   "cov5": [
+    4,
+    5
+   ],
+   "cov10": [
+    7,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221540|234172|saves|3.5|o",
+   "created": "2026-12-30T14:04:00Z",
+   "kickoff": "2026-12-30T19:30:00Z",
+   "league": "Premier League",
+   "match": "Crystal Palace - AFC Bournemouth",
+   "match_id": "72221540",
+   "espn_event": "401879193",
+   "espn_league": "eng.1",
+   "player": "Dean Henderson",
+   "pid": "234172",
+   "stat": "saves",
+   "line": 3.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 1.9,
+   "p": 0.5696,
+   "ev": 0.0822,
+   "cov5": [
+    4,
+    5
+   ],
+   "cov10": [
+    8,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221552|298518|sot|0.5|o",
+   "created": "2026-12-30T14:04:00Z",
+   "kickoff": "2026-12-30T19:30:00Z",
+   "league": "Premier League",
+   "match": "Newcastle United - Nottingham Forest",
+   "match_id": "72221552",
+   "espn_event": "401879187",
+   "espn_league": "eng.1",
+   "player": "James McAtee",
+   "pid": "298518",
+   "stat": "sot",
+   "line": 0.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 2.4,
+   "p": 0.4504,
+   "ev": 0.081,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    6,
+    10
+   ],
+   "status": "open"
   }
  ],
  "summary": {
-  "total": 232,
-  "open": 35,
-  "settled": 182,
-  "won": 44,
-  "void": 15,
-  "hit": 0.2418,
-  "profit": -65.1,
-  "roi": -0.3577,
-  "avg_odds": 3.498,
+  "total": 242,
+  "open": 40,
+  "settled": 186,
+  "won": 47,
+  "void": 16,
+  "hit": 0.2527,
+  "profit": -63.56,
+  "roi": -0.3417,
+  "avg_odds": 3.479,
   "by_stat": {
    "sot": {
-    "n": 43,
+    "n": 44,
     "won": 8,
-    "profit": -24.25
+    "profit": -25.25
    },
    "shots": {
-    "n": 65,
-    "won": 19,
-    "profit": -5.9
+    "n": 67,
+    "won": 21,
+    "profit": -4.01
    },
    "fouls": {
     "n": 17,
@@ -6913,12 +7202,12 @@
     "profit": -4.78
    },
    "fouled": {
-    "n": 20,
-    "won": 3,
-    "profit": -14.0
+    "n": 21,
+    "won": 4,
+    "profit": -13.34
    }
   }
  },
  "tax": 0.12,
- "updated": "2026-12-29T22:41:20Z"
+ "updated": "2026-12-30T14:04:00Z"
 }
