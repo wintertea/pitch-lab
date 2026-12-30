@@ -6070,7 +6070,9 @@
     3,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 4.0,
+   "settled": "2026-12-30T22:45:39Z"
   },
   {
    "key": "72221548|283086|shots|1.5|o",
@@ -6098,7 +6100,9 @@
     3,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 0.0,
+   "settled": "2026-12-30T22:45:39Z"
   },
   {
    "key": "72221540|234172|saves|5.5|o",
@@ -6126,7 +6130,9 @@
     4,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 4.0,
+   "settled": "2026-12-30T22:45:39Z"
   },
   {
    "key": "72221536|249299|shots|2.5|o",
@@ -6154,7 +6160,9 @@
     6,
     10
    ],
-   "status": "open"
+   "status": "won",
+   "result": 3.0,
+   "settled": "2026-12-30T22:45:39Z"
   },
   {
    "key": "72221540|346588|shots|1.5|o",
@@ -6182,7 +6190,9 @@
     3,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 0.0,
+   "settled": "2026-12-30T22:45:39Z"
   },
   {
    "key": "72221538|284490|shots|2.5|o",
@@ -6210,7 +6220,9 @@
     4,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 2.0,
+   "settled": "2026-12-30T22:45:39Z"
   },
   {
    "key": "72221550|230945|offsides|0.5|o",
@@ -6238,7 +6250,9 @@
     6,
     8
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 0.0,
+   "settled": "2026-12-30T22:45:39Z"
   },
   {
    "key": "72221548|270190|fouled|1.5|o",
@@ -6266,7 +6280,8 @@
     5,
     10
    ],
-   "status": "open"
+   "status": "void",
+   "note": "nie zagrał"
   },
   {
    "key": "72221544|236322|fouled|0.5|o",
@@ -6294,7 +6309,9 @@
     8,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 0.0,
+   "settled": "2026-12-30T22:45:39Z"
   },
   {
    "key": "72221552|359651|offsides|0.5|o",
@@ -6322,7 +6339,9 @@
     6,
     7
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 0.0,
+   "settled": "2026-12-30T22:45:39Z"
   },
   {
    "key": "72221552|307114|fouls|2.5|o",
@@ -6350,7 +6369,9 @@
     6,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 2.0,
+   "settled": "2026-12-30T22:45:39Z"
   },
   {
    "key": "72221552|198138|offsides|0.5|o",
@@ -6378,7 +6399,9 @@
     4,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 0.0,
+   "settled": "2026-12-30T22:45:39Z"
   },
   {
    "key": "72221538|275599|saves|3.5|o",
@@ -6406,7 +6429,9 @@
     5,
     10
    ],
-   "status": "open"
+   "status": "won",
+   "result": 4.0,
+   "settled": "2026-12-30T22:45:39Z"
   },
   {
    "key": "72221544|263110|fouled|2.5|o",
@@ -6434,7 +6459,9 @@
     5,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 0.0,
+   "settled": "2026-12-30T22:45:39Z"
   },
   {
    "key": "72221538|256015|fouled|2.5|o",
@@ -6462,7 +6489,9 @@
     3,
     8
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 0.0,
+   "settled": "2026-12-30T22:45:39Z"
   },
   {
    "key": "72221540|234172|saves|4.5|o",
@@ -6490,7 +6519,9 @@
     6,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 4.0,
+   "settled": "2026-12-30T22:45:39Z"
   },
   {
    "key": "72221550|410687|sot|0.5|o",
@@ -6518,7 +6549,9 @@
     4,
     8
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 0.0,
+   "settled": "2026-12-30T22:45:39Z"
   },
   {
    "key": "72221550|328466|fouled|1.5|o",
@@ -6546,7 +6579,9 @@
     3,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 1.0,
+   "settled": "2026-12-30T22:45:39Z"
   },
   {
    "key": "72221544|263110|fouled|1.5|o",
@@ -6574,7 +6609,9 @@
     9,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 0.0,
+   "settled": "2026-12-30T22:45:39Z"
   },
   {
    "key": "72221548|283086|fouled|1.5|o",
@@ -6602,7 +6639,9 @@
     4,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 1.0,
+   "settled": "2026-12-30T22:45:39Z"
   },
   {
    "key": "72221538|206173|fouled|0.5|o",
@@ -6630,7 +6669,9 @@
     5,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 0.0,
+   "settled": "2026-12-30T22:45:39Z"
   },
   {
    "key": "72221538|277383|fouls|0.5|o",
@@ -6658,7 +6699,9 @@
     6,
     6
    ],
-   "status": "open"
+   "status": "won",
+   "result": 1.0,
+   "settled": "2026-12-30T22:45:39Z"
   },
   {
    "key": "72221550|250543|fouled|0.5|o",
@@ -6686,7 +6729,9 @@
     7,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 0.0,
+   "settled": "2026-12-30T22:45:39Z"
   },
   {
    "key": "72221536|257206|shots|2.5|o",
@@ -6714,7 +6759,9 @@
     4,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 1.0,
+   "settled": "2026-12-30T22:45:39Z"
   },
   {
    "key": "72221550|214188|sot|0.5|o",
@@ -6742,7 +6789,9 @@
     3,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 0.0,
+   "settled": "2026-12-30T22:45:39Z"
   },
   {
    "key": "72221552|343964|shots|0.5|o",
@@ -6770,7 +6819,8 @@
     6,
     9
    ],
-   "status": "open"
+   "status": "void",
+   "note": "nie zagrał"
   },
   {
    "key": "72221540|314790|fouled|2.5|o",
@@ -6798,7 +6848,9 @@
     7,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 2.0,
+   "settled": "2026-12-30T22:45:39Z"
   },
   {
    "key": "72221552|198138|fouled|0.5|o",
@@ -6826,7 +6878,9 @@
     7,
     10
    ],
-   "status": "open"
+   "status": "won",
+   "result": 1.0,
+   "settled": "2026-12-30T22:45:39Z"
   },
   {
    "key": "72221544|218522|fouled|2.5|o",
@@ -6854,7 +6908,9 @@
     4,
     10
    ],
-   "status": "open"
+   "status": "won",
+   "result": 3.0,
+   "settled": "2026-12-30T22:45:39Z"
   },
   {
    "key": "72221536|257206|sot|0.5|o",
@@ -6882,7 +6938,9 @@
     6,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 0.0,
+   "settled": "2026-12-30T22:45:39Z"
   },
   {
    "key": "72221548|308217|fouled|2.5|o",
@@ -6910,7 +6968,9 @@
     5,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 0.0,
+   "settled": "2026-12-30T22:45:39Z"
   },
   {
    "key": "72221536|249299|shots|3.5|o",
@@ -6938,7 +6998,9 @@
     5,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 3.0,
+   "settled": "2026-12-30T22:45:39Z"
   },
   {
    "key": "72221544|222396|fouls|1.5|o",
@@ -6966,7 +7028,9 @@
     4,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 1.0,
+   "settled": "2026-12-30T22:45:39Z"
   },
   {
    "key": "72221552|243396|sot|0.5|o",
@@ -6994,7 +7058,9 @@
     7,
     10
    ],
-   "status": "open"
+   "status": "won",
+   "result": 2.0,
+   "settled": "2026-12-30T22:45:39Z"
   },
   {
    "key": "72221550|410687|fouls|1.5|o",
@@ -7022,7 +7088,9 @@
     6,
     8
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 0.0,
+   "settled": "2026-12-30T22:45:39Z"
   },
   {
    "key": "72221544|231859|fouled|0.5|o",
@@ -7050,7 +7118,9 @@
     10,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 0.0,
+   "settled": "2026-12-30T22:45:39Z"
   },
   {
    "key": "72221536|251100|shots|0.5|o",
@@ -7078,7 +7148,9 @@
     6,
     10
    ],
-   "status": "open"
+   "status": "won",
+   "result": 1.0,
+   "settled": "2026-12-30T22:45:39Z"
   },
   {
    "key": "72221538|303931|fouls|0.5|o",
@@ -7106,7 +7178,9 @@
     7,
     10
    ],
-   "status": "open"
+   "status": "won",
+   "result": 1.0,
+   "settled": "2026-12-30T22:45:39Z"
   },
   {
    "key": "72221540|234172|saves|3.5|o",
@@ -7134,7 +7208,9 @@
     8,
     10
    ],
-   "status": "open"
+   "status": "won",
+   "result": 4.0,
+   "settled": "2026-12-30T22:45:39Z"
   },
   {
    "key": "72221552|298518|sot|0.5|o",
@@ -7162,7 +7238,9 @@
     6,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 0.0,
+   "settled": "2026-12-30T22:45:39Z"
   },
   {
    "key": "72221536|303748|fouls|1.5|o",
@@ -7190,7 +7268,9 @@
     7,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 1.0,
+   "settled": "2026-12-30T22:45:39Z"
   },
   {
    "key": "72221536|328238|fouls|1.5|o",
@@ -7218,52 +7298,54 @@
     5,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 0.0,
+   "settled": "2026-12-30T22:45:39Z"
   }
  ],
  "summary": {
   "total": 244,
-  "open": 42,
-  "settled": 186,
-  "won": 47,
-  "void": 16,
-  "hit": 0.2527,
-  "profit": -63.56,
-  "roi": -0.3417,
-  "avg_odds": 3.479,
+  "open": 0,
+  "settled": 226,
+  "won": 56,
+  "void": 18,
+  "hit": 0.2478,
+  "profit": -84.68,
+  "roi": -0.3747,
+  "avg_odds": 3.408,
   "by_stat": {
    "sot": {
-    "n": 44,
-    "won": 8,
-    "profit": -25.25
+    "n": 49,
+    "won": 9,
+    "profit": -28.64
    },
    "shots": {
-    "n": 67,
-    "won": 21,
-    "profit": -4.01
+    "n": 74,
+    "won": 23,
+    "profit": -5.91
    },
    "fouls": {
-    "n": 17,
-    "won": 5,
-    "profit": -8.26
+    "n": 24,
+    "won": 7,
+    "profit": -12.05
    },
    "saves": {
-    "n": 30,
-    "won": 8,
-    "profit": -7.91
+    "n": 35,
+    "won": 10,
+    "profit": -8.56
    },
    "offsides": {
-    "n": 7,
+    "n": 10,
     "won": 1,
-    "profit": -4.78
+    "profit": -7.78
    },
    "fouled": {
-    "n": 21,
-    "won": 4,
-    "profit": -13.34
+    "n": 34,
+    "won": 6,
+    "profit": -21.75
    }
   }
  },
  "tax": 0.12,
- "updated": "2026-12-30T19:24:58Z"
+ "updated": "2026-12-30T22:45:39Z"
 }
