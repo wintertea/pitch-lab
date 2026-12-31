@@ -7301,11 +7301,67 @@
    "status": "lost",
    "result": 0.0,
    "settled": "2026-12-30T22:45:39Z"
+  },
+  {
+   "key": "72221566|283586|sot|0.5|o",
+   "created": "2026-12-31T14:19:16Z",
+   "kickoff": "2027-01-01T20:00:00Z",
+   "league": "Premier League",
+   "match": "Leeds United - Everton FC",
+   "match_id": "72221566",
+   "espn_event": "401879182",
+   "espn_league": "eng.1",
+   "player": "Jake O'Brien",
+   "pid": "283586",
+   "stat": "sot",
+   "line": 0.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 4.5,
+   "p": 0.3033,
+   "ev": 0.3649,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    5,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221566|286965|shots|0.5|o",
+   "created": "2026-12-31T14:19:16Z",
+   "kickoff": "2027-01-01T20:00:00Z",
+   "league": "Premier League",
+   "match": "Leeds United - Everton FC",
+   "match_id": "72221566",
+   "espn_event": "401879182",
+   "espn_league": "eng.1",
+   "player": "Jarrad Branthwaite",
+   "pid": "286965",
+   "stat": "shots",
+   "line": 0.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 2.42,
+   "p": 0.4664,
+   "ev": 0.1287,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    6,
+    10
+   ],
+   "status": "open"
   }
  ],
  "summary": {
-  "total": 244,
-  "open": 0,
+  "total": 246,
+  "open": 2,
   "settled": 226,
   "won": 56,
   "void": 18,
@@ -7347,5 +7403,5 @@
   }
  },
  "tax": 0.12,
- "updated": "2026-12-30T22:45:39Z"
+ "updated": "2026-12-31T14:19:16Z"
 }

@@ -1,55 +1,21 @@
 {
- "generated": "2026-12-30T22:45:39Z",
+ "generated": "2026-12-31T14:19:16Z",
  "samples": {
-  "Stoiximan | Player Shots HT": [
+  "Stoiximan | Player Shots": [
    {
     "label": "Ainsley Maitland-Niles",
     "hdp": 0.5,
-    "over": "3.400"
+    "over": "2.020"
    },
    {
     "label": "Ainsley Maitland-Niles",
     "hdp": 1.5,
-    "over": "14.000"
+    "over": "6.100"
    },
    {
     "label": "Ainsley Maitland-Niles",
     "hdp": 2.5,
-    "over": "23.000"
-   }
-  ],
-  "Stoiximan | Player to be Booked": [
-   {
-    "label": "Ainsley Maitland-Niles",
-    "hdp": 0.5,
-    "over": "3.350"
-   },
-   {
-    "label": "Ao Tanaka",
-    "hdp": 0.5,
-    "over": "6.300"
-   },
-   {
-    "label": "Brennan Johnson",
-    "hdp": 0.5,
-    "over": "3.700"
-   }
-  ],
-  "Stoiximan | Player Shots on Target HT": [
-   {
-    "label": "Ainsley Maitland-Niles",
-    "hdp": 0.5,
-    "over": "7.100"
-   },
-   {
-    "label": "Ainsley Maitland-Niles",
-    "hdp": 1.5,
-    "over": "23.000"
-   },
-   {
-    "label": "Ao Tanaka",
-    "hdp": 0.5,
-    "over": "4.700"
+    "over": "15.500"
    }
   ],
   "Stoiximan | Player Offsides": [
@@ -69,89 +35,38 @@
     "over": "2.600"
    }
   ],
-  "Stoiximan | Goalkeeper Saves": [
-   {
-    "label": "James Trafford",
-    "hdp": 1.5,
-    "over": "1.450"
-   },
-   {
-    "label": "James Trafford",
-    "hdp": 2.5,
-    "over": "2.370"
-   },
-   {
-    "label": "James Trafford",
-    "hdp": 3.5,
-    "over": "4.500"
-   }
-  ],
-  "Stoiximan | Player to be Sent Off": [
+  "Stoiximan | Player Shots HT": [
    {
     "label": "Ainsley Maitland-Niles",
     "hdp": 0.5,
-    "over": "24.000"
+    "over": "3.400"
+   },
+   {
+    "label": "Ainsley Maitland-Niles",
+    "hdp": 1.5,
+    "over": "14.000"
+   },
+   {
+    "label": "Ainsley Maitland-Niles",
+    "hdp": 2.5,
+    "over": "23.000"
+   }
+  ],
+  "Stoiximan | Player Shots on Target HT": [
+   {
+    "label": "Ainsley Maitland-Niles",
+    "hdp": 0.5,
+    "over": "7.100"
+   },
+   {
+    "label": "Ainsley Maitland-Niles",
+    "hdp": 1.5,
+    "over": "23.000"
    },
    {
     "label": "Ao Tanaka",
     "hdp": 0.5,
-    "over": "45.000"
-   },
-   {
-    "label": "Brennan Johnson",
-    "hdp": 0.5,
-    "over": "26.000"
-   }
-  ],
-  "Stoiximan | Player To Assist": [
-   {
-    "label": "Ainsley Maitland-Niles",
-    "hdp": 0.5,
-    "over": "6.500"
-   },
-   {
-    "label": "Ainsley Maitland-Niles",
-    "hdp": 1.5,
-    "over": "22.000"
-   },
-   {
-    "label": "Ao Tanaka",
-    "hdp": 0.5,
-    "over": "6.200"
-   }
-  ],
-  "Stoiximan | Player Shots on Target": [
-   {
-    "label": "Ainsley Maitland-Niles",
-    "hdp": 0.5,
-    "over": "4.550"
-   },
-   {
-    "label": "Ainsley Maitland-Niles",
-    "hdp": 1.5,
-    "over": "18.500"
-   },
-   {
-    "label": "Ainsley Maitland-Niles",
-    "hdp": 2.5,
-    "over": "24.000"
-   }
-  ],
-  "Stoiximan | Player To Be Fouled": [
-   {
-    "label": "Ainsley Maitland-Niles",
-    "hdp": 0.5,
-    "over": "1.930"
-   },
-   {
-    "label": "Ainsley Maitland-Niles",
-    "hdp": 1.5,
-    "over": "5.600"
-   },
-   {
-    "label": "Ainsley Maitland-Niles",
-    "hdp": 2.5,
-    "over": "14.500"
+    "over": "4.700"
    }
   ],
   "Stoiximan | Player Fouls": [
@@ -171,6 +86,40 @@
     "over": "6.700"
    }
   ],
+  "Stoiximan | Player To Be Fouled": [
+   {
+    "label": "Ainsley Maitland-Niles",
+    "hdp": 0.5,
+    "over": "1.930"
+   },
+   {
+    "label": "Ainsley Maitland-Niles",
+    "hdp": 1.5,
+    "over": "5.600"
+   },
+   {
+    "label": "Ainsley Maitland-Niles",
+    "hdp": 2.5,
+    "over": "14.500"
+   }
+  ],
+  "Stoiximan | Player to be Sent Off": [
+   {
+    "label": "Ainsley Maitland-Niles",
+    "hdp": 0.5,
+    "over": "24.000"
+   },
+   {
+    "label": "Ao Tanaka",
+    "hdp": 0.5,
+    "over": "45.000"
+   },
+   {
+    "label": "Brennan Johnson",
+    "hdp": 0.5,
+    "over": "26.000"
+   }
+  ],
   "Stoiximan | Player Tackles": [
    {
     "label": "Ainsley Maitland-Niles",
@@ -188,21 +137,21 @@
     "over": "2.370"
    }
   ],
-  "Stoiximan | Player Shots": [
+  "Stoiximan | Player Shots on Target": [
    {
     "label": "Ainsley Maitland-Niles",
     "hdp": 0.5,
-    "over": "2.020"
+    "over": "4.550"
    },
    {
     "label": "Ainsley Maitland-Niles",
     "hdp": 1.5,
-    "over": "6.100"
+    "over": "18.500"
    },
    {
     "label": "Ainsley Maitland-Niles",
     "hdp": 2.5,
-    "over": "15.500"
+    "over": "24.000"
    }
   ],
   "Stoiximan | Player Passes": [
@@ -222,6 +171,40 @@
     "over": "2.100"
    }
   ],
+  "Stoiximan | Player To Assist": [
+   {
+    "label": "Ainsley Maitland-Niles",
+    "hdp": 0.5,
+    "over": "6.500"
+   },
+   {
+    "label": "Ainsley Maitland-Niles",
+    "hdp": 1.5,
+    "over": "22.000"
+   },
+   {
+    "label": "Ao Tanaka",
+    "hdp": 0.5,
+    "over": "6.200"
+   }
+  ],
+  "Stoiximan | Goalkeeper Saves": [
+   {
+    "label": "James Trafford",
+    "hdp": 1.5,
+    "over": "1.470"
+   },
+   {
+    "label": "James Trafford",
+    "hdp": 2.5,
+    "over": "2.370"
+   },
+   {
+    "label": "James Trafford",
+    "hdp": 3.5,
+    "over": "4.600"
+   }
+  ],
   "Stoiximan | Player To Score or Assist": [
    {
     "label": "Ainsley Maitland-Niles",
@@ -236,46 +219,63 @@
    {
     "label": "Brennan Johnson",
     "hdp": 0.5,
-    "over": "3.400"
+    "over": "3.350"
+   }
+  ],
+  "Stoiximan | Player to be Booked": [
+   {
+    "label": "Ainsley Maitland-Niles",
+    "hdp": 0.5,
+    "over": "3.350"
+   },
+   {
+    "label": "Ao Tanaka",
+    "hdp": 0.5,
+    "over": "6.300"
+   },
+   {
+    "label": "Brennan Johnson",
+    "hdp": 0.5,
+    "over": "3.700"
    }
   ],
   "Superbet | Player To Score or Assist": [
    {
     "label": "Ainsley Maitland-Niles",
     "hdp": 0.5,
-    "over": "5.25"
+    "over": "5.20"
    },
    {
     "label": "Anton Stach",
     "hdp": 0.5,
-    "over": "2.77"
+    "over": "2.70"
    },
    {
     "label": "Ao Tanaka",
     "hdp": 0.5,
-    "over": "3.50"
+    "over": "3.55"
    }
   ],
   "Superbet | Player to be Booked": [
    {
     "label": "Ainsley Maitland-Niles",
     "hdp": 0.5,
-    "over": "3.20"
+    "over": "3.50"
    },
    {
     "label": "Anton Stach",
     "hdp": 0.5,
-    "over": "5.00"
+    "over": "4.75"
    },
    {
     "label": "Ao Tanaka",
     "hdp": 0.5,
-    "over": "4.70"
+    "over": "4.35"
    }
   ]
  },
  "diag": {
-  "generated": "2026-12-30T22:45:39Z",
+  "generated": "2026-12-31T14:19:16Z",
   "errors": [],
   "warnings": [],
   "leagues": [
@@ -318,56 +318,73 @@
   ],
   "bookmakers": {
    "Stoiximan": {
-    "events": 1,
-    "events_with_props": 1,
-    "entries": 1077,
+    "events": 6,
+    "events_with_props": 6,
+    "entries": 6834,
     "unparsed": 0,
     "markets": {
-     "Player Shots HT": 126,
-     "Player to be Booked": 35,
-     "Player Shots on Target HT": 84,
-     "Player Offsides": 50,
-     "Goalkeeper Saves": 10,
-     "Player to be Sent Off": 35,
-     "Player To Assist": 61,
-     "Player Shots on Target": 110,
-     "Player To Be Fouled": 160,
-     "Player Fouls": 165,
-     "Player Tackles": 163,
-     "Player Shots": 174,
-     "Player Passes": 245,
-     "Player To Score or Assist": 28
+     "Player Shots": 1142,
+     "Player Offsides": 347,
+     "Player Shots HT": 885,
+     "Player Shots on Target HT": 590,
+     "Player Fouls": 976,
+     "Player To Be Fouled": 951,
+     "Player to be Sent Off": 237,
+     "Player Tackles": 995,
+     "Player Shots on Target": 725,
+     "Player Passes": 1638,
+     "Player To Assist": 322,
+     "Goalkeeper Saves": 60,
+     "Player To Score or Assist": 188,
+     "Player to be Booked": 237
     }
    },
    "Superbet": {
-    "events": 1,
+    "events": 6,
     "events_with_props": 0,
     "entries": 0,
     "unparsed": 0,
     "markets": {
-     "Player To Score or Assist": 36,
-     "Player to be Booked": 38
+     "Player To Score or Assist": 228,
+     "Player to be Booked": 211
     }
    }
   },
   "unmatched_events": [],
   "unmatched_players": [
-   "Carlos Alcaraz (Leeds United - Everton FC)"
+   "Albert Gudmundsson (ACF Fiorentina - Lazio Rome)",
+   "Alejandro Jimenez (ACF Fiorentina - Lazio Rome)",
+   "Alex Grimaldo (Rayo Vallecano - Atletico Madrid)",
+   "Bendito Mantato (Brighton & Hove Albion - Manchester United)",
+   "Carlos Alcaraz (Leeds United - Everton FC)",
+   "Daniel Martinez Moreno (Rayo Vallecano - Atletico Madrid)",
+   "Diego Leon (Brighton & Hove Albion - Manchester United)",
+   "Franz-Ethan Meichtry (Cagliari Calcio - Genoa CFC)",
+   "JJ Gabriel (Brighton & Hove Albion - Manchester United)",
+   "Joao Mario (ACF Fiorentina - Lazio Rome)",
+   "Joao Pedro Costinha (Brighton & Hove Albion - Manchester United)",
+   "Juan Martin Rodriguez (Cagliari Calcio - Genoa CFC)",
+   "Lamine Fanne (Torino FC - Venezia FC)",
+   "Mikael Egill Ellertsson (Cagliari Calcio - Genoa CFC)",
+   "Riccardo Sottil (ACF Fiorentina - Lazio Rome)",
+   "Romano Floriani Mussolini (ACF Fiorentina - Lazio Rome)",
+   "Viery Fernandes Santos Lopes (ACF Fiorentina - Lazio Rome)",
+   "Ze Pedro Figueiredo (Cagliari Calcio - Genoa CFC)"
   ],
   "espn": {
-   "calls": 9,
-   "cached": 80,
+   "calls": 40,
+   "cached": 456,
    "skipped_budget": 0,
    "history_games": 40,
-   "teams": 2,
-   "prev_season_games": 74
+   "teams": 12,
+   "prev_season_games": 384
   },
   "odds_api": {
    "bookmakers_source": "wybór na koncie odds-api.io",
    "calls": 9,
    "remaining": "92",
-   "events": 1
+   "events": 6
   },
-  "picks_added": 0
+  "picks_added": 2
  }
 }
