@@ -7413,11 +7413,67 @@
     10
    ],
    "status": "open"
+  },
+  {
+   "key": "72221566|243408|fouls|1.5|o",
+   "created": "2026-12-31T22:38:22Z",
+   "kickoff": "2027-01-01T20:00:00Z",
+   "league": "Premier League",
+   "match": "Leeds United - Everton FC",
+   "match_id": "72221566",
+   "espn_event": "401879182",
+   "espn_league": "eng.1",
+   "player": "Jayden Bogle",
+   "pid": "243408",
+   "stat": "fouls",
+   "line": 1.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 2.37,
+   "p": 0.4629,
+   "ev": 0.0971,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    7,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221566|232325|fouled|0.5|o",
+   "created": "2026-12-31T22:38:22Z",
+   "kickoff": "2027-01-01T20:00:00Z",
+   "league": "Premier League",
+   "match": "Leeds United - Everton FC",
+   "match_id": "72221566",
+   "espn_event": "401879182",
+   "espn_league": "eng.1",
+   "player": "Joe Rodon",
+   "pid": "232325",
+   "stat": "fouled",
+   "line": 0.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 2.3,
+   "p": 0.4763,
+   "ev": 0.0955,
+   "cov5": [
+    4,
+    5
+   ],
+   "cov10": [
+    5,
+    10
+   ],
+   "status": "open"
   }
  ],
  "summary": {
-  "total": 248,
-  "open": 4,
+  "total": 250,
+  "open": 6,
   "settled": 226,
   "won": 56,
   "void": 18,
@@ -7459,5 +7515,5 @@
   }
  },
  "tax": 0.12,
- "updated": "2026-12-31T19:45:55Z"
+ "updated": "2026-12-31T22:38:22Z"
 }
