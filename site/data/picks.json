@@ -7357,11 +7357,67 @@
     10
    ],
    "status": "open"
+  },
+  {
+   "key": "72221566|262594|shots|0.5|o",
+   "created": "2026-12-31T19:45:55Z",
+   "kickoff": "2027-01-01T20:00:00Z",
+   "league": "Premier League",
+   "match": "Leeds United - Everton FC",
+   "match_id": "72221566",
+   "espn_event": "401879182",
+   "espn_league": "eng.1",
+   "player": "Vitaliy Mykolenko",
+   "pid": "262594",
+   "stat": "shots",
+   "line": 0.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 3.25,
+   "p": 0.3444,
+   "ev": 0.1193,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    5,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221566|276220|fouled|0.5|o",
+   "created": "2026-12-31T19:45:55Z",
+   "kickoff": "2027-01-01T20:00:00Z",
+   "league": "Premier League",
+   "match": "Leeds United - Everton FC",
+   "match_id": "72221566",
+   "espn_event": "401879182",
+   "espn_league": "eng.1",
+   "player": "James Garner",
+   "pid": "276220",
+   "stat": "fouled",
+   "line": 0.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 1.62,
+   "p": 0.6776,
+   "ev": 0.0977,
+   "cov5": [
+    5,
+    5
+   ],
+   "cov10": [
+    9,
+    10
+   ],
+   "status": "open"
   }
  ],
  "summary": {
-  "total": 246,
-  "open": 2,
+  "total": 248,
+  "open": 4,
   "settled": 226,
   "won": 56,
   "void": 18,
@@ -7403,5 +7459,5 @@
   }
  },
  "tax": 0.12,
- "updated": "2026-12-31T14:19:16Z"
+ "updated": "2026-12-31T19:45:55Z"
 }
