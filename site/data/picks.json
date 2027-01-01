@@ -7469,11 +7469,291 @@
     10
    ],
    "status": "open"
+  },
+  {
+   "key": "72221568|196876|saves|3.5|o",
+   "created": "2027-01-01T14:50:57Z",
+   "kickoff": "2027-01-02T15:00:00Z",
+   "league": "Premier League",
+   "match": "Liverpool FC - Coventry City",
+   "match_id": "72221568",
+   "espn_event": "401879181",
+   "espn_league": "eng.1",
+   "player": "Alisson Becker",
+   "pid": "196876",
+   "stat": "saves",
+   "line": 3.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 5.9,
+   "p": 0.2718,
+   "ev": 0.6036,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    5,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221562|124091|shots|3.5|o",
+   "created": "2027-01-01T14:50:57Z",
+   "kickoff": "2027-01-02T12:30:00Z",
+   "league": "Premier League",
+   "match": "Brighton & Hove Albion - Manchester United",
+   "match_id": "72221562",
+   "espn_event": "401878728",
+   "espn_league": "eng.1",
+   "player": "Bruno Fernandes",
+   "pid": "124091",
+   "stat": "shots",
+   "line": 3.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 4.9,
+   "p": 0.311,
+   "ev": 0.5239,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    6,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72036380|323850|sot|2.5|o",
+   "created": "2027-01-01T14:50:57Z",
+   "kickoff": "2027-01-02T20:00:00Z",
+   "league": "Ligue 1",
+   "match": "ESTAC Troyes - Stade Rennais FC",
+   "match_id": "72036380",
+   "espn_event": "401876360",
+   "espn_league": "fra.1",
+   "player": "Esteban Lepaul",
+   "pid": "323850",
+   "stat": "sot",
+   "line": 2.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 5.5,
+   "p": 0.2665,
+   "ev": 0.4658,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    5,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "71945524|288472|fouls|1.5|o",
+   "created": "2027-01-01T14:50:57Z",
+   "kickoff": "2027-01-02T14:00:00Z",
+   "league": "Serie A",
+   "match": "Torino FC - Venezia FC",
+   "match_id": "71945524",
+   "espn_event": "401875042",
+   "espn_league": "ita.1",
+   "player": "Akor Adams",
+   "pid": "288472",
+   "stat": "fouls",
+   "line": 1.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 3.7,
+   "p": 0.3842,
+   "ev": 0.4215,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    7,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221568|256015|fouled|2.5|o",
+   "created": "2027-01-01T14:50:57Z",
+   "kickoff": "2027-01-02T15:00:00Z",
+   "league": "Premier League",
+   "match": "Liverpool FC - Coventry City",
+   "match_id": "72221568",
+   "espn_event": "401879181",
+   "espn_league": "eng.1",
+   "player": "Victor Torp",
+   "pid": "256015",
+   "stat": "fouled",
+   "line": 2.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 5.3,
+   "p": 0.2629,
+   "ev": 0.3934,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    3,
+    8
+   ],
+   "status": "open"
+  },
+  {
+   "key": "71945518|340678|shots|2.5|o",
+   "created": "2027-01-01T14:50:57Z",
+   "kickoff": "2027-01-02T19:45:00Z",
+   "league": "Serie A",
+   "match": "AC Monza - AC Milan",
+   "match_id": "71945518",
+   "espn_event": "401874986",
+   "espn_league": "ita.1",
+   "player": "Diego Moreira",
+   "pid": "340678",
+   "stat": "shots",
+   "line": 2.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 3.8,
+   "p": 0.3625,
+   "ev": 0.3775,
+   "cov5": [
+    4,
+    5
+   ],
+   "cov10": [
+    5,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221562|246771|fouls|1.5|o",
+   "created": "2027-01-01T14:50:57Z",
+   "kickoff": "2027-01-02T12:30:00Z",
+   "league": "Premier League",
+   "match": "Brighton & Hove Albion - Manchester United",
+   "match_id": "72221562",
+   "espn_event": "401878728",
+   "espn_league": "eng.1",
+   "player": "Pascal Struijk",
+   "pid": "246771",
+   "stat": "fouls",
+   "line": 1.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 3.85,
+   "p": 0.3523,
+   "ev": 0.3564,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    5,
+    9
+   ],
+   "status": "open"
+  },
+  {
+   "key": "71945510|259975|shots|1.5|o",
+   "created": "2027-01-01T14:50:57Z",
+   "kickoff": "2027-01-02T11:30:00Z",
+   "league": "Serie A",
+   "match": "Cagliari Calcio - Genoa CFC",
+   "match_id": "71945510",
+   "espn_event": "401875057",
+   "espn_league": "ita.1",
+   "player": "Johan Vásquez",
+   "pid": "259975",
+   "stat": "shots",
+   "line": 1.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 5.5,
+   "p": 0.2457,
+   "ev": 0.3514,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    4,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221574|284199|saves|4.5|o",
+   "created": "2027-01-01T14:50:57Z",
+   "kickoff": "2027-01-02T15:00:00Z",
+   "league": "Premier League",
+   "match": "Sunderland AFC - Hull City",
+   "match_id": "72221574",
+   "espn_event": "401879178",
+   "espn_league": "eng.1",
+   "player": "Konstantinos Tzolakis",
+   "pid": "284199",
+   "stat": "saves",
+   "line": 4.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 3.8,
+   "p": 0.3501,
+   "ev": 0.3304,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    5,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72478810|297362|saves|3.5|o",
+   "created": "2027-01-01T14:50:57Z",
+   "kickoff": "2027-01-02T20:00:00Z",
+   "league": "LaLiga",
+   "match": "Espanyol Barcelona - FC Barcelona",
+   "match_id": "72478810",
+   "espn_event": "401882754",
+   "espn_league": "esp.1",
+   "player": "Joan García",
+   "pid": "297362",
+   "stat": "saves",
+   "line": 3.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 5.5,
+   "p": 0.241,
+   "ev": 0.3255,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    3,
+    10
+   ],
+   "status": "open"
   }
  ],
  "summary": {
-  "total": 250,
-  "open": 6,
+  "total": 260,
+  "open": 16,
   "settled": 226,
   "won": 56,
   "void": 18,
@@ -7515,5 +7795,5 @@
   }
  },
  "tax": 0.12,
- "updated": "2026-12-31T22:38:22Z"
+ "updated": "2027-01-01T14:50:57Z"
 }
