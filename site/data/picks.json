@@ -7328,7 +7328,9 @@
     5,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 0.0,
+   "settled": "2027-01-01T22:41:33Z"
   },
   {
    "key": "72221566|286965|shots|0.5|o",
@@ -7356,7 +7358,9 @@
     6,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 0.0,
+   "settled": "2027-01-01T22:41:33Z"
   },
   {
    "key": "72221566|262594|shots|0.5|o",
@@ -7384,7 +7388,9 @@
     5,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 0.0,
+   "settled": "2027-01-01T22:41:33Z"
   },
   {
    "key": "72221566|276220|fouled|0.5|o",
@@ -7412,7 +7418,9 @@
     9,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 0.0,
+   "settled": "2027-01-01T22:41:33Z"
   },
   {
    "key": "72221566|243408|fouls|1.5|o",
@@ -7440,7 +7448,9 @@
     7,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 1.0,
+   "settled": "2027-01-01T22:41:33Z"
   },
   {
    "key": "72221566|232325|fouled|0.5|o",
@@ -7468,7 +7478,9 @@
     5,
     10
    ],
-   "status": "open"
+   "status": "won",
+   "result": 1.0,
+   "settled": "2027-01-01T22:41:33Z"
   },
   {
    "key": "72221568|196876|saves|3.5|o",
@@ -8029,33 +8041,313 @@
     10
    ],
    "status": "open"
+  },
+  {
+   "key": "72221558|251100|sot|0.5|o",
+   "created": "2027-01-01T22:41:33Z",
+   "kickoff": "2027-01-02T17:30:00Z",
+   "league": "Premier League",
+   "match": "AFC Bournemouth - Aston Villa",
+   "match_id": "72221558",
+   "espn_event": "401878729",
+   "espn_league": "eng.1",
+   "player": "Pau Torres",
+   "pid": "251100",
+   "stat": "sot",
+   "line": 0.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 5.3,
+   "p": 0.2406,
+   "ev": 0.2752,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    3,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72036364|259743|sot|1.5|o",
+   "created": "2027-01-01T22:41:33Z",
+   "kickoff": "2027-01-02T16:00:00Z",
+   "league": "Ligue 1",
+   "match": "Stade Brest 29 - Olympique Marseille",
+   "match_id": "72036364",
+   "espn_event": "401876367",
+   "espn_league": "fra.1",
+   "player": "Amine Gouiri",
+   "pid": "259743",
+   "stat": "sot",
+   "line": 1.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 3.4,
+   "p": 0.3727,
+   "ev": 0.2672,
+   "cov5": [
+    4,
+    5
+   ],
+   "cov10": [
+    5,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72036372|293347|fouled|1.5|o",
+   "created": "2027-01-01T22:41:33Z",
+   "kickoff": "2027-01-02T20:00:00Z",
+   "league": "Ligue 1",
+   "match": "FC Lorient - AJ Auxerre",
+   "match_id": "72036372",
+   "espn_event": "401876364",
+   "espn_league": "fra.1",
+   "player": "Cameron Archer",
+   "pid": "293347",
+   "stat": "fouled",
+   "line": 1.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 3.7,
+   "p": 0.3377,
+   "ev": 0.2495,
+   "cov5": [
+    4,
+    5
+   ],
+   "cov10": [
+    4,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72478822|193943|fouled|2.5|o",
+   "created": "2027-01-01T22:41:33Z",
+   "kickoff": "2027-01-02T17:30:00Z",
+   "league": "LaLiga",
+   "match": "Real Sociedad San Sebastian - CA Osasuna",
+   "match_id": "72478822",
+   "espn_event": "401882748",
+   "espn_league": "esp.1",
+   "player": "Diego Rico",
+   "pid": "193943",
+   "stat": "fouled",
+   "line": 2.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 3.55,
+   "p": 0.3517,
+   "ev": 0.2485,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    4,
+    7
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72478818|203711|shots|1.5|o",
+   "created": "2027-01-01T22:41:33Z",
+   "kickoff": "2027-01-02T13:00:00Z",
+   "league": "LaLiga",
+   "match": "Rayo Vallecano - Atletico Madrid",
+   "match_id": "72478818",
+   "espn_event": "401882750",
+   "espn_league": "esp.1",
+   "player": "Unai López",
+   "pid": "203711",
+   "stat": "shots",
+   "line": 1.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 3.65,
+   "p": 0.3415,
+   "ev": 0.2465,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    5,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221568|249299|fouled|1.5|o",
+   "created": "2027-01-01T22:41:33Z",
+   "kickoff": "2027-01-02T15:00:00Z",
+   "league": "Premier League",
+   "match": "Liverpool FC - Coventry City",
+   "match_id": "72221568",
+   "espn_event": "401879181",
+   "espn_league": "eng.1",
+   "player": "Alexis Mac Allister",
+   "pid": "249299",
+   "stat": "fouled",
+   "line": 1.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 3.45,
+   "p": 0.3613,
+   "ev": 0.2465,
+   "cov5": [
+    4,
+    5
+   ],
+   "cov10": [
+    5,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72478818|260740|sot|1.5|o",
+   "created": "2027-01-01T22:41:33Z",
+   "kickoff": "2027-01-02T13:00:00Z",
+   "league": "LaLiga",
+   "match": "Rayo Vallecano - Atletico Madrid",
+   "match_id": "72478818",
+   "espn_event": "401882750",
+   "espn_league": "esp.1",
+   "player": "Jorge de Frutos",
+   "pid": "260740",
+   "stat": "sot",
+   "line": 1.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 4.45,
+   "p": 0.28,
+   "ev": 0.246,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    4,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221568|302002|fouls|1.5|o",
+   "created": "2027-01-01T22:41:33Z",
+   "kickoff": "2027-01-02T15:00:00Z",
+   "league": "Premier League",
+   "match": "Liverpool FC - Coventry City",
+   "match_id": "72221568",
+   "espn_event": "401879181",
+   "espn_league": "eng.1",
+   "player": "Tatsuhiro Sakamoto",
+   "pid": "302002",
+   "stat": "fouls",
+   "line": 1.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 2.8,
+   "p": 0.4444,
+   "ev": 0.2443,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    7,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72036380|323850|sot|1.5|o",
+   "created": "2027-01-01T22:41:33Z",
+   "kickoff": "2027-01-02T20:00:00Z",
+   "league": "Ligue 1",
+   "match": "ESTAC Troyes - Stade Rennais FC",
+   "match_id": "72036380",
+   "espn_event": "401876360",
+   "espn_league": "fra.1",
+   "player": "Esteban Lepaul",
+   "pid": "323850",
+   "stat": "sot",
+   "line": 1.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 2.42,
+   "p": 0.5082,
+   "ev": 0.2298,
+   "cov5": [
+    5,
+    5
+   ],
+   "cov10": [
+    7,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221562|124091|shots|2.5|o",
+   "created": "2027-01-01T22:41:33Z",
+   "kickoff": "2027-01-02T12:30:00Z",
+   "league": "Premier League",
+   "match": "Brighton & Hove Albion - Manchester United",
+   "match_id": "72221562",
+   "espn_event": "401878728",
+   "espn_league": "eng.1",
+   "player": "Bruno Fernandes",
+   "pid": "124091",
+   "stat": "shots",
+   "line": 2.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 2.42,
+   "p": 0.5075,
+   "ev": 0.2281,
+   "cov5": [
+    4,
+    5
+   ],
+   "cov10": [
+    8,
+    10
+   ],
+   "status": "open"
   }
  ],
  "summary": {
-  "total": 270,
-  "open": 26,
-  "settled": 226,
-  "won": 56,
+  "total": 280,
+  "open": 30,
+  "settled": 232,
+  "won": 57,
   "void": 18,
-  "hit": 0.2478,
-  "profit": -84.68,
-  "roi": -0.3747,
-  "avg_odds": 3.408,
+  "hit": 0.2457,
+  "profit": -88.66,
+  "roi": -0.3821,
+  "avg_odds": 3.39,
   "by_stat": {
    "sot": {
-    "n": 49,
+    "n": 50,
     "won": 9,
-    "profit": -28.64
+    "profit": -29.64
    },
    "shots": {
-    "n": 74,
+    "n": 76,
     "won": 23,
-    "profit": -5.91
+    "profit": -7.91
    },
    "fouls": {
-    "n": 24,
+    "n": 25,
     "won": 7,
-    "profit": -12.05
+    "profit": -13.05
    },
    "saves": {
     "n": 35,
@@ -8068,12 +8360,12 @@
     "profit": -7.78
    },
    "fouled": {
-    "n": 34,
-    "won": 6,
-    "profit": -21.75
+    "n": 36,
+    "won": 7,
+    "profit": -21.73
    }
   }
  },
  "tax": 0.12,
- "updated": "2027-01-01T19:44:34Z"
+ "updated": "2027-01-01T22:41:33Z"
 }
