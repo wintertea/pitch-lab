@@ -7749,11 +7749,291 @@
     10
    ],
    "status": "open"
+  },
+  {
+   "key": "72221568|256015|shots|1.5|o",
+   "created": "2027-01-01T19:44:34Z",
+   "kickoff": "2027-01-02T15:00:00Z",
+   "league": "Premier League",
+   "match": "Liverpool FC - Coventry City",
+   "match_id": "72221568",
+   "espn_event": "401879181",
+   "espn_league": "eng.1",
+   "player": "Victor Torp",
+   "pid": "256015",
+   "stat": "shots",
+   "line": 1.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 3.8,
+   "p": 0.382,
+   "ev": 0.4516,
+   "cov5": [
+    4,
+    5
+   ],
+   "cov10": [
+    5,
+    8
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72036380|270173|fouls|3.5|o",
+   "created": "2027-01-01T19:44:34Z",
+   "kickoff": "2027-01-02T20:00:00Z",
+   "league": "Ligue 1",
+   "match": "ESTAC Troyes - Stade Rennais FC",
+   "match_id": "72036380",
+   "espn_event": "401876360",
+   "espn_league": "fra.1",
+   "player": "Antoine Mille",
+   "pid": "270173",
+   "stat": "fouls",
+   "line": 3.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 4.65,
+   "p": 0.2917,
+   "ev": 0.3564,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    4,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221562|231167|shots|2.5|o",
+   "created": "2027-01-01T19:44:34Z",
+   "kickoff": "2027-01-02T12:30:00Z",
+   "league": "Premier League",
+   "match": "Brighton & Hove Albion - Manchester United",
+   "match_id": "72221562",
+   "espn_event": "401878728",
+   "espn_league": "eng.1",
+   "player": "Mason Mount",
+   "pid": "231167",
+   "stat": "shots",
+   "line": 2.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 4.2,
+   "p": 0.3154,
+   "ev": 0.3247,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    4,
+    9
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221558|346588|shots|1.5|o",
+   "created": "2027-01-01T19:44:34Z",
+   "kickoff": "2027-01-02T17:30:00Z",
+   "league": "Premier League",
+   "match": "AFC Bournemouth - Aston Villa",
+   "match_id": "72221558",
+   "espn_event": "401878729",
+   "espn_league": "eng.1",
+   "player": "António Silva",
+   "pid": "346588",
+   "stat": "shots",
+   "line": 1.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 5.3,
+   "p": 0.2488,
+   "ev": 0.3186,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    3,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72036378|363538|fouls|2.5|o",
+   "created": "2027-01-01T19:44:34Z",
+   "kickoff": "2027-01-02T20:00:00Z",
+   "league": "Ligue 1",
+   "match": "Toulouse FC - Angers SCO",
+   "match_id": "72036378",
+   "espn_event": "401876361",
+   "espn_league": "fra.1",
+   "player": "Niko Sigur",
+   "pid": "363538",
+   "stat": "fouls",
+   "line": 2.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 4.25,
+   "p": 0.3102,
+   "ev": 0.3183,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    4,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72478810|318773|shots|2.5|o",
+   "created": "2027-01-01T19:44:34Z",
+   "kickoff": "2027-01-02T20:00:00Z",
+   "league": "LaLiga",
+   "match": "Espanyol Barcelona - FC Barcelona",
+   "match_id": "72478810",
+   "espn_event": "401882754",
+   "espn_league": "esp.1",
+   "player": "Roberto Fernández",
+   "pid": "318773",
+   "stat": "shots",
+   "line": 2.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 3.35,
+   "p": 0.3879,
+   "ev": 0.2995,
+   "cov5": [
+    4,
+    5
+   ],
+   "cov10": [
+    6,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72478812|3129043|fouled|2.5|o",
+   "created": "2027-01-01T19:44:34Z",
+   "kickoff": "2027-01-02T15:15:00Z",
+   "league": "LaLiga",
+   "match": "Levante UD - Valencia CF",
+   "match_id": "72478812",
+   "espn_event": "401882753",
+   "espn_league": "esp.1",
+   "player": "Marc Santos Gavilán",
+   "pid": "3129043",
+   "stat": "fouled",
+   "line": 2.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 4.45,
+   "p": 0.2919,
+   "ev": 0.299,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    3,
+    5
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221568|249299|shots|3.5|o",
+   "created": "2027-01-01T19:44:34Z",
+   "kickoff": "2027-01-02T15:00:00Z",
+   "league": "Premier League",
+   "match": "Liverpool FC - Coventry City",
+   "match_id": "72221568",
+   "espn_event": "401879181",
+   "espn_league": "eng.1",
+   "player": "Alexis Mac Allister",
+   "pid": "249299",
+   "stat": "shots",
+   "line": 3.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 5.0,
+   "p": 0.2588,
+   "ev": 0.294,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    4,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221558|281121|sot|0.5|o",
+   "created": "2027-01-01T19:44:34Z",
+   "kickoff": "2027-01-02T17:30:00Z",
+   "league": "Premier League",
+   "match": "AFC Bournemouth - Aston Villa",
+   "match_id": "72221558",
+   "espn_event": "401878729",
+   "espn_league": "eng.1",
+   "player": "Taylor Harwood-Bellis",
+   "pid": "281121",
+   "stat": "sot",
+   "line": 0.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 4.6,
+   "p": 0.2791,
+   "ev": 0.2839,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    3,
+    9
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221560|234172|saves|3.5|o",
+   "created": "2027-01-01T19:44:34Z",
+   "kickoff": "2027-01-02T15:00:00Z",
+   "league": "Premier League",
+   "match": "Brentford FC - Crystal Palace",
+   "match_id": "72221560",
+   "espn_event": "401879184",
+   "espn_league": "eng.1",
+   "player": "Dean Henderson",
+   "pid": "234172",
+   "stat": "saves",
+   "line": 3.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 2.6,
+   "p": 0.491,
+   "ev": 0.2766,
+   "cov5": [
+    4,
+    5
+   ],
+   "cov10": [
+    8,
+    10
+   ],
+   "status": "open"
   }
  ],
  "summary": {
-  "total": 260,
-  "open": 16,
+  "total": 270,
+  "open": 26,
   "settled": 226,
   "won": 56,
   "void": 18,
@@ -7795,5 +8075,5 @@
   }
  },
  "tax": 0.12,
- "updated": "2027-01-01T14:50:57Z"
+ "updated": "2027-01-01T19:44:34Z"
 }
