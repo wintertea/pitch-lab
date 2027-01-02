@@ -7508,7 +7508,9 @@
     5,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 3.0,
+   "settled": "2027-01-02T18:12:43Z"
   },
   {
    "key": "72221562|124091|shots|3.5|o",
@@ -7536,7 +7538,9 @@
     6,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 0.0,
+   "settled": "2027-01-02T18:12:43Z"
   },
   {
    "key": "72036380|323850|sot|2.5|o",
@@ -7592,7 +7596,9 @@
     7,
     10
    ],
-   "status": "open"
+   "status": "won",
+   "result": 2.0,
+   "settled": "2027-01-02T18:12:43Z"
   },
   {
    "key": "72221568|256015|fouled|2.5|o",
@@ -7620,7 +7626,9 @@
     3,
     8
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 1.0,
+   "settled": "2027-01-02T18:12:43Z"
   },
   {
    "key": "71945518|340678|shots|2.5|o",
@@ -7676,7 +7684,9 @@
     5,
     9
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 1.0,
+   "settled": "2027-01-02T18:12:43Z"
   },
   {
    "key": "71945510|259975|shots|1.5|o",
@@ -7704,7 +7714,9 @@
     4,
     10
    ],
-   "status": "open"
+   "status": "won",
+   "result": 2.0,
+   "settled": "2027-01-02T18:12:43Z"
   },
   {
    "key": "72221574|284199|saves|4.5|o",
@@ -7732,7 +7744,9 @@
     5,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 3.0,
+   "settled": "2027-01-02T18:12:43Z"
   },
   {
    "key": "72478810|297362|saves|3.5|o",
@@ -7788,7 +7802,9 @@
     5,
     8
    ],
-   "status": "open"
+   "status": "won",
+   "result": 4.0,
+   "settled": "2027-01-02T18:12:43Z"
   },
   {
    "key": "72036380|270173|fouls|3.5|o",
@@ -7844,7 +7860,8 @@
     4,
     9
    ],
-   "status": "open"
+   "status": "void",
+   "note": "nie zagrał"
   },
   {
    "key": "72221558|346588|shots|1.5|o",
@@ -7956,7 +7973,9 @@
     3,
     5
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 1.0,
+   "settled": "2027-01-02T18:12:43Z"
   },
   {
    "key": "72221568|249299|shots|3.5|o",
@@ -7984,7 +8003,9 @@
     4,
     10
    ],
-   "status": "open"
+   "status": "won",
+   "result": 4.0,
+   "settled": "2027-01-02T18:12:43Z"
   },
   {
    "key": "72221558|281121|sot|0.5|o",
@@ -8040,7 +8061,9 @@
     8,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 3.0,
+   "settled": "2027-01-02T18:12:43Z"
   },
   {
    "key": "72221558|251100|sot|0.5|o",
@@ -8180,7 +8203,9 @@
     5,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 0.0,
+   "settled": "2027-01-02T18:12:43Z"
   },
   {
    "key": "72221568|249299|fouled|1.5|o",
@@ -8208,7 +8233,9 @@
     5,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 0.0,
+   "settled": "2027-01-02T18:12:43Z"
   },
   {
    "key": "72478818|260740|sot|1.5|o",
@@ -8236,7 +8263,9 @@
     4,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 0.0,
+   "settled": "2027-01-02T18:12:43Z"
   },
   {
    "key": "72221568|302002|fouls|1.5|o",
@@ -8264,7 +8293,9 @@
     7,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 0.0,
+   "settled": "2027-01-02T18:12:43Z"
   },
   {
    "key": "72036380|323850|sot|1.5|o",
@@ -8320,7 +8351,9 @@
     8,
     10
    ],
-   "status": "open"
+   "status": "lost",
+   "result": 0.0,
+   "settled": "2027-01-02T18:12:43Z"
   },
   {
    "key": "72478820|173247|fouled|1.5|o",
@@ -8601,38 +8634,318 @@
     10
    ],
    "status": "open"
+  },
+  {
+   "key": "72221570|268533|shots|1.5|o",
+   "created": "2027-01-02T18:12:43Z",
+   "kickoff": "2027-01-03T16:30:00Z",
+   "league": "Premier League",
+   "match": "Manchester City - Tottenham Hotspur",
+   "match_id": "72221570",
+   "espn_event": "401879180",
+   "espn_league": "eng.1",
+   "player": "Pedro Porro",
+   "pid": "268533",
+   "stat": "shots",
+   "line": 1.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 4.0,
+   "p": 0.3849,
+   "ev": 0.5396,
+   "cov5": [
+    4,
+    5
+   ],
+   "cov10": [
+    6,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72478816|390389|shots|4.5|o",
+   "created": "2027-01-02T18:12:43Z",
+   "kickoff": "2027-01-03T17:30:00Z",
+   "league": "LaLiga",
+   "match": "Racing Santander - Athletic Bilbao",
+   "match_id": "72478816",
+   "espn_event": "401882751",
+   "espn_league": "esp.1",
+   "player": "Yassir Zabiri",
+   "pid": "390389",
+   "stat": "shots",
+   "line": 4.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 5.0,
+   "p": 0.2619,
+   "ev": 0.3095,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    3,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221570|194450|sot|1.5|o",
+   "created": "2027-01-02T18:12:43Z",
+   "kickoff": "2027-01-03T16:30:00Z",
+   "league": "Premier League",
+   "match": "Manchester City - Tottenham Hotspur",
+   "match_id": "72221570",
+   "espn_event": "401879180",
+   "espn_league": "eng.1",
+   "player": "James Maddison",
+   "pid": "194450",
+   "stat": "sot",
+   "line": 1.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 4.6,
+   "p": 0.2815,
+   "ev": 0.2949,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    3,
+    8
+   ],
+   "status": "open"
+  },
+  {
+   "key": "71945508|304222|fouls|1.5|o",
+   "created": "2027-01-02T18:12:43Z",
+   "kickoff": "2027-01-03T19:45:00Z",
+   "league": "Serie A",
+   "match": "Bologna FC - Juventus Turin",
+   "match_id": "71945508",
+   "espn_event": "401875000",
+   "espn_league": "ita.1",
+   "player": "Arthur Theate",
+   "pid": "304222",
+   "stat": "fouls",
+   "line": 1.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 3.45,
+   "p": 0.3706,
+   "ev": 0.2786,
+   "cov5": [
+    4,
+    5
+   ],
+   "cov10": [
+    5,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72036376|243514|sot|0.5|o",
+   "created": "2027-01-02T18:12:43Z",
+   "kickoff": "2027-01-03T16:15:00Z",
+   "league": "Ligue 1",
+   "match": "Paris FC - Le Havre AC",
+   "match_id": "72036376",
+   "espn_event": "401876362",
+   "espn_league": "fra.1",
+   "player": "Josh Maja",
+   "pid": "243514",
+   "stat": "sot",
+   "line": 0.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 2.07,
+   "p": 0.6152,
+   "ev": 0.2735,
+   "cov5": [
+    5,
+    5
+   ],
+   "cov10": [
+    9,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72478820|359826|fouls|2.5|o",
+   "created": "2027-01-02T18:12:43Z",
+   "kickoff": "2027-01-03T15:15:00Z",
+   "league": "LaLiga",
+   "match": "Real Madrid - Getafe CF",
+   "match_id": "72478820",
+   "espn_event": "401882749",
+   "espn_league": "esp.1",
+   "player": "Sebastián Boselli",
+   "pid": "359826",
+   "stat": "fouls",
+   "line": 2.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 3.95,
+   "p": 0.3209,
+   "ev": 0.2676,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    4,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72036376|243514|shots|2.5|o",
+   "created": "2027-01-02T18:12:43Z",
+   "kickoff": "2027-01-03T16:15:00Z",
+   "league": "Ligue 1",
+   "match": "Paris FC - Le Havre AC",
+   "match_id": "72036376",
+   "espn_event": "401876362",
+   "espn_league": "fra.1",
+   "player": "Josh Maja",
+   "pid": "243514",
+   "stat": "shots",
+   "line": 2.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 3.6,
+   "p": 0.3517,
+   "ev": 0.2661,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    5,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72036368|341720|fouled|1.5|o",
+   "created": "2027-01-02T18:12:43Z",
+   "kickoff": "2027-01-03T19:45:00Z",
+   "league": "Ligue 1",
+   "match": "Racing Club De Lens - Paris Saint-Germain",
+   "match_id": "72036368",
+   "espn_event": "401876359",
+   "espn_league": "fra.1",
+   "player": "Yassine Titraoui",
+   "pid": "341720",
+   "stat": "fouled",
+   "line": 1.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 3.35,
+   "p": 0.3765,
+   "ev": 0.2613,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    5,
+    9
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72036368|393432|fouled|1.5|o",
+   "created": "2027-01-02T18:12:43Z",
+   "kickoff": "2027-01-03T19:45:00Z",
+   "league": "Ligue 1",
+   "match": "Racing Club De Lens - Paris Saint-Germain",
+   "match_id": "72036368",
+   "espn_event": "401876359",
+   "espn_league": "fra.1",
+   "player": "Kyllian Antonio",
+   "pid": "393432",
+   "stat": "fouled",
+   "line": 1.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 2.67,
+   "p": 0.4717,
+   "ev": 0.2594,
+   "cov5": [
+    4,
+    5
+   ],
+   "cov10": [
+    6,
+    9
+   ],
+   "status": "open"
+  },
+  {
+   "key": "71945520|288540|fouled|1.5|o",
+   "created": "2027-01-02T18:12:43Z",
+   "kickoff": "2027-01-03T17:00:00Z",
+   "league": "Serie A",
+   "match": "Parma Calcio - SSC Napoli",
+   "match_id": "71945520",
+   "espn_event": "401875020",
+   "espn_league": "ita.1",
+   "player": "Abdoulaye Ndiaye",
+   "pid": "288540",
+   "stat": "fouled",
+   "line": 1.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 3.35,
+   "p": 0.3709,
+   "ev": 0.2425,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    5,
+    10
+   ],
+   "status": "open"
   }
  ],
  "summary": {
-  "total": 290,
-  "open": 40,
-  "settled": 232,
-  "won": 57,
-  "void": 18,
-  "hit": 0.2457,
-  "profit": -88.66,
-  "roi": -0.3821,
-  "avg_odds": 3.39,
+  "total": 300,
+  "open": 33,
+  "settled": 248,
+  "won": 61,
+  "void": 19,
+  "hit": 0.246,
+  "profit": -88.82,
+  "roi": -0.3581,
+  "avg_odds": 3.436,
   "by_stat": {
    "sot": {
-    "n": 50,
+    "n": 51,
     "won": 9,
-    "profit": -29.64
+    "profit": -30.64
    },
    "shots": {
-    "n": 76,
-    "won": 23,
-    "profit": -7.91
+    "n": 82,
+    "won": 26,
+    "profit": -1.32
    },
    "fouls": {
-    "n": 25,
-    "won": 7,
-    "profit": -13.05
+    "n": 28,
+    "won": 8,
+    "profit": -12.79
    },
    "saves": {
-    "n": 35,
+    "n": 38,
     "won": 10,
-    "profit": -8.56
+    "profit": -11.56
    },
    "offsides": {
     "n": 10,
@@ -8640,12 +8953,12 @@
     "profit": -7.78
    },
    "fouled": {
-    "n": 36,
+    "n": 39,
     "won": 7,
-    "profit": -21.73
+    "profit": -24.73
    }
   }
  },
  "tax": 0.12,
- "updated": "2027-01-02T13:29:09Z"
+ "updated": "2027-01-02T18:12:43Z"
 }
