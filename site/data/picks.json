@@ -8321,11 +8321,291 @@
     10
    ],
    "status": "open"
+  },
+  {
+   "key": "72478820|173247|fouled|1.5|o",
+   "created": "2027-01-02T13:29:09Z",
+   "kickoff": "2027-01-03T15:15:00Z",
+   "league": "LaLiga",
+   "match": "Real Madrid - Getafe CF",
+   "match_id": "72478820",
+   "espn_event": "401882749",
+   "espn_league": "esp.1",
+   "player": "Johan Mojica",
+   "pid": "173247",
+   "stat": "fouled",
+   "line": 1.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 4.9,
+   "p": 0.3187,
+   "ev": 0.5616,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    5,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72478816|390389|sot|2.5|o",
+   "created": "2027-01-02T13:29:09Z",
+   "kickoff": "2027-01-03T17:30:00Z",
+   "league": "LaLiga",
+   "match": "Racing Santander - Athletic Bilbao",
+   "match_id": "72478816",
+   "espn_event": "401882751",
+   "espn_league": "esp.1",
+   "player": "Yassir Zabiri",
+   "pid": "390389",
+   "stat": "sot",
+   "line": 2.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 5.7,
+   "p": 0.2706,
+   "ev": 0.5424,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    4,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72478820|257237|saves|2.5|o",
+   "created": "2027-01-02T13:29:09Z",
+   "kickoff": "2027-01-03T15:15:00Z",
+   "league": "LaLiga",
+   "match": "Real Madrid - Getafe CF",
+   "match_id": "72478820",
+   "espn_event": "401882749",
+   "espn_league": "esp.1",
+   "player": "Andriy Lunin",
+   "pid": "257237",
+   "stat": "saves",
+   "line": 2.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 3.85,
+   "p": 0.3825,
+   "ev": 0.4726,
+   "cov5": [
+    4,
+    5
+   ],
+   "cov10": [
+    5,
+    7
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72478824|222037|sot|0.5|o",
+   "created": "2027-01-02T13:29:09Z",
+   "kickoff": "2027-01-03T13:00:00Z",
+   "league": "LaLiga",
+   "match": "Villarreal CF - Sevilla FC",
+   "match_id": "72478824",
+   "espn_event": "401882747",
+   "espn_league": "esp.1",
+   "player": "Gabriel Suazo",
+   "pid": "222037",
+   "stat": "sot",
+   "line": 0.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 4.85,
+   "p": 0.2977,
+   "ev": 0.4438,
+   "cov5": [
+    4,
+    5
+   ],
+   "cov10": [
+    5,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "71945520|297360|fouls|2.5|o",
+   "created": "2027-01-02T13:29:09Z",
+   "kickoff": "2027-01-03T17:00:00Z",
+   "league": "Serie A",
+   "match": "Parma Calcio - SSC Napoli",
+   "match_id": "71945520",
+   "espn_event": "401875020",
+   "espn_league": "ita.1",
+   "player": "Rafa Marín",
+   "pid": "297360",
+   "stat": "fouls",
+   "line": 2.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 5.0,
+   "p": 0.2863,
+   "ev": 0.4315,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    4,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "71945516|272719|shots|2.5|o",
+   "created": "2027-01-02T13:29:09Z",
+   "kickoff": "2027-01-03T11:30:00Z",
+   "league": "Serie A",
+   "match": "Inter Milano - Sassuolo Calcio",
+   "match_id": "71945516",
+   "espn_event": "401874793",
+   "espn_league": "ita.1",
+   "player": "Armand Laurienté",
+   "pid": "272719",
+   "stat": "shots",
+   "line": 2.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 3.25,
+   "p": 0.4309,
+   "ev": 0.4004,
+   "cov5": [
+    4,
+    5
+   ],
+   "cov10": [
+    7,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72221564|106139|shots|1.5|o",
+   "created": "2027-01-02T13:29:09Z",
+   "kickoff": "2027-01-03T14:00:00Z",
+   "league": "Premier League",
+   "match": "Chelsea FC - Newcastle United",
+   "match_id": "72221564",
+   "espn_event": "401879183",
+   "espn_league": "eng.1",
+   "player": "Lewis Hall",
+   "pid": "106139",
+   "stat": "shots",
+   "line": 1.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 5.8,
+   "p": 0.239,
+   "ev": 0.3862,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    3,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72478816|323970|saves|4.5|o",
+   "created": "2027-01-02T13:29:09Z",
+   "kickoff": "2027-01-03T17:30:00Z",
+   "league": "LaLiga",
+   "match": "Racing Santander - Athletic Bilbao",
+   "match_id": "72478816",
+   "espn_event": "401882751",
+   "espn_league": "esp.1",
+   "player": "Julen Agirrezabala",
+   "pid": "323970",
+   "stat": "saves",
+   "line": 4.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 3.5,
+   "p": 0.3891,
+   "ev": 0.3619,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    6,
+    10
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72478810|383900|fouled|2.5|o",
+   "created": "2027-01-02T13:29:09Z",
+   "kickoff": "2027-01-02T20:00:00Z",
+   "league": "LaLiga",
+   "match": "Espanyol Barcelona - FC Barcelona",
+   "match_id": "72478810",
+   "espn_event": "401882754",
+   "espn_league": "esp.1",
+   "player": "Rafael Bauza",
+   "pid": "383900",
+   "stat": "fouled",
+   "line": 2.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 4.6,
+   "p": 0.2943,
+   "ev": 0.3538,
+   "cov5": [
+    3,
+    4
+   ],
+   "cov10": [
+    3,
+    4
+   ],
+   "status": "open"
+  },
+  {
+   "key": "72036366|221278|saves|3.5|o",
+   "created": "2027-01-02T13:29:09Z",
+   "kickoff": "2027-01-03T14:00:00Z",
+   "league": "Ligue 1",
+   "match": "Le Mans FC - Olympique Lyon",
+   "match_id": "72036366",
+   "espn_event": "401876366",
+   "espn_league": "fra.1",
+   "player": "Dominik Greif",
+   "pid": "221278",
+   "stat": "saves",
+   "line": 3.5,
+   "side": "o",
+   "book": "Stoiximan",
+   "odds": 3.2,
+   "p": 0.409,
+   "ev": 0.3088,
+   "cov5": [
+    3,
+    5
+   ],
+   "cov10": [
+    7,
+    10
+   ],
+   "status": "open"
   }
  ],
  "summary": {
-  "total": 280,
-  "open": 30,
+  "total": 290,
+  "open": 40,
   "settled": 232,
   "won": 57,
   "void": 18,
@@ -8367,5 +8647,5 @@
   }
  },
  "tax": 0.12,
- "updated": "2027-01-01T22:41:33Z"
+ "updated": "2027-01-02T13:29:09Z"
 }
